@@ -1,12 +1,12 @@
 {
- "erzeugt": "2026-11-27T14:04:03.173Z",
+ "erzeugt": "2026-11-30T12:28:49.721Z",
  "stand": {
   "branch": "claude/mein-anbindung",
-  "commit": "8aeeb0e",
-  "datum": "27.11.2026 14:03",
-  "betreff": "Versiegeln übernommen (P03-I32), X27 Drehteller zeitabhängig"
+  "commit": "2c569b0",
+  "datum": "30.11.2026 12:14",
+  "betreff": "Feedback Dashboard-Tickets: Stand nach T1 und T2"
  },
- "uebergabe": "Übergabe (Stand 25.11.2026 abends: erster echter Survey im Bau, Kette Auftrag bis Survey; Branch claude/research-goldstandard, nicht in main)",
+ "uebergabe": "Übergabe (Stand 27.11.2026 nachmittags: Mein-Bereich ans OS angeschlossen, Profil live; Branch claude/mein-anbindung, nicht in main)",
  "surveys": [
   {
    "titel": "Produkttest nüssje",
@@ -576,303 +576,310 @@
   "naechster": "Lücke schließen, auf die ein Fragebogen wartet: freitext (beispiel-nuessje-kurztest:verbessern)",
   "haengt": [],
   "feedback": {
-   "gesamt": 42,
+   "gesamt": 43,
    "offen": 0,
-   "inArbeit": 24,
-   "verarbeitet": 18,
+   "inArbeit": 5,
+   "verarbeitet": 38,
    "liste": [
     {
      "datei": "2026-11-19-auftrag-survey-content-os.md",
      "titel": "Auftrag Survey Content OS (Chris, 19.11.2026)",
-     "status": "in Arbeit (Fundament gebaut am 20.11., siehe 2026-11-20-lead-struktur-lernen-generieren.md; die fünf Fragen unten sind weiter offen, Schleife S1)",
-     "zustand": "in Arbeit",
-     "tage": 8
+     "status": "verarbeitet (Beleg: alle fünf Fragen beantwortet in E19 bis E23 und mittel/feedback/2026-11-24-umfrage-offene-punkte.md; Fundament in main seit 170cd5a, 30.11.)",
+     "zustand": "verarbeitet",
+     "tage": 11
     },
     {
      "datei": "2026-11-19-oberflaeche-staging-kohaerenz.md",
      "titel": "Oberfläche, Staging, Kohärenz (Chris, 19.11.2026)",
      "status": "verarbeitet am 19.11. (Dashboard, Vorschau-Weg, Gate G14); die Zugriffe der neuen Umgebung bleiben als",
      "zustand": "verarbeitet",
-     "tage": 8
+     "tage": 11
     },
     {
      "datei": "2026-11-20-ersteindruck-produktfeedback.md",
      "titel": "Feedback 20.11.2026 · Ersteindruck ist Produktfeedback, Klägs live erweitern",
      "status": "verarbeitet (Prinzip 20, Regel in CLAUDE.md; umgesetzt im Format „Erster Eindruck“ von Mein SNÄGS, seit 20.11. als Kopie im OS und im ersten erzeugten Survey gespielt)",
      "zustand": "verarbeitet",
-     "tage": 7
+     "tage": 10
     },
     {
      "datei": "2026-11-20-erzeugter-survey-ohne-haptikstruktur.md",
      "titel": "Feedback 20.11.2026 · Der erzeugte Survey nutzt nicht die bestehende Haptikstruktur",
-     "status": "in Arbeit (Korrektur im selben Turn begonnen: erzeugte Surveys laufen auf der Kampagne)",
-     "zustand": "in Arbeit",
-     "tage": 7
+     "status": "verarbeitet (Beleg: E17 und Gate G20, Commit 1c6aad3 20.11.; Leben und Gefühl aus Nachricht 4 in E18, E19 und E37; Folgen in der Linie os-p03-nuessje, 30.11.)",
+     "zustand": "verarbeitet",
+     "tage": 10
     },
     {
      "datei": "2026-11-20-lead-struktur-lernen-generieren.md",
      "titel": "Auftrag 20.11.2026 · Lead übernehmen: strukturieren, zusammenführen, lernen, generieren",
-     "status": "in Arbeit (Fundament gebaut am 20.11., Branch claude/lead-struktur; offen ist, was in schleifen.md steht)",
-     "zustand": "in Arbeit",
-     "tage": 7
+     "status": "verarbeitet (Beleg: Branch in main seit 170cd5a am 24.11., Bauplan gehirn/lang/bauplan.md, E11 bis E18; was danach blieb, steht in schleifen.md, 30.11.)",
+     "zustand": "verarbeitet",
+     "tage": 10
     },
     {
      "datei": "2026-11-24-fable-nur-plan.md",
      "titel": "Rückmeldung 24.11.2026 · Fable nur für den Plan, ausführen mit Opus und Sonnet",
      "status": "verarbeitet (E31, Regel in CLAUDE.md; Katalog-Bau mit Opus und Sonnet gestartet)",
      "zustand": "verarbeitet",
-     "tage": 3
+     "tage": 6
     },
     {
      "datei": "2026-11-24-kein-ergebnis.md",
      "titel": "Rückmeldung 24.11.2026 · „KEIN ERGEBNIS“ nach halbem Wochenlimit",
      "status": "verarbeitet (Gate G24 „Erst ein fertiger Schnitt, dann Breite“; Research bleibt angehalten)",
      "zustand": "verarbeitet",
-     "tage": 3
+     "tage": 6
     },
     {
      "datei": "2026-11-24-mehr-effort.md",
      "titel": "Rückmeldung 24.11.2026 spät · „zu sehr mit Handbremse“",
      "status": "verarbeitet (25.11.: Vervollständigungslauf abgeschlossen, Ergebnis im Plan, Abschnitt „Ergebnis der Vervollständigung“)",
      "zustand": "verarbeitet",
-     "tage": 3
+     "tage": 6
     },
     {
      "datei": "2026-11-24-research-goldstandard.md",
      "titel": "Rückmeldung 24.11.2026 · Research zu Marken- und Produktfragen: Goldstandard als Minimum",
      "status": "verarbeitet (Bibliothek final am 24.11., bibliothek/; offene Punkte im Prüfbericht und im Testprogramm) · vorher: in Arbeit (Plan steht: lang/research/2026-11-24-plan-goldstandard.md, E28, G22, S24; E29, E30; Welle 0 läuft seit 24.11.)",
      "zustand": "verarbeitet",
-     "tage": 3
+     "tage": 6
     },
     {
      "datei": "2026-11-24-umfrage-offene-punkte.md",
      "titel": "Feedback 24.11.2026 · Umfrage zu den offenen Punkten des Dashboards, Runde 1",
-     "status": "in Arbeit (Übernahme nach main am 24.11.; Leben mit QM als nächster Bau)",
-     "zustand": "in Arbeit",
-     "tage": 3
+     "status": "verarbeitet (Beleg: Antworten als E19 bis E27 eingearbeitet, Übernahme in main 170cd5a am 24.11.; Leben und Gefühl läuft weiter als Schleife S18, 30.11.)",
+     "zustand": "verarbeitet",
+     "tage": 6
     },
     {
      "datei": "2026-11-24-verbrauch-research.md",
      "titel": "Rückmeldung 24.11.2026 · Verbrauch des Research: fast das Wochenlimit",
      "status": "verarbeitet (Gate G23, Abschnitt „Verbrauch“ im Plan; Research angehalten, nichts läuft)",
      "zustand": "verarbeitet",
-     "tage": 3
+     "tage": 6
     },
     {
      "datei": "2026-11-24-wo-ist-der-wert.md",
      "titel": "Rückmeldung 24.11.2026 · „Wo ist mein WERT?“",
      "status": "verarbeitet (Endlauf 24.11.: 2.264 Marktfragen erhoben, 360 Messgrößen gegen den Katalog abgeglichen; bibliothek/markt/)",
      "zustand": "verarbeitet",
-     "tage": 3
+     "tage": 6
     },
     {
      "datei": "2026-11-25-ankreuzen-klaegs-nicht-im-element.md",
      "titel": "Ankreuzen: hässlich, nicht im Zeichenstil, Klägs nicht Teil des Elements (Chris, 25.11.2026)",
-     "status": "in Arbeit",
-     "zustand": "in Arbeit",
-     "tage": 2
+     "status": "verarbeitet (Beleg: Gate G28 3ed64e2, Ankreuzen 0.2.0 und Strichliste 27a452c, Logo-Fang 002634b, Korb 39610ea; Linie os-p03-nuessje P03-I2 bis I4, 30.11.)",
+     "zustand": "verarbeitet",
+     "tage": 5
     },
     {
      "datei": "2026-11-25-batterie-versteht-man-nicht.md",
      "titel": "Regler-Folge Markeneinstellung: unverständlich, keine UX (Chris, 25.11.2026)",
-     "status": "in Arbeit",
-     "zustand": "in Arbeit",
-     "tage": 2
+     "status": "verarbeitet (Beleg: Gate G29 7e1e7b1, UX-Vorgaben 4df94ac, Mischpult b1ca549; Linie os-p03-nuessje P03-I6, 30.11.)",
+     "zustand": "verarbeitet",
+     "tage": 5
     },
     {
      "datei": "2026-11-25-erster-survey-kreativ-bauen.md",
      "titel": "Rückmeldung 25.11.2026 · Ersten Survey echt bauen, kreativ und kontextuell, mit Klägs",
-     "status": "in Arbeit (Design-Bibel, Wording-Prüfung, Kreativ-Drehbuch, Bau des Produkttests zu Hause)",
-     "zustand": "in Arbeit",
-     "tage": 2
+     "status": "verarbeitet (Beleg: Design-Bibel gehirn/lang/design-bibel.md, Reuse-Atlas templates/REUSE-ATLAS.md, Survey p03 gebaut und in Iterationen geprüft, Linie os-p03-nuessje, 30.11.)",
+     "zustand": "verarbeitet",
+     "tage": 5
     },
     {
      "datei": "2026-11-25-fertig-wie-antwort.md",
      "titel": "„Fertig“ sieht aus wie eine Antwort (Chris, 25.11.2026)",
-     "status": "in Arbeit",
-     "zustand": "in Arbeit",
-     "tage": 2
+     "status": "verarbeitet (Beleg: Bibel 5.4 Nr. 12 25bf2db, Fertig immer unten aa289a4; Linie os-p03-nuessje P03-I7, 30.11.)",
+     "zustand": "verarbeitet",
+     "tage": 5
     },
     {
      "datei": "2026-11-25-kein-cringe-storytelling.md",
      "titel": "Kein Storytelling über dem Survey (Chris, 25.11.2026)",
-     "status": "in Arbeit",
-     "zustand": "in Arbeit",
-     "tage": 2
+     "status": "verarbeitet (Beleg: Drehbuch ohne Rahmengeschichte 98bf38c, Leitidee ee1e2b2, Bibel 5.4 Nr. 11; Linie os-p03-nuessje P03-I1, 30.11.)",
+     "zustand": "verarbeitet",
+     "tage": 5
     },
     {
      "datei": "2026-11-25-keine-beispiele-schritt-fuer-schritt.md",
      "titel": "Rückmeldung 25.11.2026 · Keine Beispiele, nur was gefragt ist, Schritt für Schritt mit Gesamtbild",
-     "status": "in Arbeit (Kundenseite ohne Beispiele, Kopierknopf; Chris füllt aus, dann Bau aus seinen Antworten)",
-     "zustand": "in Arbeit",
-     "tage": 2
+     "status": "verarbeitet (Beleg: Eingaben der Marke kunde/eingaben/nuessje-strawberry-cheesecake.json, Bau daraus (X12), Survey p03; Reihenfolge Input, Shaping, Bau ist eingehalten, 30.11.)",
+     "zustand": "verarbeitet",
+     "tage": 5
     },
     {
      "datei": "2026-11-25-kundeninput.md",
      "titel": "Rückmeldung 25.11.2026 · Kunden-Input vor Launch, geschlossene Fragen durch Vorgaben der Marke",
      "status": "verarbeitet (Vorgaben der Marke in allen 76 Vorlagen, 308 Eingaben, 80 geschlossene Fragen; Kundenseite https://claude.ai/artifact/EPmM2RPqVwg12WXVikmQph, Quelle kunde/)",
      "zustand": "verarbeitet",
-     "tage": 2
+     "tage": 5
     },
     {
      "datei": "2026-11-25-kundenseite-unbedienbar.md",
      "titel": "Rückmeldung 25.11.2026 · Kundenseite nicht verständlich, nicht bedienbar",
-     "status": "in Arbeit (Kundenseite neu je Auftrag: Briefing vorausgefüllt, nur fehlende Angaben nach Thema, Fragen der Surveys aufklappbar; wartet auf Chris' Urteil)",
+     "status": "in Arbeit, wartet auf Chris: Urteil zur neu gebauten Kundenseite je Auftrag (Vorschlag: nur ansehen, wenn der nächste echte Kunden-Input ansteht, bis dahin parken)",
      "zustand": "in Arbeit",
-     "tage": 2
+     "tage": 5
     },
     {
      "datei": "2026-11-25-logos-zeigen.md",
      "titel": "Keine Logos in Markenfragen (Chris, 25.11.2026)",
-     "status": "in Arbeit",
-     "zustand": "in Arbeit",
-     "tage": 2
+     "status": "verarbeitet (Beleg: E32 7d17df2, Logos aus offiziellen Quellen 131fca1 und 876164c; Linie os-p03-nuessje P03-I8, 30.11.)",
+     "zustand": "verarbeitet",
+     "tage": 5
     },
     {
      "datei": "2026-11-25-methodik-wording.md",
      "titel": "Rückmeldung 25.11.2026 · Methodik-Wording zu kompliziert, Timing am Produkt erklären",
      "status": "verarbeitet (Ablauf mit Produktzustand je Kontakt, Glossar, Klartext je Etappe: https://claude.ai/artifact/BbuAWwkmX4vWUxLSkTg8Lf, Kopie in mittel/simulationen/)",
      "zustand": "verarbeitet",
-     "tage": 2
+     "tage": 5
     },
     {
      "datei": "2026-11-25-produktbild-promo-statt-leerer-flaeche.md",
      "titel": "Erwartungsfrage: Product Shot oder Werbemotiv statt leerer Fläche (Chris, 25.11.2026)",
-     "status": "in Arbeit",
-     "zustand": "in Arbeit",
-     "tage": 2
+     "status": "verarbeitet (Beleg: Video 032902c, Werbung im Handy ccfc227, Handy präziser 2f08459, Video groß a5a416c; Linie os-p03-nuessje P03-I9, I10, I31, 30.11.)",
+     "zustand": "verarbeitet",
+     "tage": 5
     },
     {
      "datei": "2026-11-25-shaping-sprache-kanaele.md",
      "titel": "Rückmeldung 25.11.2026 · Shaping: Sprache grundlegend, Kanäle und Creator, holistisch",
      "status": "verarbeitet (Leitfaden, Prüfwerkzeug, Research Kanäle mit 22 Bausteinen, Shaping nüssje: 52 von 61 Fragen neu, 13 Bausteine; wartet auf Chris' Urteil)",
      "zustand": "verarbeitet",
-     "tage": 2
+     "tage": 5
     },
     {
      "datei": "2026-11-25-survey-sagt-was-zu-tun-ist.md",
      "titel": "Rückmeldung 25.11.2026 · Der Survey muss sagen, was der User womit und wann tut",
      "status": "verarbeitet (Ansage und Produktzustand je Etappe in allen 76 Vorlagen, Pflicht im Prüfwerkzeug)",
      "zustand": "verarbeitet",
-     "tage": 2
+     "tage": 5
     },
     {
      "datei": "2026-11-25-was-ist-dein-produkt.md",
      "titel": "Rückmeldung 25.11.2026 · „Was ist dein Produkt?!!“",
      "status": "verarbeitet (Produkt und Use Case in bibliothek/README.md oben; G25 um Produktsatz und Use Case geschärft)",
      "zustand": "verarbeitet",
-     "tage": 2
+     "tage": 5
     },
     {
      "datei": "2026-11-25-wo-sind-die-surveys.md",
      "titel": "Rückmeldung 25.11.2026 · „Wie viele surveys sind jetzt in meiner Bibliothek?“",
      "status": "verarbeitet (25.11.: 76 fertige Surveys in bibliothek/vorlagen/, Prüfung 0 Fehler)",
      "zustand": "verarbeitet",
-     "tage": 2
+     "tage": 5
     },
     {
      "datei": "2026-11-26-anker-produkt-statt-generischer-nuss.md",
      "titel": "Anker nach Bedeutung: konkretes Produkt zeigt den Product Shot, nicht die generische Nuss (Chris, 26.11.2026)",
-     "status": "in Arbeit",
-     "zustand": "in Arbeit",
-     "tage": 1
+     "status": "verarbeitet (Beleg: Harness gegen Rückfälle d22b080 mit Pflichtkopf, Hook brief-pruefen.mjs, werkzeug/rueckfall.mjs; Anker E34 ed7f593, 30.11.)",
+     "zustand": "verarbeitet",
+     "tage": 4
     },
     {
      "datei": "2026-11-26-aquarell-farbe-aus-packshot.md",
      "titel": "Aquarell am Packshot beißt sich: Grundfarbe ist die dominante Farbe des Shots (Chris, 26.11.2026)",
      "status": "verarbeitet (OS: Vision III 26.11., P03-I28, Messung werkzeug/shot-farbe.py, Laufzeit app/src/os/shotfarbe.js, Pixelprobe",
      "zustand": "verarbeitet",
-     "tage": 1
+     "tage": 4
     },
     {
      "datei": "2026-11-26-klaegs-action-window.md",
      "titel": "Klägs: Aktion in den ersten 1 bis 2 Sekunden, danach ruhiger (Chris, 26.11.2026)",
-     "status": "in Arbeit",
-     "zustand": "in Arbeit",
-     "tage": 1
+     "status": "verarbeitet (Beleg: Gate G30, pruefstand/aktionsfenster.mjs, QM-Loop-Logs in gehirn/mittel/qm-loops/, 30.11.)",
+     "zustand": "verarbeitet",
+     "tage": 4
     },
     {
      "datei": "2026-11-26-nachfrage-mit-bezug.md",
      "titel": "Nachfrage zur offenen Option: Bezug sichtbar machen, ein Flow (Chris, 26.11.2026)",
-     "status": "in Arbeit",
-     "zustand": "in Arbeit",
-     "tage": 1
+     "status": "verarbeitet (Beleg: E35, Baustein nachfrage 20024c6, pruefstand/nachfrage.mjs; Linie os-p03-nuessje P03-I15, 30.11.)",
+     "zustand": "verarbeitet",
+     "tage": 4
     },
     {
      "datei": "2026-11-26-ohne-obergrenze.md",
      "titel": "Verbrauch: diese Runde ohne Obergrenze (Chris, 26.11.2026)",
      "status": "verarbeitet",
      "zustand": "verarbeitet",
-     "tage": 1
+     "tage": 4
     },
     {
      "datei": "2026-11-26-regler-billig-tutorial-pole.md",
      "titel": "Regler (Rad der Markeneinstellung): billig, uneinheitlich, ohne Bedienhilfe, Pole zu weit weg (Chris, 26.11.2026)",
-     "status": "in Arbeit",
-     "zustand": "in Arbeit",
-     "tage": 1
+     "status": "verarbeitet (Beleg: Learning L-25 in qm-loops/LEARNINGS.md, Bedienhilfe bedienhilfe.js, Regler 859511a und 574dd70; Linie os-p03-nuessje P03-I13, I16, I26, 30.11.)",
+     "zustand": "verarbeitet",
+     "tage": 4
     },
     {
      "datei": "2026-11-26-regler-worte-und-klaegs-stimmung.md",
      "titel": "Regler: Stufe beim Ziehen als Wort einblenden, Klägs begleitet mit wechselnder Stimmung (Chris, 26.11.2026)",
-     "status": "in Arbeit",
-     "zustand": "in Arbeit",
-     "tage": 1
+     "status": "verarbeitet (Beleg: E37, Stufenworte 859511a, Zwischenwörter 06d818e (E38 Nr. 1), Zug-Gesichter b2dbccc (X15); Linie os-p03-nuessje P03-I19, I23, 30.11.)",
+     "zustand": "verarbeitet",
+     "tage": 4
     },
     {
      "datei": "2026-11-26-scratch-card-statt-aufreissen.md",
      "titel": "Testerkarte als Scratch-Card statt „Aufreißen“, pompöser Reward, Sammlung zeigen; Fable nur hierfür (Chris, 26.11.2026)",
-     "status": "in Arbeit",
+     "status": "in Arbeit, wartet auf Chris: Rubbelkarte (Erhalt und Sammlung, 0a1f8a9) am Gerät abnehmen (Vorschlag: ein Gesamturteil an der Vorschau claude-mein-anbindung, E39)",
      "zustand": "in Arbeit",
-     "tage": 1
+     "tage": 4
     },
     {
      "datei": "2026-11-26-tagesfrage-ohne-produkt.md",
      "titel": "Tagesfrage ohne Produkt und mit leerem Rahmen; alte Survey-Fragmente überall aktualisieren (Chris, 26.11.2026)",
-     "status": "in Arbeit",
+     "status": "in Arbeit (Mein-Bereich: Profil läuft über das OS; die Tagesfragen und Test-Etappen folgen als B1 im Plan gehirn/kurz/plan-mein-anbindung.md, E40)",
      "zustand": "in Arbeit",
-     "tage": 1
+     "tage": 4
     },
     {
      "datei": "2026-11-26-testerkarten-verwenden.md",
      "titel": "Testerkarten aus Mein SNÄGS im Survey verwenden, für fehlende Produkte selbst erzeugen (Chris, 26.11.2026)",
-     "status": "in Arbeit",
-     "zustand": "in Arbeit",
-     "tage": 1
+     "status": "verarbeitet (Beleg: Kartensystem als Kopie 1a37b40, werkzeug/karten-abgleich.mjs, Regel TESTERKARTEN 1.0.0; Linie os-p03-nuessje P03-I17, 30.11.)",
+     "zustand": "verarbeitet",
+     "tage": 4
     },
     {
      "datei": "2026-11-26-visuelle-anker-statt-einlesen.md",
      "titel": "Visuelle Anker: Gegenstand illustrieren, Schlüsselwort im Titel markieren (Chris, 26.11.2026)",
-     "status": "in Arbeit",
-     "zustand": "in Arbeit",
-     "tage": 1
+     "status": "verarbeitet (Beleg: E34 ed7f593, Leitmotiv „Sekunden sparen“ in der Design-Bibel, Learning L-16, 30.11.)",
+     "zustand": "verarbeitet",
+     "tage": 4
     },
     {
      "datei": "2026-11-26-zoom-naeher-ans-produkt-riechen.md",
      "titel": "Produkt-Zoom, näher ans Produkt, beim Geruch Nase oder schnuppernder Klägs (Chris, 26.11.2026)",
-     "status": "in Arbeit",
-     "zustand": "in Arbeit",
-     "tage": 1
+     "status": "verarbeitet (Beleg: Lupe 859511a, Drehteller 627bc18 (E38 Nr. 2), Lupe an der Dose f0fb362, Schnuppern bcf7731; Linie os-p03-nuessje P03-I20, I24, 30.11.)",
+     "zustand": "verarbeitet",
+     "tage": 4
     },
     {
      "datei": "2026-11-27-farbe-korrelation.md",
      "titel": "Falsche Farbe an den Häkchen: zeigt die Korrelation zum Produkt nicht (Chris, 27.11.2026)",
      "status": "verarbeitet (S6 8b95068: Generator 0.14.0 anker.farbe: \"shot\" bei Bezug Testprodukt, Laufzeit setzt die Shot-Farbe für Marker, Lasur, Tupfer, Spuren, Nadel; Probe der ganzen Frage in pruefstand/shotfarbe.mjs 1.1.0; G33)",
      "zustand": "verarbeitet",
-     "tage": 0
+     "tage": 3
     },
     {
      "datei": "2026-11-27-versiegeln-neu.md",
      "titel": "„Test versiegeln“ wegwerfen, Versiegelung neu und hochwertig (Chris, 27.11.2026)",
-     "status": "in Arbeit (Lead 27.11., Auftrag an Siegel-Agent, Opus)",
+     "status": "in Arbeit, wartet auf Chris: neues Versiegeln (Testbogen mit Siegel, 3175733) am Gerät abnehmen (Vorschlag: Vorschau claude-mein-anbindung ansehen; dazu Brief-Ziel und 14 Münzen gegen das Wiki klären)",
      "zustand": "in Arbeit",
-     "tage": 0
+     "tage": 3
     },
     {
      "datei": "2026-11-27-video-zu-klein.md",
      "titel": "Video im Handy viel zu klein, Anweisung doppelt (Chris, 27.11.2026)",
      "status": "verarbeitet (Lead 27.11.: ladung 1.9.0, spur 1.3.0, rad 1.6.0, Kampagne; P03-I31)",
      "zustand": "verarbeitet",
+     "tage": 3
+    },
+    {
+     "datei": "2026-11-30-dashboard-tickets.md",
+     "titel": "Dashboard OS: Tickets offen/geschlossen, Antworten und Prompten je Zeile, Plan (Chris, 30.11.2026)",
+     "status": "in Arbeit, wartet auf Chris: Blick auf die Ticket-Ansicht in der Vorschau (T1 3febb0f Ansicht mit Zustand, Antwort, Prompt, Plan-Prompt; T2 cf071f1 Sichtung: 56 offen, 23 wartet, 53 geschlossen)",
+     "zustand": "in Arbeit",
      "tage": 0
     }
    ]
@@ -890,16 +897,1602 @@
    "aenderungen": 134
   }
  },
+ "tickets": [
+  {
+   "id": "S1",
+   "typ": "Schleife",
+   "titel": "Betrieb: bis auf 3D-Weg entschieden",
+   "text": "Betrieb: bis auf 3D-Weg entschieden (24.11., E19 bis E24). Offen nur noch: Ingest-Agent für beliebige Formate (Sprachnachricht, PDF, Excel, Mail) mit Wahl „umformulieren und anordnen“ oder „genauso übernehmen“",
+   "zustand": "offen",
+   "status": "",
+   "seit": "2026-11-19",
+   "alterTage": 11,
+   "quelle": "gehirn/mittel/schleifen.md:8",
+   "naechster": "Ingest-Agent für beliebige Formate (Sprachnachricht, PDF, Excel, Mail) mit Wahl „umformulieren und anordnen“ oder „genauso übernehmen“ (E19) als Teil des Builds mit Agents (S21) bauen; Feld ingest im Schema. Der strukturierte Eingang läuft schon (Kundenseite, werkzeug/auftrag-bauen.mjs, Mein-Eingang eingang/mein-profil/)."
+  },
+  {
+   "id": "S2",
+   "typ": "Schleife",
+   "titel": "Prinzipien sind Fassung 0",
+   "text": "Prinzipien sind Fassung 0. Die Quellen (ANFORDERUNGEN, QUEST-BRAIN, Research, Labor-Gedächtnis, dazu jetzt docs/KONZEPT-R9-FRAGEN.md und KONZEPT-R10-ERSTEINDRUCK.md in Mein SNÄGS) sind nicht vollständig destilliert",
+   "zustand": "offen",
+   "status": "",
+   "seit": "2026-11-19",
+   "alterTage": 11,
+   "quelle": "gehirn/mittel/schleifen.md:9",
+   "naechster": "Alle Dateien in lang/quellen/ lesen, prinzipien.md auf Fassung 1 bringen, Widersprüche benennen (z. B. G5 „keine Zahl“ gegen „+4 Punkte“ im Mitgliederbereich). Lesearbeit, kein Feinschliff (E39), Sonnet genügt."
+  },
+  {
+   "id": "S5",
+   "typ": "Schleife",
+   "titel": "Gates ohne Skript",
+   "text": "Gates ohne Skript: G4, G6 bis G10 ganz; G2, G3, G5 für Produkttest und Quick-Check",
+   "zustand": "wartet auf Chris",
+   "status": "",
+   "seit": "2026-11-19",
+   "alterTage": 11,
+   "quelle": "gehirn/mittel/schleifen.md:10",
+   "naechster": "wartet auf Chris: überholt durch E39 Regel 3 (keine neuen Messwerkzeuge, die keinen sichtbaren Fehler beheben), Vorschlag schließen; G4, G6 bis G10 bleiben Sichtprüfung am Bild, G2 und G3 messen pruefstand/spiel.mjs für alle Surveys aus Daten"
+  },
+  {
+   "id": "S7",
+   "typ": "Schleife",
+   "titel": "Demo-Surveys: „da geht aber noch was“",
+   "text": "Demo-Surveys: „da geht aber noch was“ bei Haptik und Psychologie",
+   "zustand": "wartet auf Chris",
+   "status": "",
+   "seit": "2026-11-19",
+   "alterTage": 11,
+   "quelle": "gehirn/mittel/schleifen.md:11",
+   "naechster": "wartet auf Chris: überholt durch E39 Regel 2 (keine Feinschliff-Runden) und die Entscheide X3 bis X5, Vorschlag schließen; Haptik und Psychologie laufen jetzt über die Linie os-p03-nuessje und Chris' Rückmeldungen"
+  },
+  {
+   "id": "S8",
+   "typ": "Schleife",
+   "titel": "OS ist die Quelle des Surveys",
+   "text": "OS ist die Quelle des Surveys (E25, 24.11.). Labor (Website, Business-Seite) führt ihn noch selbst",
+   "zustand": "offen",
+   "status": "",
+   "seit": "2026-11-19",
+   "alterTage": 11,
+   "quelle": "gehirn/mittel/schleifen.md:12",
+   "naechster": "Abgleich umdrehen: labor-abgleich.mjs <labor> gegen website-v3 77bab1c laufen lassen (Labor hat die Klägs-Befunde behoben, S26), Abweichungen in app/HERKUNFT.md ablösen, danach dem Labor die Liste der Dateien geben, die dort noch alt sind"
+  },
+  {
+   "id": "S9",
+   "typ": "Schleife",
+   "titel": "Am echten iPhone ungeprüft",
+   "text": "Am echten iPhone ungeprüft. Die Cloud hat kein WebKit. Neu dazu: spiel.html?s=beispiel-nuessje-kurztest",
+   "zustand": "wartet auf Chris",
+   "status": "",
+   "seit": "2026-11-19",
+   "alterTage": 11,
+   "quelle": "gehirn/mittel/schleifen.md:13",
+   "naechster": "wartet auf Chris: iPhone-Test (Cloud hat kein WebKit) (Vorschlag: Vorschau https://christo-malaga.github.io/snaegs-staging/vorschau/survey-os/claude-mein-anbindung/ am iPhone öffnen, p03 und Kurztest einmal spielen, Befund sagen)"
+  },
+  {
+   "id": "S10",
+   "typ": "Schleife",
+   "titel": "Framework-Paket: Quelle ist Chris' lokales Framework-Repo",
+   "text": "Framework-Paket: Quelle ist Chris' lokales Framework-Repo. Hier liegt der Stand vom 17.11. (G14 grün)",
+   "zustand": "wartet auf Chris",
+   "status": "",
+   "seit": "2026-11-19",
+   "alterTage": 11,
+   "quelle": "gehirn/mittel/schleifen.md:14",
+   "naechster": "wartet auf Chris: lokal cloud-sync um dieses Repo erweitern und .claude/framework-inbox/ abholen (drei Dateien, 24. und 26.11.) (Vorschlag: bei der nächsten lokalen Sitzung); hier liegt der Stand vom 17.11. (G14 grün)"
+  },
+  {
+   "id": "S12",
+   "typ": "Schleife",
+   "titel": "Alte Branches",
+   "text": "Alte Branches markiert als überflüssig (E27), Löschen ist Aufgabe lokaler Sessions",
+   "zustand": "wartet auf Chris",
+   "status": "",
+   "seit": "2026-11-19",
+   "alterTage": 11,
+   "quelle": "gehirn/mittel/schleifen.md:15",
+   "naechster": "wartet auf Chris: überflüssige Branches löschen, aus der Cloud nicht möglich (origin/claude/dashboard-vorschau und origin/claude/lead-struktur bestehen am 30.11. noch) (Vorschlag: die Befehle aus kurz/lokal-erinnerungen.md lokal ausführen); danach Zeile streichen"
+  },
+  {
+   "id": "S13",
+   "typ": "Schleife",
+   "titel": "Format-Baukasten: das OS führt ab 24.11",
+   "text": "Format-Baukasten: das OS führt ab 24.11. (E25). Mein SNÄGS holt künftig von hier. Befund für dort: regeln.js textFehler erkennt „öffnen“ nie (Wortgrenze vor „ö“)",
+   "zustand": "offen",
+   "status": "",
+   "seit": "2026-11-20",
+   "alterTage": 10,
+   "quelle": "gehirn/mittel/schleifen.md:16",
+   "naechster": "Fehler hier im Baukasten beheben (am 30.11. bestätigt: textFehler(\"Das Paket öffnen\") meldet nichts, \\b vor „ö“ greift in JavaScript nie), Mein-SNÄGS-Session informieren, Abgleich-Richtung umdrehen. 25.11.: lecker und sauer stehen jetzt in der Liste SPIEGEL statt in NIE_AUF_ANTWORT (E19, Groot); die Prüfung der Kopie site/mein/formate/klaegs.js meldet „lecker“ an einer Wahl dadurch nicht mehr …"
+  },
+  {
+   "id": "S14",
+   "typ": "Schleife",
+   "titel": "Kampagne aus Daten: läuft, Reste offen",
+   "text": "Kampagne aus Daten: läuft, Reste offen (E17). Erzeugte Surveys spielen auf der Kampagne. Offen: Der nüssje-Run selbst liegt noch nicht als Datensatz vor; hotspot läuft nur für die nüssje-Dose (feste Bereiche), lupe gar nicht; das Profil nach Level 1 gibt es nur im nüssje-Run; der Text der Testkarten („Alle zwei gesammelt“) und die Boss-Teile sind generisch",
+   "zustand": "offen",
+   "status": "",
+   "seit": "2026-11-20",
+   "alterTage": 10,
+   "quelle": "gehirn/mittel/schleifen.md:17",
+   "naechster": "Offen vom 20.11.: hotspot mit Bereichen und Koordinaten aus dem Produkt (Bedarf Prio 2), lupe entkoppeln (Bedarf Prio 2), Durchspiel-Skript auch für survey.html (nach E39 nur, wenn ein sichtbarer Fehler es verlangt). Erledigt seit dem Eintrag: nüssje-Run als Datensatz (p03), Testkarten (E38 Nr. 3, 1a37b40), Boss durch Versiegeln ersetzt (3175733)."
+  },
+  {
+   "id": "S16",
+   "typ": "Schleife",
+   "titel": "Ereignis-Katalog und Antworten",
+   "text": "Ereignis-Katalog und Antworten: Die Formate melden Ereignisse und Messwerte nur in ein Protokoll im Browser (adapter/os.js); der Katalog der Ereignisse aus Mein SNÄGS ist nicht übernommen, Antworten haben kein Ziel",
+   "zustand": "wartet auf Chris",
+   "status": "",
+   "seit": "2026-11-20",
+   "alterTage": 10,
+   "quelle": "gehirn/mittel/schleifen.md:18",
+   "naechster": "wartet auf Chris: überholt durch E21 (Speicher und Auswertung baut ein anderes Team, das OS liefert nur die Schnittstelle) und E40 (Brücke und Momente bleiben bei Mein SNÄGS), Vorschlag schließen; Katalog der Ereignisse übernehmen, sobald das Backend-Team die Schnittstelle braucht"
+  },
+  {
+   "id": "S17",
+   "typ": "Schleife",
+   "titel": "Asset-Datenbank und Mein SNÄGS wissen noch nichts vom neuen Stand",
+   "text": "Asset-Datenbank und Mein SNÄGS wissen noch nichts vom neuen Stand. surveys/README.md der Asset-Datenbank nennt templates/, schema/, generator/ als „im Aufbau“; die Beispiel-Produktbilder (Mondbeere, Kieselfein, zwei nüssje-Sorten) liegen jetzt auch in app/public/produkte/",
+   "zustand": "offen",
+   "status": "",
+   "seit": "2026-11-20",
+   "alterTage": 10,
+   "quelle": "gehirn/mittel/schleifen.md:19",
+   "naechster": "surveys/README.md der Asset-Datenbank sagt am 30.11. noch „im Aufbau“ (Stand e00bbe3), obwohl main seit 24.11. das Fundament trägt: Verweis nachziehen, sobald snaegs-social-assets mit Schreibrecht an der Session hängt (add_repo, access „push“); Bilder langfristig aus der Datenbank beziehen (E4)"
+  },
+  {
+   "id": "S18",
+   "typ": "Schleife",
+   "titel": "Leben und Gefühl mit QM",
+   "text": "Leben und Gefühl mit QM (E19): Spiegeln beim Ziehen und nach der Antwort erlaubt. QM-Analyse vom 24.11.: von 41 wertfähigen Momenten sind 37 nicht authentisch belegt; leben.js spielt Gold-Gefühle auf Antworten und verlegen (liest sich als „nervös“); Spiegeln geht nur bei Skalen",
+   "zustand": "offen",
+   "status": "",
+   "seit": "2026-11-20",
+   "alterTage": 10,
+   "quelle": "gehirn/mittel/schleifen.md:20",
+   "naechster": "Spiegel gebaut (Liste SPIEGEL, Spiegel im Zug E37, Zug-Gesichter X15 b2dbccc; die Gesichter selbst stehen als Frage in X15). Offen: Rest der Bauliste der zehn Reaktionen (lang/research/2026-11-24-klaegs-repertoire-qm.md, Abschnitt 5) gegen den Stand abgleichen; nach E39 nur, was ein sichtbarer Fehler verlangt"
+  },
+  {
+   "id": "S19",
+   "typ": "Schleife",
+   "titel": "Demo-Surveys nach den Engine-Änderungen nur per Rauchtest geprüft",
+   "text": "Demo-Surveys nach den Engine-Änderungen nur per Rauchtest geprüft. kampagne.js, Kampagne.jsx, LevelStart, LevelClear, Loot, Start, Testkarte lesen jetzt wahlweise eine Spec; ohne Spec soll alles gleich bleiben",
+   "zustand": "wartet auf Chris",
+   "status": "",
+   "seit": "2026-11-20",
+   "alterTage": 10,
+   "quelle": "gehirn/mittel/schleifen.md:21",
+   "naechster": "wartet auf Chris: überholt durch E39 Regel 3 (Durchspiel-Skript wäre ein neues Messwerkzeug) und S8 (die Änderungen an den Engine-Dateien stehen als Abweichung in app/HERKUNFT.md und gehen im Abgleich auf), Vorschlag schließen"
+  },
+  {
+   "id": "S20",
+   "typ": "Schleife",
+   "titel": "3D-Weg offen",
+   "text": "3D-Weg offen (E22): Modell von der Marke; Alternativen Open-World-Engines aus Fotos oder Blender MCP, nie generische Foto-Engines",
+   "zustand": "wartet auf Chris",
+   "status": "",
+   "seit": "2026-11-24",
+   "alterTage": 6,
+   "quelle": "gehirn/mittel/schleifen.md:22",
+   "naechster": "wartet auf Chris: 3D-Weg wählen (Modell der Marke, Open-World-Engine aus Fotos oder Blender MCP, nie generische Foto-Engines, E22) (Vorschlag: bis ein Auftrag 3D braucht bei freigestellten Packshots bleiben, dann entscheiden)"
+  },
+  {
+   "id": "S21",
+   "typ": "Schleife",
+   "titel": "Kunden-Survey als Build mit Agents",
+   "text": "Kunden-Survey als Build mit Agents (E23): Ingest, Analyse der Ziele, Level und Gesten, Bau fehlender Elemente, Einbau von Produkt und Marke, Klägs, QM. Heute macht der Generator nur die Zuordnung",
+   "zustand": "offen",
+   "status": "",
+   "seit": "2026-11-24",
+   "alterTage": 6,
+   "quelle": "gehirn/mittel/schleifen.md:23",
+   "naechster": "Ablauf als Team-Konfiguration mit Rollen und Gates in generator/README.md (Kreislauf 1) beschreiben; zwei Läufe liegen vor, die als Vorlage taugen: nüssje p03 (kunde/build/…) und Mein-Profil (E40, Kette in kurz/plan-mein-anbindung.md)"
+  },
+  {
+   "id": "S22",
+   "typ": "Schleife",
+   "titel": "Pflege-Loop wöchentlich",
+   "text": "Pflege-Loop wöchentlich (E24)",
+   "zustand": "wartet auf Chris",
+   "status": "",
+   "seit": "2026-11-24",
+   "alterTage": 6,
+   "quelle": "gehirn/mittel/schleifen.md:24",
+   "naechster": "wartet auf Chris: Pflege-Loop (E24) einrichten oder schließen, weil E39 „keine Agents über Nacht ohne konkreten Auftrag“ verlangt (Vorschlag: schließen; die Pflege läuft auf Zuruf mit dem Lagebild npm run lage); eine geplante Session gibt es nicht (30.11.)"
+  },
+  {
+   "id": "S23",
+   "typ": "Schleife",
+   "titel": "Research Markenfragen",
+   "text": "Research Markenfragen: drei Stränge, kein gemeinsamer Katalog, keine Standardfragen, Skalen in vier Formen, keine echten Antworten (lang/research/2026-11-24-markenfragen.md)",
+   "zustand": "wartet auf Chris",
+   "status": "",
+   "seit": "2026-11-24",
+   "alterTage": 6,
+   "quelle": "gehirn/mittel/schleifen.md:25",
+   "naechster": "wartet auf Chris: überholt durch S24 (ersetzt den Weg von S23) und die Bibliothek bibliothek/ (485 Einträge, Prüfbericht 25.11.), Vorschlag schließen"
+  },
+  {
+   "id": "S25",
+   "typ": "Schleife",
+   "titel": "Bibliothek ausgeliefert, Pretest offen",
+   "text": "Bibliothek ausgeliefert, Pretest offen: 106 Wortlaute „Entwurf, Pretest nötig“, 127 Testpunkte, Nutzungsrechte mit Entscheidungen für Chris (bibliothek/PRUEFBERICHT.md, pretest.md, nutzungsrechte.md)",
+   "zustand": "wartet auf Chris",
+   "status": "",
+   "seit": "2026-11-24",
+   "alterTage": 6,
+   "quelle": "gehirn/mittel/schleifen.md:26",
+   "naechster": "wartet auf Chris: Nutzungsrechte entscheiden (bibliothek/nutzungsrechte.md, 49 Entscheidungen in PRUEFBERICHT.md Abschnitt 7, 23 davon vor dem ersten Einsatz) und Start des Pretests (pretest.md) freigeben (Vorschlag: zuerst die 23, die vor dem ersten Einsatz stehen; Wortlaute nach Ergebnis freigeben)"
+  },
+  {
+   "id": "S26",
+   "typ": "Schleife",
+   "titel": "Befunde für die Quelle snaegs-relaunch (Labor, Klägs-Engine), noch nicht gemeldet",
+   "text": "Befunde für die Quelle snaegs-relaunch (Labor, Klägs-Engine), noch nicht gemeldet: (1) rebrand-lab/src/klecks/leitmotiv.js Zeile 579 (const p = zustand.spitze();, Stand 1d1c32e) läuft weiter, auch wenn der Takt schon abgebrochen ist (Groot II/III); (2) klecks-fuehrung.js sitz() sucht 6 bis 94 %, klemmt auf den Bildrand und bleibt dort, liegt der Körper im Kopf, weicht die Führung auf eine beliebige freie Stelle aus (Mein SNÄGS, Mantis III, Ursache „Klägs flach am Rand“); (3) platz() springt auch bei weiten Wegen im Bogen über Titel und Produkt, wechsle() geht durchs Papier; (4) lasur.js …",
+   "zustand": "offen",
+   "status": "",
+   "seit": "2026-11-26",
+   "alterTage": 4,
+   "quelle": "gehirn/mittel/schleifen.md:28",
+   "naechster": "27.11. 00:10 an die Relaunch-Session gemeldet (alle Punkte); 27.11. 12:27: Labor meldet 1 bis 18 behoben und live (website-v3 Merge 77bab1c, Gedächtnis efdda9a, Deploy 41a74c6); neue APIs: klecks.rolle(name, { R }), useLasur(ref, { farbe: \"#hex\" }) bzw. --sk-lasur-farbe, shotfarbe.js im Labor, woerterGanz/zeilePasst in survey-muster/woerter.js, Rand und Wege in …"
+  },
+  {
+   "id": "S27",
+   "typ": "Schleife",
+   "titel": "Befund für Mein SNÄGS (Testerkarten, Kopie app/site/mein/karten3d/, hier unverändert), L-28",
+   "text": "Befund für Mein SNÄGS (Testerkarten, Kopie app/site/mein/karten3d/, hier unverändert), L-28: Der Fond der Testerkarte ist eine Lasur in der Markenfarbe (kern/bauplan.js Regel 2: Markenfarbe, bei schwachem Kontrast der Akzent), nicht in der dominanten Farbe des Packshots, der auf der Karte steht. Bei nüssje Strawberry Cheesecake liegen beide im selben Farbton (Marke #D80A17, Shot #d97c72), bei Chili Lime (Shot #d8e4a0) oder einer Marke mit Akzent-Tausch (nüssje-Akzent Blau #01379B) nicht. Die Rahmen in Materialfarbe (Gold, Violett) sind Material, keine Inszenierung. Vision III hat nur die …",
+   "zustand": "offen",
+   "status": "",
+   "seit": "2026-11-26",
+   "alterTage": 4,
+   "quelle": "gehirn/mittel/schleifen.md:29",
+   "naechster": "Mein hat den Fond der Testerkarte nach farbeShot umgestellt (snaegs-member-area main, 9a7eec3, kern/bauplan.js Zeile 111). Die Kopie hier (app/site/mein/karten3d/) ist noch alt: node werkzeug/karten-abgleich.mjs <pfad-zu-snaegs-member-area> --holen, Karten neu backen, Build und Rauchtest"
+  },
+  {
+   "id": "X1",
+   "typ": "Experiment",
+   "titel": "Klägs verdeckt das Ende langer Fragetitel",
+   "text": "Bei „Würdest du die Sorte weiterempfehlen?“ und „Wie oft isst du Nuss-Snacks?“ sitzt Klägs auf den letzten",
+   "zustand": "geschlossen",
+   "status": "entschieden (erledigt, Beleg: Klägs nie über Text 3619ace und dffb116, Gate G28, X14 Stand Groot II, 26.11.)",
+   "seit": "2026-11-26",
+   "alterTage": 4,
+   "quelle": "gehirn/mittel/experimente.md:11",
+   "naechster": "am Gerät prüfen, ob er dort nur kurz landet; dann Regel in der Führung (Labor) oder Hinweis im Generator."
+  },
+  {
+   "id": "X2",
+   "typ": "Experiment",
+   "titel": "Anweisung läuft unter Klägs",
+   "text": "Die Anweisung („Dreh am Rad und lass los. Oder tipp ein Ende an.“) wird rechts von Klägs überdeckt, wenn er",
+   "zustand": "geschlossen",
+   "status": "entschieden (erledigt, Beleg: Anweisung und Klägs-Sitz in dffb116 (Hinweis vor dem Knopfrand, Schrift je Schirm), P03-I21 H2, 26.11.)",
+   "seit": "2026-11-26",
+   "alterTage": 4,
+   "quelle": "gehirn/mittel/experimente.md:19",
+   "naechster": "im Labor prüfen, ob das im Produkttest gleich ist; dann eine Stelle für beide."
+  },
+  {
+   "id": "X3",
+   "typ": "Experiment",
+   "titel": "Mechanik „kette“ wirkt mit sechs Wörtern leer",
+   "text": "Sechs Zettel in zwei Reihen mit viel leerer Fläche darüber; die Leine oben zeigt nur zwei Klammern.",
+   "zustand": "geschlossen",
+   "status": "entschieden (seit generator 0.2.0 wählt die Regel „andere Wirkung als zuvor“ für zwei aus sechs die Tasche)",
+   "seit": "2026-11-20",
+   "alterTage": 10,
+   "quelle": "gehirn/mittel/experimente.md:26",
+   "naechster": "beide Varianten nebeneinander aufnehmen, Chris entscheiden lassen; Ergebnis als Regel in generator/regeln.js."
+  },
+  {
+   "id": "X4",
+   "typ": "Experiment",
+   "titel": "Zwei Skalen spielen stufenlos, die Marke fragt mit 5 und 7 Stufen",
+   "text": "„ladung“ und „spur“ liefern 0 bis 100. Der Generator meldet es und rundet für die Auswertung.",
+   "zustand": "geschlossen",
+   "status": "entschieden (E26: Standard 0 bis 100, Stufen nach Anforderung)",
+   "seit": "2026-11-20",
+   "alterTage": 10,
+   "quelle": "gehirn/mittel/experimente.md:32",
+   "naechster": "mit S1 klären (Auswertung); sonst eine Mechanik mit festen Stufen bauen (Baustein „skala“ der Formate)."
+  },
+  {
+   "id": "X5",
+   "typ": "Experiment",
+   "titel": "Die Etappe hat keinen großen Moment am Ende",
+   "text": "Der erzeugte Survey endet mit einer ruhigen Liste der Antworten. Der nüssje-Run endet mit Boss, Testkarte",
+   "zustand": "geschlossen",
+   "status": "entschieden (E17: erzeugte Surveys laufen auf der Kampagne mit Boss und Finale)",
+   "seit": "2026-11-20",
+   "alterTage": 10,
+   "quelle": "gehirn/mittel/experimente.md:38",
+   "naechster": "Teil von Stufe 2 im Bauplan; vor S14 machbar."
+  },
+  {
+   "id": "X6",
+   "typ": "Experiment",
+   "titel": "Spiegeln nach der Antwort trifft Klägs am falschen Ort",
+   "text": "Beobachtung (20.11., ?spiegel=1): „lecker“ und „sauer“ kommen etwa 1,6 s nach der Antwort an. Dann hakt Klägs gerade das Feld im Kopf ab oder steht am Level-Ende über „Level 2 geschafft“. Das Gefühl ist da, der Ort ist falsch. Hypothese: Der Spiegel gehört in die Landung der Führung: erst spiegeln (am Ziel der Frage, 600 bis 800 ms), dann abhaken. Nächster Schritt: Chris' Ja zur Regel (E18), dann im Labor bauen.",
+   "zustand": "geschlossen",
+   "status": "entschieden (erledigt, Beleg: Chris' Ja E19 am 24.11., Spiegel aus einer Quelle 9d0d913, Spiegel im Zug E37 und X15 b2dbccc, 30.11.)",
+   "seit": "2026-11-24",
+   "alterTage": 6,
+   "quelle": "gehirn/mittel/experimente.md:45",
+   "naechster": "Chris' Ja zur Regel (E18), dann im Labor bauen."
+  },
+  {
+   "id": "X7",
+   "typ": "Experiment",
+   "titel": "Vormachen mit leerem Zettel",
+   "text": "Der leere Zettel fliegt beim ersten Ziehen je Geste zweimal ins Ziel und verschwindet bei der ersten",
+   "zustand": "wartet auf Chris",
+   "status": "wartet auf Chris: seit 20.11., überholt am 26.11. durch L-25 und die Bedienhilfe (bedienhilfe.js, Vormachen je Geste), Vorschlag schließen",
+   "seit": "2026-11-20",
+   "alterTage": 10,
+   "quelle": "gehirn/mittel/experimente.md:52",
+   "naechster": "Chris' Urteil am Gerät; dann je Geste eine eigene Vorführung im Repertoire."
+  },
+  {
+   "id": "X8",
+   "typ": "Experiment",
+   "titel": "Etwas ragt in Level 1 kurz über den rechten Rand",
+   "text": "In zwei von rund zehn Durchläufen am 20.11. war die Seite in einer Frage von Level 1 für eine Messung",
+   "zustand": "offen",
+   "status": "offen",
+   "seit": "2026-11-20",
+   "alterTage": 10,
+   "quelle": "gehirn/mittel/experimente.md:60",
+   "naechster": "Seit der Rubbelkarte (0a1f8a9) laufen die Loot-Strahlen der Vorlage in p03 nicht mehr; ungeprüft für den Kurztest. Beim nächsten vollen spiel.mjs --alle auf den Hinweis „Überstand“ achten, taucht er nicht auf, schließen (G2 misst es, G32)."
+  },
+  {
+   "id": "X9",
+   "typ": "Experiment",
+   "titel": "Systemtest „Ingest nüssje Strawberry Cheesecake“: das System liefert null Surveys",
+   "text": "Chris 25.11.: „Simuliere exakt was unser SURVEY OS jetzt macht … NUR WAS DAS REINE SYSTEM machen würde“. Auftrag: „INGEST: NÜSSJE STRAWBERRY CHEESCAKE · Scope: Produkt Test + 2 weitere Surveys (von NICHT-Testern) · Assets: 1x product Shot, 1x logo.“ Echt gelaufen: Auftrag als eingang/<auftrag>/original/auftrag.txt, dann node generator/erzeuge.mjs eingang/<auftrag> --trocken → Abbruch mit Exit 2 („Aufruf: …“), weil fragebogen.json fehlt. Befund: (1) Es gibt keinen Ingest; der Generator startet erst ab einem Fragebogen im Schema, den laut generator/README.md Schritt 3 die Session schreibt. (2) …",
+   "zustand": "geschlossen",
+   "status": "entschieden (erledigt, Beleg: Brücke Auftrag zu Fragebogen werkzeug/bruecke-fragebogen.mjs und auftrag-bauen.mjs a8f780a 25.11.; Ingest für beliebige Formate bleibt in S1)",
+   "seit": "2026-11-25",
+   "alterTage": 5,
+   "quelle": "gehirn/mittel/experimente.md:69",
+   "naechster": ""
+  },
+  {
+   "id": "X10",
+   "typ": "Experiment",
+   "titel": "Simulation mit angeschlossener Bibliothek: vier Fragebögen, keiner einsatzbereit",
+   "text": "Chris 25.11.: „Gehen wir davon aus es hat die assets …, die bibliothek wäre angeschlossen … SIMULIERE nun minutös, welche Surveys dabei herauskämen.“ Ergebnis: mittel/simulationen/2026-11-25-nuessje-strawberry-cheesecake/ (00-SIMULATION.md und vier gefüllte Fragebögen, 60 Fragen-Plätze). Befunde: Markenliste fehlt bei eigener Marke (struktureller Blocker für Bekanntheit), Merkmals- und Gefühlsliste leer, Einsetzen ohne Grammatik (Fall, Artikel), unpassende Bedingungsfragen bleiben stehen, deutsche Kaufabsicht erst nach Test, Einzelkonzept ohne Vergleichszelle nicht bewertbar, Rechtsfragen …",
+   "zustand": "wartet auf Chris",
+   "status": "wartet auf Chris: überholt durch X12 und den Bau von p03 (Chris' echter Input, Shaping, E33), Vorschlag schließen",
+   "seit": "2026-11-25",
+   "alterTage": 5,
+   "quelle": "gehirn/mittel/experimente.md:84",
+   "naechster": ""
+  },
+  {
+   "id": "X11",
+   "typ": "Experiment",
+   "titel": "Kunden-Input vor Launch: Vorgaben der Marke schließen offene Fragen",
+   "text": "Chris 25.11.: Input der Marke als automatisierter Schritt vor Launch, SNÄGS-gebrandete Kundenseite, Uploads, offene Fragen schließen (Beispiel Preiskorridor 0,50 € bis 3,99 €). Umgesetzt: Feld „kunde“ (Eingaben der Marke), „system_fuellt“ und „geschlossen“ je Frage in allen 76 Vorlagen, Pflicht in werkzeug/vorlagen-pruefen.mjs; 308 Eingaben, 80 geschlossene Fragen mit Status „Entwurf, Pretest nötig“ und Vorbehalt (R111, R45, R413). Kundenseite https://claude.ai/artifact/EPmM2RPqVwg12WXVikmQph (Quelle kunde/kundenseite.html, Daten node werkzeug/kundenseite-daten.mjs), speichert je Marke unter …",
+   "zustand": "offen",
+   "status": "offen",
+   "seit": "2026-11-25",
+   "alterTage": 5,
+   "quelle": "gehirn/mittel/experimente.md:93",
+   "naechster": "Brücke Eingaben der Marke in den Fragebogen ist gebaut (bruecke-fragebogen.mjs). Es fehlt der Pretest „offene gegen geschlossene Frage“ (gleiche Frage, Zufallsgruppen) für Preis, Anlass, Gründe; er hängt am Pretest-Start in S25."
+  },
+  {
+   "id": "X12",
+   "typ": "Experiment",
+   "titel": "Erster echter Kunden-Input (Chris als Marketer von nüssje): was die Eingaben lehren",
+   "text": "Chris 25.11. hat die Kundenseite ausgefüllt und die Antworten in den Chat kopiert (kunde/eingaben/nuessje-strawberry-cheesecake.json); werkzeug/auftrag-bauen.mjs hat daraus 61 Fragen in 4 Surveys gebaut (16 mit Antworten der Marke, 2 gestrichen). Befunde zur Eingabe: (1) Zahlfeld nimmt Text an („Täglich“ statt Anzahl) → Rückfrage nötig; (2) „Kein Preise“ in einem Preisfeld → Lesart „ohne Preis“ nur geraten; (3) eigene Marke fehlt in der Markenliste, obwohl die Frage sie verlangt → vom System ergänzt; (4) Eigenschaften ohne Eigenschaftswort („Coolness“) ergeben „etwas zu Coolness“; (5) „3 …",
+   "zustand": "offen",
+   "status": "offen",
+   "seit": "2026-11-25",
+   "alterTage": 5,
+   "quelle": "gehirn/mittel/experimente.md:105",
+   "naechster": "Feldformen der Kundenseite (Zahl, Auswahl statt „Kein Preise“, Eigenschaft plus Eigenschaftswort, Zeitraum als Auswahl) bauen; Befunde 4 und 5 fängt das Shaping bereits (antworten-normalisieren.mjs, X13). Hängt an der Kundenseite (Feedback 25.11. Kundenseite)."
+  },
+  {
+   "id": "X13",
+   "typ": "Experiment",
+   "titel": "Bauanweisungen der Bibliothek erschienen als Antworten für Tester",
+   "text": "Chris 25.11. (Bildschirmfoto der Bewerbung, „???“): Als Antwort stand „Snacknüsse und mindestens fünf weitere Produktarten, für die derselbe 3 Monate passt, Reihenfolge je Person zufällig“, im Fragetext „in den letzten 3 Monate“. Ursache: Die Antwortfelder der Bibliothek mischen Antworten und Anweisungen (Freitext, Freifeld, Item n: Zahl, Gegensatzpaare, Pole, Frage n:, je Person zufällig); der Bau gab sie ungefiltert weiter, das Prüfwerkzeug suchte nicht danach. Lösung: werkzeug/antworten-normalisieren.mjs (im Bau und auf geshapte Fassungen) trennt Antworten, Format und Steuerung und füllt …",
+   "zustand": "geschlossen",
+   "status": "entschieden (25.11.)",
+   "seit": "2026-11-25",
+   "alterTage": 5,
+   "quelle": "gehirn/mittel/experimente.md:117",
+   "naechster": ""
+  },
+  {
+   "id": "X14",
+   "typ": "Experiment",
+   "titel": "Erster echter Survey, Iteration 1: Kritik und Chris' Test",
+   "text": "Jarvis (kunde/build/nuessje-strawberry-cheesecake/KRITIK-ITERATION-1.md, Commit 64e0666): 5 Blocker, 9 hoch,",
+   "zustand": "geschlossen",
+   "status": "entschieden (erledigt, Beleg: Korrekturrunde Spider aa289a4, Groot 0941e6f, Shuri a4499ea; Fortsetzung in der Linie os-p03-nuessje, 26.11.)",
+   "seit": "2026-11-26",
+   "alterTage": 4,
+   "quelle": "gehirn/mittel/experimente.md:127",
+   "naechster": "Korrekturrunde, dann Jarvis erneut, dann Chris."
+  },
+  {
+   "id": "X15",
+   "typ": "Experiment",
+   "titel": "Klägs beim Ziehen: Blindtest der fünf Zug-Gesichter",
+   "text": "Drei frische Agents (Sonnet), nur Bilder A bis E ohne Zuordnung (.aufnahmen/ux/groot2/blindtest-zug/, Stand",
+   "zustand": "wartet auf Chris",
+   "status": "wartet auf Chris: Freigabe der fünf Zug-Gesichter (entwurf zu freigegeben) (Vorschlag: freigeben, Blindtest Runde 2 bestanden am 26.11.; Feinschliff nach E39 nicht iterieren)",
+   "seit": "2026-11-26",
+   "alterTage": 4,
+   "quelle": "gehirn/mittel/experimente.md:151",
+   "naechster": "Überarbeitung (Groot III), danach Blindtest erneut mit drei frischen Agents; Ziel drei von drei in Soll-Reihenfolge."
+  },
+  {
+   "id": "X16",
+   "typ": "Experiment",
+   "titel": "Bogen-Regler: nach der Bedienhilfe kein Griff, die Anweisung sagt „Zieh den Punkt“",
+   "text": "Beobachtung (Lead, 26.11., Bilder Spider II b19dbdf, .aufnahmen/ux/spider2-bezug/nachher/nach-390-f25-*.png, auch blind-390-f21, blindK-390-f09): Bei 0 ms führt der echte Griff die Teilbewegung vor; bei 1500 ms ist er weg (bogen.jsx versteckt ihn bis zur ersten Berührung, damit keine Vorgabe in der Mitte den Wert verankert). Am Bogen steht dann „Zieh den Punkt nach links oder rechts.“, ohne sichtbaren Punkt. Wer die ersten 1,2 s verpasst (Flitzer, G29, G30), sucht ihn. Gleicher Befund vor dem Anker-Umbau (vor-390-f25-1500ms.png). In Frage 25 liegt Klägs dazu flach und rechts zur Hälfte …",
+   "zustand": "wartet auf Chris",
+   "status": "wartet auf Chris: Abnahme am Gerät (korrigiert in Shuri IV, 26.11.) (Vorschlag: ein Gesamturteil an der Vorschau claude-mein-anbindung)",
+   "seit": "2026-11-26",
+   "alterTage": 4,
+   "quelle": "gehirn/mittel/experimente.md:176",
+   "naechster": "Wasp Teil 6 urteilt, dann Korrektur im Regler (Bezugsquelle der Methodik im Bericht nennen)."
+  },
+  {
+   "id": "X17",
+   "typ": "Experiment",
+   "titel": "Blindtest G31 der Anker (Teil 6): Bezug ja, Eigenschaft oft nein",
+   "text": "Drei frische Sonnet-Agents, nur die 39 Blindbilder (.aufnahmen/ux/wasp-teil6/blind-6/, Stand 95a2d06,",
+   "zustand": "wartet auf Chris",
+   "status": "wartet auf Chris: Merkmal-Ausschnitt für Eigenschaftsfragen entscheiden (Blindtest 26.11.) (Vorschlag: nicht bauen, bis Chris es am Bild vermisst; E39). Regler-Paket nach Hawkeye ist gebaut (87da84f, 574dd70)",
+   "seit": "2026-11-26",
+   "alterTage": 4,
+   "quelle": "gehirn/mittel/experimente.md:200",
+   "naechster": "Regler-Paket nach Hawkeye (Teller mit Produkt, stein im Zeichenstil, Pol-Dopplung); Vorschlag an Chris:"
+  },
+  {
+   "id": "X18",
+   "typ": "Experiment",
+   "titel": "Prüfstand unter Last: Zeit-Gates kippen, ohne dass sich etwas geändert hat",
+   "text": "Beobachtung (Lead, 26.11. abends): npm run pruefen auf ae1f200 (Hawkeyes Frage 17 auf Groot III) bei Last 11 bis 15 auf 4 Kernen (drei Agents mit Browsern parallel). Lauf 1 rot: Kurztest Aktionsfenster Hotspot 1379 ms vom Commit bis zur nächsten Frage (Grenze 1000), p03 Klägs angeschnitten am Rand (Frage „beim Kauen“) und Frage 11 1067 ms. Wiederholung von spiel.mjs --alle direkt danach: andere Befunde (Aktionsfenster 77 % bzw. 88 %, „Ausstieg bei unter 18: nichts gespeichert“), der Rand-Befund weg. Hawkeye hatte denselben Inhalt auf ruhiger Maschine grün; Wasp maß Einzelbilder unter Last …",
+   "zustand": "offen",
+   "status": "offen",
+   "seit": "2026-11-26",
+   "alterTage": 4,
+   "quelle": "gehirn/mittel/experimente.md:222",
+   "naechster": "Die Lastmessung ist nicht gebaut (kein loadavg im Code, 30.11.). Nach E39 nur dann bauen, wenn Zeit-Gates wieder ohne Änderung kippen; bis dahin gilt: höchstens zwei Agents mit Browser-Läufen gleichzeitig, wenn eine Abnahme ansteht."
+  },
+  {
+   "id": "X19",
+   "typ": "Experiment",
+   "titel": "Pixelprobe am Packshot: wie viel fremde Farbe liegt hinter dem Produkt?",
+   "text": "Frage: Wo liegt im Lauf Aquarell direkt am echten Packshot, und in welcher Farbe (L-28)? Eine Inventur aus dem Code allein übersieht Flächen, die erst beim Antworten entstehen (Lasur im Teller, Blüte im Erhalt). Messung: pruefstand/shotfarbe.mjs blendet in jeder Aufnahme von spiel.mjs jedes Produktbild ab 56 px und jede Testerkarte aus, nimmt die Seite auf und zählt unter und um das Bild die satten Pixel ohne Schrift; Farbton weiter als 28° vom Ton des Shots heißt fremd (Cyan 193°, Violett 259°, Gold 42°). Grenze 1,2 % des Felds und 90 px. Stand bcf7731, 390 × 844, Last 4 bis 5. Ergebnis …",
+   "zustand": "geschlossen",
+   "status": "verarbeitet (Vision III, 26.11., P03-I28)",
+   "seit": "2026-11-26",
+   "alterTage": 4,
+   "quelle": "gehirn/mittel/experimente.md:232",
+   "naechster": ""
+  },
+  {
+   "id": "X20",
+   "typ": "Experiment",
+   "titel": "Bilanz nach Level 2: woher kam „NaN von 9“, und zeigt ein echter Lauf dasselbe?",
+   "text": "Frage: Nach Level 2 von p03 stand bei „Aussehen und Geruch“ und „Geschmack und Kauen“ erst „NaN von 9“, nach Vision III „gefällt mir äußerst schlecht“ mit Punkt ganz links (Bogen v3-04). Welcher Wert lag in antworten[f.id], und auf welchem Weg wurde er ein Stufenwort? Messung: Speicher der Aufnahme gelesen; dieselbe Stelle einmal mit Antworten, wie die Mechanik sie gibt (Batterie: Objekt je Zeile, Zahl 0 bis 100), einmal wie die Aufnahme von Vision III (options[0] als Text, auch in Skalen); Durchspiel p03 und Kurztest bei 390 mit Abgleich Antwort gegen Anzeige (pruefstand/bilanz.mjs). …",
+   "zustand": "geschlossen",
+   "status": "verarbeitet (Vision IV, 27.11., P03-I29)",
+   "seit": "2026-11-27",
+   "alterTage": 3,
+   "quelle": "gehirn/mittel/experimente.md:247",
+   "naechster": ""
+  },
+  {
+   "id": "X21",
+   "typ": "Experiment",
+   "titel": "Schrift am Packshot und Zettel über Schrift: im Lauf gemessen",
+   "text": "Frage: Wo liegt im Lauf Schrift auf einem Packshot (Antwortwort, Zettel, Zähler), und wo fliegt der Antwort-Zettel über Schrift? Messung: pruefstand/ueberdeckung.mjs in spiel.mjs: Schriftzeilen der Antwortzone gegen die Packshots des Surveys (Bild über die Produkt-ID) vor und dreimal während jeder Antwort; Bahnen der Antwort-Zettel alle 4 % der Strecke gegen alle Schriftzeilen beim Abflug. Bildfolgen mit angehaltener Animation (Zettel bei 40 bis 300 ms, landender Zettel bei 83 %), 390 und 320, Last 4 bis 7. Ergebnis vorher: Teller mit Produkt (Kurztest 10, p03 Frage 23) Wort 12 px auf dem …",
+   "zustand": "geschlossen",
+   "status": "verarbeitet (Vision IV, 27.11., P03-I29)",
+   "seit": "2026-11-27",
+   "alterTage": 3,
+   "quelle": "gehirn/mittel/experimente.md:265",
+   "naechster": ""
+  },
+  {
+   "id": "X22",
+   "typ": "Experiment",
+   "titel": "Frage 21 bei 320: Bezugszeile der Batterie nach der Antwort kurz auf dem Packshot (zeitabhängig)",
+   "text": "Frage: Liegt die Bezugszeile der Batterie („Verglichen mit dem, was du sonst so isst …“, sk-batterie__bezug) beim Wechsel zur nächsten Zeile auf der Dose im Ring (sk-ring__dose), und wann? Messung: pruefstand/ueberdeckung.mjs in spiel.mjs, p03 bei 320 × 640, drei Läufe auf demselben Code (70b1be3): Vision IV grün (Last 2,4 bis 3,0), Lead im vollen npm run pruefen rot (6 px „nach der Antwort“, Schirm „Wie sättigend?“, Last 1,4 bis 2,4, parallel ein Browser-Agent in Mein SNÄGS), Wiederholung allein grün. Das Startbild der Frage ist frei (Dose und Text mit Luft). Vermutung: Beim Zeilenwechsel …",
+   "zustand": "geschlossen",
+   "status": "verarbeitet (Groot V, 27.11., P03-I30; Ergebnis am Ende des Eintrags)",
+   "seit": "2026-11-27",
+   "alterTage": 3,
+   "quelle": "gehirn/mittel/experimente.md:287",
+   "naechster": ""
+  },
+  {
+   "id": "X23",
+   "typ": "Experiment",
+   "titel": "Klägs am Rand: setzt die Führung einen Sitz außerhalb des Bilds je zurück?",
+   "text": "Frage: Mit der Dose des Level-Starts in ihrer Bühne (X21) blieb Klägs nach dem Minigame vor Level 5 bei 390 angeschnitten am rechten Rand sitzen (359, 794; Vision IV, 4 von 7 Läufen). Welcher Weg setzt ihn dorthin, und warum korrigiert ihn nichts? Messung: Spur je 100 ms (Lage, Ziel, Modus, Größe, bleibUnten) im Level-Start 5 bei 390, direkt und nach dem Minigame, je zwei bis drei Läufe; window.__klecksAmRand. Ergebnis vorher (Bühne, Führung unverändert): reproduziert in 1 von 2 direkten Läufen (amRand 359, 794, länger als 1 s), im anderen saß er dort in halber Größe und wuchs nach 2,5 s auf …",
+   "zustand": "geschlossen",
+   "status": "verarbeitet (Groot V, 27.11., P03-I30)",
+   "seit": "2026-11-27",
+   "alterTage": 3,
+   "quelle": "gehirn/mittel/experimente.md:317",
+   "naechster": ""
+  },
+  {
+   "id": "X24",
+   "typ": "Experiment",
+   "titel": "G32 „Bis zum letzten Bild messen“: Schrift am Packshot auf jedem Schirm, nicht nur an Fragen",
+   "text": "Frage: Die Probe ueberdeckung.mjs lief auf Fragen und „geschafft“. Was findet sie, wenn sie jeden Schirm bis zum Ende misst (Start, Level-Start, Testerkarte im Erhalt und hinten, Rubbelkarte, Minigame, Boss, Finale, Ende) und Übergänge je Bild? Messung: spiel.mjs misst jede Aufnahme (aufnahme ruft die Probe), Wache je Bild nach jeder Antwort (750 ms), an jedem Level-Start (900 ms) und nach jedem Übergang (Start, „geschafft“, Testerkarte, Minigame). Erst Kurztest und p03 bei 390 am Dev-Server (Last 2 bis 4), dann drei volle Prüfläufe am Build. Ergebnis: Echte Stelle außerhalb der Fragen: nur …",
+   "zustand": "geschlossen",
+   "status": "verarbeitet (Groot V, 27.11., P03-I30)",
+   "seit": "2026-11-27",
+   "alterTage": 3,
+   "quelle": "gehirn/mittel/experimente.md:346",
+   "naechster": ""
+  },
+  {
+   "id": "X25",
+   "typ": "Experiment",
+   "titel": "Gold an der Dose der Werkstatt nach Zug 2 (zeitabhängig)",
+   "text": "Frage: Was färbt nach dem zweiten Zug in der Werkstatt (p03 Frage 26, pt-abschluss-aenderung-m, 390) 2 % des Felds um die Dose golden, und nur manchmal? Messung: Pixelprobe pruefstand/shotfarbe.mjs in spiel.mjs (nach-zug-2), Bild mit ausgeblendeten Bildern, Münzen (.sk-muenzflug, .sk-muenzlage, .sk-muenze) und Klägs-Ebenen. Rot in 2 von etwa 7 vollen Läufen auf demselben Code: Groot V Lauf 4 (Last 1,7 bis 3,6) und Lead nach dem Übernehmen (b7af5b5, Last etwa 2,1 bis 2,3), jeweils 669 Pixel Gold, Box 90/309/168/168. Vor dem Zug und nach Zug 1 null. werkstatt.css und werkstatt.jsx enthalten …",
+   "zustand": "offen",
+   "status": "offen (Lead, 27.11.)",
+   "seit": "2026-11-27",
+   "alterTage": 3,
+   "quelle": "gehirn/mittel/experimente.md:364",
+   "naechster": "Als MINOR gesammelt (E39): nur beheben, wenn es am Bild auffällt oder dauerhaft rot wird; dann Probenbild und Elemente unter den goldenen Pixeln festhalten (Wasp Teil 7)."
+  },
+  {
+   "id": "X26",
+   "typ": "Experiment",
+   "titel": "Titel-Marker in der Shot-Farbe verschwindet bei hellen Shots im Papier",
+   "text": "Mein SNÄGS hat den Textmarker im Titel mit L-28 gebaut (main 557ba9b). Mit der rohen Shot-Farbe verschwand er bei hellen",
+   "zustand": "offen",
+   "status": "offen (Befund der Testerkarten-Session Mein SNÄGS, 27.11.)",
+   "seit": "2026-11-27",
+   "alterTage": 3,
+   "quelle": "gehirn/mittel/experimente.md:380",
+   "naechster": "Mein hat markerTon() inzwischen in 71c6c7b (main, 27.11.): Klemmung der Shot-Farbe für helle Shots. Dieselbe Klemmung in app/src/os/shotfarbe.js als eine Quelle übernehmen (Marker und Lasur lesen sie), Pixelprobe auf Kontrast zum Papier."
+  },
+  {
+   "id": "X27",
+   "typ": "Experiment",
+   "titel": "Drehteller (Produkt-Ring) bei 390: Produkt manchmal unter 8 px am Polwort (zeitabhängig)",
+   "text": "Messung: pruefstand/regler.mjs nach dem Zusammenführen von S6 und Versiegeln (353ba4d): rot 2 von 3 Läufen (einmal Polwort links, einmal rechts), sonst „Drehteller frei“; bei 320 immer grün. In den vollen Läufen von S6 und Versiegeln grün. Seit a5a416c zeigt der Kopf bei Mechaniken mit Bedienhilfe keine Geste mehr, der Kopf ist kürzer; ob das den Wettlauf zwischen Produktgröße und Polwörtern auslöst, ist ungeprüft. Kein Feinschliff nach E39; als MINOR gesammelt, Ursache klären, wenn Chris es am Bild sieht oder es dauerhaft rot wird. Nächster Schritt: Als MINOR gesammelt (E39): Ursache …",
+   "zustand": "offen",
+   "status": "offen (Lead, 27.11.)",
+   "seit": "2026-11-27",
+   "alterTage": 3,
+   "quelle": "gehirn/mittel/experimente.md:389",
+   "naechster": "Als MINOR gesammelt (E39): Ursache klären, wenn es am Bild auffällt oder dauerhaft rot wird; bei 320 grün."
+  },
+  {
+   "id": "F-1119-auftrag-survey-c",
+   "typ": "Feedback",
+   "titel": "Auftrag Survey Content OS (Chris, 19.11.2026)",
+   "text": "## Wörtlich Nachricht 1 > Wir wollen eine FRONTEND Database bauen. Ein \"Survey Content OS\"; ein dynamschies System, das immer konstant alle > Boilerplates und Templates optimiert, erweitert und und nach feedbackschleifen iteriert. > > BASIEREN muss alles erstmal auf den Demosurveys, bei den wir schon Arbeit investiert haben, diese Haptisch und > psychologisch SOTA zu gestalten - da geht aber noch was. > > Der spannendere Part wird sein, auf Basis von Fragebögen (die wir ggf von Marken und Kunden erhalten) DYNAMISCH mit > Product Shots, 3D Modellen, Fotos onthe fly Surveys zu erzeugen die …",
+   "zustand": "geschlossen",
+   "status": "verarbeitet (Beleg: alle fünf Fragen beantwortet in E19 bis E23 und mittel/feedback/2026-11-24-umfrage-offene-punkte.md; Fundament in main seit 170cd5a, 30.11.)",
+   "seit": "2026-11-19",
+   "alterTage": 11,
+   "quelle": "gehirn/mittel/feedback/2026-11-19-auftrag-survey-content-os.md",
+   "naechster": ""
+  },
+  {
+   "id": "F-1119-oberflaeche-stag",
+   "typ": "Feedback",
+   "titel": "Oberfläche, Staging, Kohärenz (Chris, 19.11.2026)",
+   "text": "Schleife S11. ## Wörtlich > Offen: > a) Freigaben werden gleich bei reinstated session angefragt, oder? Es muss natürlich zugriff auf ALLES relevante haben. > b) OS braucht eine einfache, aber strukturierte Oberfläche. Klassisches Dashboard ist gut. nimm > unser design, aver nicht aufwendig. > > Entscheidungen: > > 1. Ja. > 2. staging - > richte alles ein so dass es seamless klappt > 3. Ja. DU MANAGST das. Auch inZukunft so, dass es KOHÄRENT BLEIBT!!!!!!!!!!! (sehr wichtig) Die Entscheidungen beziehen sich auf: 1. claude/survey-stand im Labor in master und website-v3 übernehmen, 2. Vorschau …",
+   "zustand": "geschlossen",
+   "status": "verarbeitet am 19.11. (Dashboard, Vorschau-Weg, Gate G14); die Zugriffe der neuen Umgebung bleiben als",
+   "seit": "2026-11-19",
+   "alterTage": 11,
+   "quelle": "gehirn/mittel/feedback/2026-11-19-oberflaeche-staging-kohaerenz.md",
+   "naechster": ""
+  },
+  {
+   "id": "F-1120-ersteindruck-pro",
+   "typ": "Feedback",
+   "titel": "Feedback 20.11.2026 · Ersteindruck ist Produktfeedback, Klägs live erweitern",
+   "text": "Quelle: Session Mein SNÄGS (Repo Christo-Malaga/snaegs-member-area), zu einer Aufnahme der Emotionskette (acht Standard-Gefühle von Klägs als Karten). Wörtlich: > Das ist zu GENERISCH PLATT. Wir sind im Bereich PRODUKTFEEDBACK!!!! Recherchiere was das BEDEUTET nach STATE OF THE ART > PRODUKTFRAGEN!!!! > > hier sollte es gehen bei ersteindruck um \"allgmeines\", ja - > aber auch tiefgehend präziser auf die EMOTIONEN und > ASSOZIATIONEN bei ersteindruck. Du nutzt hier standard emotionen gem. der Palette von KLÄGS. PRIO hat aber der WERT DER > INFO -> KLÄGS baust du drumherum und generiest …",
+   "zustand": "geschlossen",
+   "status": "verarbeitet (Prinzip 20, Regel in CLAUDE.md; umgesetzt im Format „Erster Eindruck“ von Mein SNÄGS, seit 20.11. als Kopie im OS und im ersten erzeugten Survey gespielt)",
+   "seit": "2026-11-20",
+   "alterTage": 10,
+   "quelle": "gehirn/mittel/feedback/2026-11-20-ersteindruck-produktfeedback.md",
+   "naechster": ""
+  },
+  {
+   "id": "F-1120-erzeugter-survey",
+   "typ": "Feedback",
+   "titel": "Feedback 20.11.2026 · Der erzeugte Survey nutzt nicht die bestehende Haptikstruktur",
+   "text": "Quelle: Session „Survey Content OS Frontend Database“, nach Sichtung des ersten erzeugten Surveys (spiel.html?s=beispiel-nuessje-kurztest). Wörtlich: > Okay, ernsthaft, du hast jetzt einen neuen Survey erzeugt, aber nicht auf der bestehenden scheiß Mechanik aufgebaut. Ich > krieg die absolute Krise. Warum nutzt du nicht die geile Haptikstruktur, die wir schon haben? ## Was dasteht (keine Deutung) 1. Der erzeugte Survey baut nicht auf der bestehenden Mechanik auf. 2. Es gibt eine Haptikstruktur, die gut ist; sie soll genutzt werden. ## Was passiert war (Claudes Fehler, benannt) Der erzeugte …",
+   "zustand": "geschlossen",
+   "status": "verarbeitet (Beleg: E17 und Gate G20, Commit 1c6aad3 20.11.; Leben und Gefühl aus Nachricht 4 in E18, E19 und E37; Folgen in der Linie os-p03-nuessje, 30.11.)",
+   "seit": "2026-11-20",
+   "alterTage": 10,
+   "quelle": "gehirn/mittel/feedback/2026-11-20-erzeugter-survey-ohne-haptikstruktur.md",
+   "naechster": ""
+  },
+  {
+   "id": "F-1120-lead-struktur-le",
+   "typ": "Feedback",
+   "titel": "Auftrag 20.11.2026 · Lead übernehmen: strukturieren, zusammenführen, lernen, generieren",
+   "text": "Quelle: Session „Survey Content OS Frontend Database“, gestartet im Repo der alten Business-Seite. Chris fragte erst, ob sein Auftrag vom 19.11. in Arbeit ist. Antwort: Fundament steht, die Folge-Session ist nie gestartet. Darauf wörtlich: > Check bitte alles was da ist und ÜBERNIMM HIER den Lead dies zu Struzkturieren und alles kohärent zusammenzuführen auf > Basis dessen was da ist und SO DASS JEDE NEUE SESSION SOFORT WEISS was hier abgeht. SO, dass das SYSTEM konstant lernt, > sich selbst optimiert und so funktinoniert, dass es SURVEYS mit Client-Input selbst generieren kann. Auch neue …",
+   "zustand": "geschlossen",
+   "status": "verarbeitet (Beleg: Branch in main seit 170cd5a am 24.11., Bauplan gehirn/lang/bauplan.md, E11 bis E18; was danach blieb, steht in schleifen.md, 30.11.)",
+   "seit": "2026-11-20",
+   "alterTage": 10,
+   "quelle": "gehirn/mittel/feedback/2026-11-20-lead-struktur-lernen-generieren.md",
+   "naechster": ""
+  },
+  {
+   "id": "F-1124-fable-nur-plan",
+   "typ": "Feedback",
+   "titel": "Rückmeldung 24.11.2026 · Fable nur für den Plan, ausführen mit Opus und Sonnet",
+   "text": "## Chris wörtlich > Arbeite mit Opus du Affe!!! Der PLAN sollte mit Fable Entstehen! > > Dein Fehler war sündhaft teuer! > > Avoid at all cost das nächste mal. Sowas DARF nicht passieren. > > Ich brauche diesen Katalog!!! Erstelle mit Opus und sonnet. Wie viel Prozent vom Wochen Limit wird das killen? Wir sind > bei 70 Prozent ## Was dasteht (keine Deutung) 1. Fable war nur für die Planung gedacht. Ausführung mit Opus (und Sonnet). 2. Der Einsatz von Fable als Kritiker war ein teurer Fehler; er darf sich nicht wiederholen. 3. Der Katalog wird gebraucht, gebaut mit Opus und Sonnet. 4. Stand …",
+   "zustand": "geschlossen",
+   "status": "verarbeitet (E31, Regel in CLAUDE.md; Katalog-Bau mit Opus und Sonnet gestartet)",
+   "seit": "2026-11-24",
+   "alterTage": 6,
+   "quelle": "gehirn/mittel/feedback/2026-11-24-fable-nur-plan.md",
+   "naechster": ""
+  },
+  {
+   "id": "F-1124-kein-ergebnis",
+   "typ": "Feedback",
+   "titel": "Rückmeldung 24.11.2026 · „KEIN ERGEBNIS“ nach halbem Wochenlimit",
+   "text": "Quelle: Session „Survey Content OS Frontend Database“, 24.11.2026 spät, nach dem Abschlussbericht zum Research. ## Chris wörtlich > Du verarschst mich doch.... > > Du verscheisserst mich... > > Du verfeuert ein halbes Wochenlimit und 60 Prozent fable und hast KEIN ERGEBNIS? ## Was dasteht (keine Deutung) 1. Ein halbes Wochenlimit und 60 Prozent des Fable-Kontingents sind verbraucht. 2. Es gibt kein Ergebnis, das er nutzen kann. ## Was die Session falsch gemacht hat - Den Research in die Breite angelegt (16 Teile, je Sammeln, Lesen, Prüfen) und das Budget in Zwischenstufen verbraucht, bevor …",
+   "zustand": "geschlossen",
+   "status": "verarbeitet (Gate G24 „Erst ein fertiger Schnitt, dann Breite“; Research bleibt angehalten)",
+   "seit": "2026-11-24",
+   "alterTage": 6,
+   "quelle": "gehirn/mittel/feedback/2026-11-24-kein-ergebnis.md",
+   "naechster": ""
+  },
+  {
+   "id": "F-1124-mehr-effort",
+   "typ": "Feedback",
+   "titel": "Rückmeldung 24.11.2026 spät · „zu sehr mit Handbremse“",
+   "text": "## Chris wörtlich > Der letzte run war zu sehr mit Handbremse. Tokens Nutzung war im 3 Prozent Tokens Bereich bisher. > > Erhöhe effort und Impact. Mehr Tokens sind ok. > > Vervollständige und oprtimiere. ## Was dasteht 1. Der Endlauf (rund 5 Mio. Agent-Tokens) kostete laut Chris rund 3 % des Wochenlimits; die Bremse war zu eng gesetzt. 2. Höherer Aufwand und mehr Wirkung sind gewollt, mehr Tokens sind in Ordnung (Obergrenze bleibt 35 % ab 65 %). 3. Auftrag: vervollständigen und optimieren. ## Folge - Eichung für G23: 1 % des Wochenlimits entspricht nach diesem Lauf rund 1,5 Mio. …",
+   "zustand": "geschlossen",
+   "status": "verarbeitet (25.11.: Vervollständigungslauf abgeschlossen, Ergebnis im Plan, Abschnitt „Ergebnis der Vervollständigung“)",
+   "seit": "2026-11-24",
+   "alterTage": 6,
+   "quelle": "gehirn/mittel/feedback/2026-11-24-mehr-effort.md",
+   "naechster": ""
+  },
+  {
+   "id": "F-1124-research-goldsta",
+   "typ": "Feedback",
+   "titel": "Rückmeldung 24.11.2026 · Research zu Marken- und Produktfragen: Goldstandard als Minimum",
+   "text": "Quelle: Session „Survey Content OS Frontend Database“, 24.11.2026. Auslöser: Chris sah den bisherigen Research (gehirn/lang/research/2026-11-24-markenfragen.md: rund 30 Quellen 2023 bis 2026, nur Abstracts gelesen). ## Chris wörtlich > was den survey research angeht ist das ergebnis beschämend!!! wir haben in vergangenheit wirklich nur 30 quellen > 2023-2026 durchsucht und nur ABSTRACTS gelesen dazu????? Ist das DEIN ERNST????? Auf den Vorschlag, schnell drei Sonnet-Agents nachrecherchieren zu lassen: > NEIN. Das machst du RICHTIG. Du kennst das Ziel. Wir werden 2027+ DIE neue Bude für …",
+   "zustand": "geschlossen",
+   "status": "verarbeitet (Bibliothek final am 24.11., bibliothek/; offene Punkte im Prüfbericht und im Testprogramm) · vorher: in Arbeit (Plan steht: lang/research/2026-11-24-plan-goldstandard.md, E28, G22, S24; E29, E30; Welle 0 läuft seit 24.11.)",
+   "seit": "2026-11-24",
+   "alterTage": 6,
+   "quelle": "gehirn/mittel/feedback/2026-11-24-research-goldstandard.md",
+   "naechster": "E29, Plan Fassung 2 (Brandmauer; Felder „Geste“ und alle Bezüge auf Engine und Register entfernt; Ergebnisse"
+  },
+  {
+   "id": "F-1124-umfrage-offene-p",
+   "typ": "Feedback",
+   "titel": "Feedback 24.11.2026 · Umfrage zu den offenen Punkten des Dashboards, Runde 1",
+   "text": "Quelle: Chris bat, die offenen Punkte des Dashboards „in einer survey für mich hier präsentieren“. Runde 1 mit vier Fragen, Antworten wörtlich (Auswahl bzw. eigener Text): 1. Spiegeln („Darf Klägs nach einer Antwort zeigen, was du gesagt hast …?“): „Ja, auch beim Ziehen“ (Option: „Klägs und das Ziel reagieren schon, während du etwas über ein positives oder negatives Feld hältst. Stärker, kann aber Antworten beeinflussen.“) 2. Leben (Vormachen mit leerem Zettel, Ziele mit Tiefe): „Beides ausbauen (Empfohlen)“ 3. Übernehmen (claude/lead-struktur nach main): „Ja, übernehmen (Empfohlen)“ 4. …",
+   "zustand": "geschlossen",
+   "status": "verarbeitet (Beleg: Antworten als E19 bis E27 eingearbeitet, Übernahme in main 170cd5a am 24.11.; Leben und Gefühl läuft weiter als Schleife S18, 30.11.)",
+   "seit": "2026-11-24",
+   "alterTage": 6,
+   "quelle": "gehirn/mittel/feedback/2026-11-24-umfrage-offene-punkte.md",
+   "naechster": ""
+  },
+  {
+   "id": "F-1124-verbrauch-resear",
+   "typ": "Feedback",
+   "titel": "Rückmeldung 24.11.2026 · Verbrauch des Research: fast das Wochenlimit",
+   "text": "Quelle: Session „Survey Content OS Frontend Database“, 24.11.2026 spät. Chris hatte zuvor zwei laufende Fable-Kritiker gestoppt. ## Chris wörtlich > Ok, wrap up. Das war fast mein Wochen Limit!! > > Ich hoffe das war es wert Alter! ## Was dasteht (keine Deutung) 1. Abschließen. 2. Der Research hat fast sein Wochenlimit verbraucht. 3. Er erwartet, dass der Ertrag das rechtfertigt. ## Was die Session falsch gemacht hat - Vor dem Start nur „45 bis 60 Agent-Läufe“ genannt, nie den Verbrauch in Tokens und nie eine Obergrenze erfragt. - Nach jeder Welle Inhalte gemeldet, aber keinen Verbrauch. - …",
+   "zustand": "geschlossen",
+   "status": "verarbeitet (Gate G23, Abschnitt „Verbrauch“ im Plan; Research angehalten, nichts läuft)",
+   "seit": "2026-11-24",
+   "alterTage": 6,
+   "quelle": "gehirn/mittel/feedback/2026-11-24-verbrauch-research.md",
+   "naechster": ""
+  },
+  {
+   "id": "F-1124-wo-ist-der-wert",
+   "typ": "Feedback",
+   "titel": "Rückmeldung 24.11.2026 · „Wo ist mein WERT?“",
+   "text": "## Chris wörtlich > Du verfickter hurensohn verarscht mich... > > Du machst einen Scherz oder? > > Ich lese fragen für eine Anwältin. Was für eine ne Anwältin? Wir bauen user surveys. > > 180 fragen in total? > > Haben wir eine Wettbewerbsanalyse? Habe ich alle Fragen die Wettbewerber stellen? > > Wo ist mein scheiß WERT???????? ## Was dasteht (keine Deutung) 1. Rechtsfragen für eine Anwältin sind nicht, was er bestellt hat; gebaut werden User-Surveys. 2. Rund 180 Fragen insgesamt sind zu wenig. 3. Er will eine Wettbewerbsanalyse und alle Fragen, die Wettbewerber stellen. 4. Er sieht keinen …",
+   "zustand": "geschlossen",
+   "status": "verarbeitet (Endlauf 24.11.: 2.264 Marktfragen erhoben, 360 Messgrößen gegen den Katalog abgeglichen; bibliothek/markt/)",
+   "seit": "2026-11-24",
+   "alterTage": 6,
+   "quelle": "gehirn/mittel/feedback/2026-11-24-wo-ist-der-wert.md",
+   "naechster": ""
+  },
+  {
+   "id": "F-1125-ankreuzen-klaegs",
+   "typ": "Feedback",
+   "titel": "Ankreuzen: hässlich, nicht im Zeichenstil, Klägs nicht Teil des Elements (Chris, 25.11.2026)",
+   "text": "Anlass: Vorschau des ersten Surveys, Frage 1 (pt-vor-kategoriekauf, Mechanik ankreuzen 0.1.0, Spider). Wörtlich: > erste frage, este checkbox und ich KOTZE DIREKT!!!!!!!!!!!!!!! > > RIEISIGE CHECKBOX (ok, aber HÄSSLICH AS FUCK UND NICHT IM DRAWN STYLE!!!) > > DANN: setze ich den Check während DARAUFHIN KLÄGS nochmal eine kleine Checkbox daneben malt und NOCHMAL einen check > setzt. > > NICHT NUR ULTRA BESCHISSEN; FUCKING UGLY und NICHT IM ZIELDESIGN under ÄSTHETHIK gebaut, sonder auch noch am Ziel vorbei > \"KLÄGS INTERAHIERT MIT DEN ELEMENTEN\". TUT ER NÄMLICH NICHT. UND WIRD AUCH NICHT TEIL …",
+   "zustand": "geschlossen",
+   "status": "verarbeitet (Beleg: Gate G28 3ed64e2, Ankreuzen 0.2.0 und Strichliste 27a452c, Logo-Fang 002634b, Korb 39610ea; Linie os-p03-nuessje P03-I2 bis I4, 30.11.)",
+   "seit": "2026-11-25",
+   "alterTage": 5,
+   "quelle": "gehirn/mittel/feedback/2026-11-25-ankreuzen-klaegs-nicht-im-element.md",
+   "naechster": "Gate G28 (Klägs im Element, Zeichenstil, Ablauf gesehen), Neubau von ankreuzen durch den Lead, danach alle"
+  },
+  {
+   "id": "F-1125-batterie-versteh",
+   "typ": "Feedback",
+   "titel": "Regler-Folge Markeneinstellung: unverständlich, keine UX (Chris, 25.11.2026)",
+   "text": "Anlass: Vorschau am Handy, Frage 5 (pt-vor-markeneinstellung, Mechanik batterie mit Kleid Mischpult, sechs Gegensatzpaare, Drehrad). Bildschirmfoto: oben sechs Zeilen mit abgeschnittenen Paaren („mag ich nicht … mag …“, „unangenehm … ang…“), Punkte auf Linien, darunter das Drehrad ohne Beschriftung, die Pole als kleine Karten ganz unten. Wörtlich: > Was für ein Schrott. Was sollen die einzelnen Dimensionen mir sagen? Das nimmt den User gar nicht mit. Ich verstehe gar > nicht, was ich hier machen soll. Also, der Regler ist gut, aber der Rest ist einfach völlig für den Sack. Warum sind da > …",
+   "zustand": "geschlossen",
+   "status": "verarbeitet (Beleg: Gate G29 7e1e7b1, UX-Vorgaben 4df94ac, Mischpult b1ca549; Linie os-p03-nuessje P03-I6, 30.11.)",
+   "seit": "2026-11-25",
+   "alterTage": 5,
+   "quelle": "gehirn/mittel/feedback/2026-11-25-batterie-versteht-man-nicht.md",
+   "naechster": "Gate G29 (Drei-Sekunden-Verständnis, UX-Agent vor jedem Zeigen), UX-Agent im Team, Neubau der Batterie-Ansicht."
+  },
+  {
+   "id": "F-1125-erster-survey-kr",
+   "typ": "Feedback",
+   "titel": "Rückmeldung 25.11.2026 · Ersten Survey echt bauen, kreativ und kontextuell, mit Klägs",
+   "text": "## Chris wörtlich > Ok. Bauanleitungen sind gut. Widersprüche und scheiss wording NICHT. Auch ist das etwas zu \"konzeptionell\" als > zwischenschritt. > > Ich denke wir müssen den ersten SURVEY zusammenbauen. Echte Frontends. Mechanik. Bau diesen Survey jetzt so wie das > SYSTEM es tun würde. > > Hier wird sich zeigen, wie gut die vorarbeit war. > > nur zur KOntrolle eine Abfrage vor Start > > Deckt das System die zuvor (vor einigen Tage) grepompteten Anforderungen ab? > > -> Vollumfängliches Nutzen der Survey Templates > -> Kreatives Involvieren von KLÄGS -> INteraktion mit Antworten -> …",
+   "zustand": "geschlossen",
+   "status": "verarbeitet (Beleg: Design-Bibel gehirn/lang/design-bibel.md, Reuse-Atlas templates/REUSE-ATLAS.md, Survey p03 gebaut und in Iterationen geprüft, Linie os-p03-nuessje, 30.11.)",
+   "seit": "2026-11-25",
+   "alterTage": 5,
+   "quelle": "gehirn/mittel/feedback/2026-11-25-erster-survey-kreativ-bauen.md",
+   "naechster": "Rolle „Reuse-Wächter“ fest im Bau: Collector (Sonnet) schreibt templates/REUSE-ATLAS.md; Heimdall (Opus) prüft"
+  },
+  {
+   "id": "F-1125-fertig-wie-antwo",
+   "typ": "Feedback",
+   "titel": "„Fertig“ sieht aus wie eine Antwort (Chris, 25.11.2026)",
+   "text": "Anlass: Bild des Logo-Fangs (Frage 3), das der Lead als „G28 geprüft“ geschickt hatte: „Fertig“ ist dieselbe Papier-Plakette wie die Marken (auch im Korb, Frage 4, und in den Streifen-Listen). Wörtlich: > Katastrophe!! > > CTA 'fertig' ist identisch mit Wahloptionen. > > Wo sind die ux Agents?? Zero fucking respect für den ganzen Research oder auch nur grundlegende Mechaniken Befund (Lead): Verstößt gegen die Bibel (Checkliste 10: genau ein deckend schwarzer Fokus je Screen) und den Kanon „ein Haupt-CTA pro Viewport, massiv schwarz“. Der Bestand hat den Hauptknopf (Teile.jsx Haupt, .sk-cta, …",
+   "zustand": "geschlossen",
+   "status": "verarbeitet (Beleg: Bibel 5.4 Nr. 12 25bf2db, Fertig immer unten aa289a4; Linie os-p03-nuessje P03-I7, 30.11.)",
+   "seit": "2026-11-25",
+   "alterTage": 5,
+   "quelle": "gehirn/mittel/feedback/2026-11-25-fertig-wie-antwort.md",
+   "naechster": "„Fertig“ überall als .sk-cta (ein Bauteil), UX-Agent prüft vor jedem Zeigen, Regel in die Bibel."
+  },
+  {
+   "id": "F-1125-kein-cringe-stor",
+   "typ": "Feedback",
+   "titel": "Kein Storytelling über dem Survey (Chris, 25.11.2026)",
+   "text": "Anlass: Drehbuch des ersten Surveys mit der Leitidee „Die Dose wird deine“ (Stark). Wörtlich: > Die Dose wird DEINE???? > > So ein schwachsinn...Cringe as FUCK. > > wir sind in einem TESTERCLUB. Die Dose ist schon meins!!! ich bin scheiss produkt tester. Danach: > bau mal - aver verzichte auf cringes storytelling... Danach (Leitidee): > DEINE Leitidee muss sein ENTERTAINING surveys zu vauen!! nach Gaming und Dopaminausschüttungshaptiken gebaut -> Wie > unserer TEMPLATES es hergeben; leg immer noch einen drauf und topimiere. Verarbeitet: - Drehbuch …",
+   "zustand": "geschlossen",
+   "status": "verarbeitet (Beleg: Drehbuch ohne Rahmengeschichte 98bf38c, Leitidee ee1e2b2, Bibel 5.4 Nr. 11; Linie os-p03-nuessje P03-I1, 30.11.)",
+   "seit": "2026-11-25",
+   "alterTage": 5,
+   "quelle": "gehirn/mittel/feedback/2026-11-25-kein-cringe-storytelling.md",
+   "naechster": ""
+  },
+  {
+   "id": "F-1125-keine-beispiele",
+   "typ": "Feedback",
+   "titel": "Rückmeldung 25.11.2026 · Keine Beispiele, nur was gefragt ist, Schritt für Schritt mit Gesamtbild",
+   "text": "## Chris wörtlich > KEIN BEISPIELE!!! ICH werde jetzt die CLIENT SURVEY machen und dann wirst du daraus SRUVEYS BAUEN!!!! > > wieso tust du dinge nach denen ich nicht gefragt habe. ALSO GAR NICHT gefragt habe???????? > > Ich habe gesagt -> später muss das system derartige ingests auch vom CLIENT als Stakeholder für input planmäig > durchführen, um die Surveys überhaupt ZU BAUEN. DAS HAVE ICH GESAGT. > > Wir müssen das auch nicht wiren gerade; ich will den survey ausfüllen -> MEINETWEGEN einfach alle antworten via copy > paste funktion kopieren und dir dann hier wieder einfügen (um ein …",
+   "zustand": "geschlossen",
+   "status": "verarbeitet (Beleg: Eingaben der Marke kunde/eingaben/nuessje-strawberry-cheesecake.json, Bau daraus (X12), Survey p03; Reihenfolge Input, Shaping, Bau ist eingehalten, 30.11.)",
+   "seit": "2026-11-25",
+   "alterTage": 5,
+   "quelle": "gehirn/mittel/feedback/2026-11-25-keine-beispiele-schritt-fuer-schritt.md",
+   "naechster": ""
+  },
+  {
+   "id": "F-1125-kundeninput",
+   "typ": "Feedback",
+   "titel": "Rückmeldung 25.11.2026 · Kunden-Input vor Launch, geschlossene Fragen durch Vorgaben der Marke",
+   "text": "## Chris wörtlich > das muss das System können (später). > > Wir machen jetzt 2 Dinge, die SYSTEMISCH sehr relevant sind. anhand dieses Beispiels. > > Neben den bisherigen Learnings, ist DIES ein weiteres, kritisches. > > 1. Input durch den Kunden required. DAS ist einprozess der ebenfalls automatisiert sein MUSS. > 2. d.h., dass wir ein SNÄGS gebrandetes Frontend (aus unseren perfektionierten Boilerplates) zur Verfügung stellst > (responsive) und die Daten abfragst. Erlaube auch Excel, WORD Uploads, sollte das mal VIEL sein. > 3. Hier geht es um ALLES was offen ist (rot) aber auch was …",
+   "zustand": "geschlossen",
+   "status": "verarbeitet (Vorgaben der Marke in allen 76 Vorlagen, 308 Eingaben, 80 geschlossene Fragen; Kundenseite https://claude.ai/artifact/EPmM2RPqVwg12WXVikmQph, Quelle kunde/)",
+   "seit": "2026-11-25",
+   "alterTage": 5,
+   "quelle": "gehirn/mittel/feedback/2026-11-25-kundeninput.md",
+   "naechster": ""
+  },
+  {
+   "id": "F-1125-kundenseite-unbe",
+   "typ": "Feedback",
+   "titel": "Rückmeldung 25.11.2026 · Kundenseite nicht verständlich, nicht bedienbar",
+   "text": "## Chris wörtlich (zum Bildschirmfoto der Survey-Auswahl) > Ich verstehe das nicht. Niemand versteht das. Was soll das? Ich kann die wählen, anwählen, abwählen. Völlig beliebig, > völlig random. Was ist da Pflicht? Wo sind die Fragen? Was ist das für ein Ding? Kann man nicht bedienen. ## Was dasteht 1. Die Marke wählt keine Surveys aus einem Katalog; das entscheidet der Ingest (Agent). Die Seite zeigt den fertigen Auftrag. 2. Interne Begriffe („Pflicht“, „geschlossen“, „Angaben“ je Kachel) sagen der Marke nichts. 3. Die Marke muss die Fragen ihres Surveys sehen können und verstehen, wozu …",
+   "zustand": "wartet auf Chris",
+   "status": "in Arbeit, wartet auf Chris: Urteil zur neu gebauten Kundenseite je Auftrag (Vorschlag: nur ansehen, wenn der nächste echte Kunden-Input ansteht, bis dahin parken)",
+   "seit": "2026-11-25",
+   "alterTage": 5,
+   "quelle": "gehirn/mittel/feedback/2026-11-25-kundenseite-unbedienbar.md",
+   "naechster": ""
+  },
+  {
+   "id": "F-1125-logos-zeigen",
+   "typ": "Feedback",
+   "titel": "Keine Logos in Markenfragen (Chris, 25.11.2026)",
+   "text": "Wörtlich: > Wieso sehe ich eigentlich kein Logo, wenn du Brand Questions stellst? Das muss doch das absolut Zentralste sein. Zeig doch > das Logo, Mann. Das ist eine Survey-Plattform für Brands. Ich sehe überhaupt keine Brands. Befund (Lead): Der Lead hatte die Fremdmarken-Regel (Logos nur aus geliefertem Material) so ausgelegt, dass ohne Lieferung Wortmarken stehen, und auch das eigene nüssje-Logo nicht in den Markenfragen gezeigt (Frage 5 und 39: leeres Rad). Folge: E32; nüssje-Logo in jede nüssje-Markenfrage; offizielle Logos der übrigen Marken mit Quelle; Generator-Regel: Fragen der …",
+   "zustand": "geschlossen",
+   "status": "verarbeitet (Beleg: E32 7d17df2, Logos aus offiziellen Quellen 131fca1 und 876164c; Linie os-p03-nuessje P03-I8, 30.11.)",
+   "seit": "2026-11-25",
+   "alterTage": 5,
+   "quelle": "gehirn/mittel/feedback/2026-11-25-logos-zeigen.md",
+   "naechster": "E32; nüssje-Logo in jede nüssje-Markenfrage; offizielle Logos der übrigen Marken mit Quelle; Generator-Regel:"
+  },
+  {
+   "id": "F-1125-methodik-wording",
+   "typ": "Feedback",
+   "titel": "Rückmeldung 25.11.2026 · Methodik-Wording zu kompliziert, Timing am Produkt erklären",
+   "text": "## Chris wörtlich > Das wording in der methodik (INTERN!) ist sehr kompliziert. > > Wann genau werden diese Fragen an den Probanden gestellt? > > Was bedeuten dinge wie \"eignung verdeckt\", vormessung vor dem los\"??? > > Erkläre das für mein Team besser und pointierter. BEschreibe auch wie das Timing der Frage in Abhängigkeit mit dem > physischen vorahndensein des produktes einhergeht. > > Also welche fragen (wann) VOR erhalt des produktes, welche danach, wann braucht man das produkt NEBEN sich, wann nicht. ## Was dasteht 1. Interne Begriffe der Bibliothek (Etappe, Vormessung, Los, Eignung …",
+   "zustand": "geschlossen",
+   "status": "verarbeitet (Ablauf mit Produktzustand je Kontakt, Glossar, Klartext je Etappe: https://claude.ai/artifact/BbuAWwkmX4vWUxLSkTg8Lf, Kopie in mittel/simulationen/)",
+   "seit": "2026-11-25",
+   "alterTage": 5,
+   "quelle": "gehirn/mittel/feedback/2026-11-25-methodik-wording.md",
+   "naechster": ""
+  },
+  {
+   "id": "F-1125-produktbild-prom",
+   "typ": "Feedback",
+   "titel": "Erwartungsfrage: Product Shot oder Werbemotiv statt leerer Fläche (Chris, 25.11.2026)",
+   "text": "Anlass: Vorschau, Frage 6 (pt-erst-erwartung, „Was schätzt du: Wie wird dir nüssje Strawberry Cheesecake gefallen?“), Regler mit leerem Kasten, kein Produkt im Bild. Wörtlich: > Hier muss ein product shot stehen. Vlt sogar alternativ eine promo illustration zB aus einer Werbung oder ad. FAS wäre > spannend für eine Brand. Bezieht den Promotion Aspekt vor real verprobung mit ein. > > So ist es auf jeden Fall verfehlte Chance Verarbeitet: Packshot aus dem Produkt-Datensatz über der Bahn bei Produktfragen (Shuri). Werbemotiv: Datenfeld promo am Produkt vorbereitet; ein Motiv gibt es im Bestand …",
+   "zustand": "geschlossen",
+   "status": "verarbeitet (Beleg: Video 032902c, Werbung im Handy ccfc227, Handy präziser 2f08459, Video groß a5a416c; Linie os-p03-nuessje P03-I9, I10, I31, 30.11.)",
+   "seit": "2026-11-25",
+   "alterTage": 5,
+   "quelle": "gehirn/mittel/feedback/2026-11-25-produktbild-promo-statt-leerer-flaeche.md",
+   "naechster": ""
+  },
+  {
+   "id": "F-1125-shaping-sprache",
+   "typ": "Feedback",
+   "titel": "Rückmeldung 25.11.2026 · Shaping: Sprache grundlegend, Kanäle und Creator, holistisch",
+   "text": "## Chris wörtlich > Sprachlich kompletter Overhaul (GRUNDLEGEND); das ist noch sehr knochig -> mach es Enduserfacing spannender. > > Adde zudem noch über kleinen Research \"out of the Box Elemente; > > Integriere bewusst Dinge wie Tiktok und andere typische Streamingdienste, nebst Social Media (habits) und Influencer, > Creator Channels. > > Das Ganze muss auf alle HEUTIGEN Channels gemünzt sein. Unsere Edge bei SNÄGS ist ja auch Creator Economy und der > COOLSTE Testerclub der Welt; damit müssen wir die gesamte Bandbreite von Konsumenthabits abdecken; BESONDERS DIE unserer > Zielkundschaft …",
+   "zustand": "geschlossen",
+   "status": "verarbeitet (Leitfaden, Prüfwerkzeug, Research Kanäle mit 22 Bausteinen, Shaping nüssje: 52 von 61 Fragen neu, 13 Bausteine; wartet auf Chris' Urteil)",
+   "seit": "2026-11-25",
+   "alterTage": 5,
+   "quelle": "gehirn/mittel/feedback/2026-11-25-shaping-sprache-kanaele.md",
+   "naechster": ""
+  },
+  {
+   "id": "F-1125-survey-sagt-was",
+   "typ": "Feedback",
+   "titel": "Rückmeldung 25.11.2026 · Der Survey muss sagen, was der User womit und wann tut",
+   "text": "## Chris wörtlich > Ich will keine verdammte DOKTORARBEIT!!!! > > VERFICKT NOCHMAL BEHALTE DEIN ZIEL IM AUGE!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!! > > das ding muss autonom bauen können irgendwann. MEIN TEAM muss einfach deinen prozess verstehen und den ingest vernünftig > stemmen. AM ENDE MUSS DABEI EIN SURVEY rauskommen der dem kunden sagt \"NIMM JETZT DIE SCHEISS BOX IN DIE HAND\" (im > übertragenden sinne) wenn es applikabel ist. oder \"Dein Testprodukt kommt bald - bevor du das Produkt in deinen händen > testest, schicken wir bereits wichtige Fragen vorab, bewiusst ohne Produtk\" …",
+   "zustand": "geschlossen",
+   "status": "verarbeitet (Ansage und Produktzustand je Etappe in allen 76 Vorlagen, Pflicht im Prüfwerkzeug)",
+   "seit": "2026-11-25",
+   "alterTage": 5,
+   "quelle": "gehirn/mittel/feedback/2026-11-25-survey-sagt-was-zu-tun-ist.md",
+   "naechster": ""
+  },
+  {
+   "id": "F-1125-was-ist-dein-pro",
+   "typ": "Feedback",
+   "titel": "Rückmeldung 25.11.2026 · „Was ist dein Produkt?!!“",
+   "text": "## Chris wörtlich > Was ist denn eine Vorlage? > > Was hast du an wer geschaffen? Wie sieht der use Case aus? > > Was ist dein Produkt?!! ## Was dasteht 1. Die Session hat Zwischenprodukte (Katalog, Regeln, Prüfungen) als Ergebnis verkauft, ohne den Use Case zu nennen: Wer nimmt das wann in die Hand und was kommt heraus. 2. Begriffe wie „Vorlage“ ohne Erklärung sind für Chris wertlos. Zuerst das Produkt in einem Satz, dann der Ablauf an einem konkreten Fall, dann die Zahlen. ## Folge - Jeder Bericht beginnt mit: Produkt in einem Satz, Use Case an einem Beispiel, was davon fertig ist (G25 …",
+   "zustand": "geschlossen",
+   "status": "verarbeitet (Produkt und Use Case in bibliothek/README.md oben; G25 um Produktsatz und Use Case geschärft)",
+   "seit": "2026-11-25",
+   "alterTage": 5,
+   "quelle": "gehirn/mittel/feedback/2026-11-25-was-ist-dein-produkt.md",
+   "naechster": ""
+  },
+  {
+   "id": "F-1125-wo-sind-die-surv",
+   "typ": "Feedback",
+   "titel": "Rückmeldung 25.11.2026 · „Wie viele surveys sind jetzt in meiner Bibliothek?“",
+   "text": "## Chris wörtlich > Wie viele surveys sind jetzt in meiner Bibliothek und wo sind die??? ## Was dasteht 1. Die Bibliothek enthält 485 geprüfte Fragen-Einträge und 19 Konzepte (Bauanleitungen mit Ablauf je Typ), aber keinen einzigen fertig zusammengesetzten Survey. Erwartet war offensichtlich: fertige Surveys je Typ in der Bibliothek. 2. Wieder dasselbe Muster wie G25: Das Endprodukt in Chris' Hand ist der fertige Survey, nicht die Zutaten. ## Folge - Je Typ eine fertige Survey-Vorlage als Daten (bibliothek/vorlagen/), nur aus geprüften Einträgen, mit lesbarer Fassung für das Handy. Inhalt …",
+   "zustand": "geschlossen",
+   "status": "verarbeitet (25.11.: 76 fertige Surveys in bibliothek/vorlagen/, Prüfung 0 Fehler)",
+   "seit": "2026-11-25",
+   "alterTage": 5,
+   "quelle": "gehirn/mittel/feedback/2026-11-25-wo-sind-die-surveys.md",
+   "naechster": ""
+  },
+  {
+   "id": "F-1126-anker-produkt-st",
+   "typ": "Feedback",
+   "titel": "Anker nach Bedeutung: konkretes Produkt zeigt den Product Shot, nicht die generische Nuss (Chris, 26.11.2026)",
+   "text": "Anlass: Falcons Vorher-nachher-Bild H3 (Fragen 1, 2, 11 bei 390), das der Lead als „passt“ notiert hatte. Frage 11 „Welche dieser Wörter passen für dich zu nüssje Strawberry Cheesecake?“ zeigt als Anker die generische Erdnuss (rosa), obwohl es um das Testprodukt geht. Wörtlich: > Bro! Ernsthaft!! Deine reasonimg Kapazität ist soooo fucking lächerlich! > > Wenn es um snack Nüsse geht nimmst du me scheiß generische nuss. Wenn es aber konkret um das verdammte Produkt at hand > geht, dann nimm doch den product shot!!! > > Wenn du diese banale Tiefe nicht autonom erreichst, wie sollst du jemals …",
+   "zustand": "geschlossen",
+   "status": "verarbeitet (Beleg: Harness gegen Rückfälle d22b080 mit Pflichtkopf, Hook brief-pruefen.mjs, werkzeug/rueckfall.mjs; Anker E34 ed7f593, 30.11.)",
+   "seit": "2026-11-26",
+   "alterTage": 4,
+   "quelle": "gehirn/mittel/feedback/2026-11-26-anker-produkt-statt-generischer-nuss.md",
+   "naechster": "Gate G31, Learning L-27, Bau Spider II (Anker als Bezug mit Asset-Rangfolge, Begründung je Anker,"
+  },
+  {
+   "id": "F-1126-aquarell-farbe-a",
+   "typ": "Feedback",
+   "titel": "Aquarell am Packshot beißt sich: Grundfarbe ist die dominante Farbe des Shots (Chris, 26.11.2026)",
+   "text": "pruefstand/shotfarbe.mjs; Mein SNÄGS: fbbc2b5, 9c32474) Anlass: Mein SNÄGS, Branch claude/tagesfragen-produkt (Mantis II, Bilder in .aufnahmen/ux/mantis2-mein/), Fragerunde „Fünf Fragen zu nüssje“: Packshot nüssje Chili Lime (rote Dose, grüner Deckel, Limette) auf dem Motiv klemmbrett der Mein-SNÄGS-Session, das Blatt mit cyanfarbenem Aquarellrand. Bildschirmfoto im Chat (Kopie: /tmp/claude-0/-home-user/8f0a9420-469e-5615-9afb-7f5eef253f00/scratchpad/chris-aquarell-beisst.png). Wörtlich: > BEISST SICH DRASTISCH; > > REGEL für SYSTEM: wenn du Aquarell effekte verwendest im direkten kontext …",
+   "zustand": "geschlossen",
+   "status": "verarbeitet (OS: Vision III 26.11., P03-I28, Messung werkzeug/shot-farbe.py, Laufzeit app/src/os/shotfarbe.js, Pixelprobe",
+   "seit": "2026-11-26",
+   "alterTage": 4,
+   "quelle": "gehirn/mittel/feedback/2026-11-26-aquarell-farbe-aus-packshot.md",
+   "naechster": "OS, Mein SNÄGS, Website, Business):"
+  },
+  {
+   "id": "F-1126-klaegs-action-wi",
+   "typ": "Feedback",
+   "titel": "Klägs: Aktion in den ersten 1 bis 2 Sekunden, danach ruhiger (Chris, 26.11.2026)",
+   "text": "Anlass: Vorschau 0a28428 des ersten echten Surveys (nüssje Strawberry Cheesecake, p03), Chris' erste Rückmeldung nach dem Durchspielen; weitere folgen („i keep dripping them in in now...“). Gesamturteil vorab: „Puh. Nicht schlecht, aber noch VIEL room for improvement für das Templating.“ Wörtlich: > 1. KLÄGS interaktionen mit den elementen müssen schneller passieren...die ersten 1-2 sekunden sind das ACTION window; leute > flitzen durch surveys...werde auch ruhiger, sollten sie länger verweilen, aber starte mit Klägs erstmal sofort mit > interaktion (sofern vorgesehen); danach wieder ruhiger …",
+   "zustand": "geschlossen",
+   "status": "verarbeitet (Beleg: Gate G30, pruefstand/aktionsfenster.mjs, QM-Loop-Logs in gehirn/mittel/qm-loops/, 30.11.)",
+   "seit": "2026-11-26",
+   "alterTage": 4,
+   "quelle": "gehirn/mittel/feedback/2026-11-26-klaegs-action-window.md",
+   "naechster": ""
+  },
+  {
+   "id": "F-1126-nachfrage-mit-be",
+   "typ": "Feedback",
+   "titel": "Nachfrage zur offenen Option: Bezug sichtbar machen, ein Flow (Chris, 26.11.2026)",
+   "text": "Anlass: Frage 3 des Surveys p03 (Logo-Fang, „Von welchen dieser Snacknuss-Marken hast du schon gehört?“). Nach der Wahl „andere Marke“ steht ein leeres Schreibfeld „andere Marke“ unter demselben Titel, „Fällt mir nichts ein“, „Fertig“. Die gefangene Plakette und das Netz sind weg. Wörtlich: > Bezug weg. Es ist die neue Frage nach der offenen Option von vorher. Visualisiere das und mach es super klar und deutlich > (zeige noch al exakt die Checkbox o.ä. element aus der vorherigen Frage) damit binnen einer Nano Sekunde klar ist, dass > hier die zugehörigkeit zur Frage vorher besteht. Ein FLOW! …",
+   "zustand": "geschlossen",
+   "status": "verarbeitet (Beleg: E35, Baustein nachfrage 20024c6, pruefstand/nachfrage.mjs; Linie os-p03-nuessje P03-I15, 30.11.)",
+   "seit": "2026-11-26",
+   "alterTage": 4,
+   "quelle": "gehirn/mittel/feedback/2026-11-26-nachfrage-mit-bezug.md",
+   "naechster": "Entscheidung E35, Learning L-17. Jede Nachfrage (offene Option „andere …“, „Sonstiges“, Begründung zu"
+  },
+  {
+   "id": "F-1126-ohne-obergrenze",
+   "typ": "Feedback",
+   "titel": "Verbrauch: diese Runde ohne Obergrenze (Chris, 26.11.2026)",
+   "text": "Anlass: Nachfrage des Leads nach einer Obergrenze (G23) für die Runde mit Groot, Spider, Shuri (Opus), zwei Sammlern (Sonnet), Vision (Opus) und Strange (Fable, E36), geschätzt rund 5 Mio. Tokens. Wörtlich: > Bau erstmal ohne Obergrenze Was daraus folgt: Für diese Runde (26.11., Survey p03 nach Chris' Handy-Test) keine Obergrenze nach G23. Weiter gilt: höchstens drei Opus- oder Fable-Agents gleichzeitig (E30), Fable nur im Bereich von E36, Verbrauch nach jeder Welle nennen. Nachtrag (Chris, 26.11., auf „höchstens drei schwere Agents gleichzeitig, Vision und Strange warten auf einen Platz“), …",
+   "zustand": "geschlossen",
+   "status": "verarbeitet",
+   "seit": "2026-11-26",
+   "alterTage": 4,
+   "quelle": "gehirn/mittel/feedback/2026-11-26-ohne-obergrenze.md",
+   "naechster": "Für diese Runde (26.11., Survey p03 nach Chris' Handy-Test) keine Obergrenze nach G23. Weiter gilt:"
+  },
+  {
+   "id": "F-1126-regler-billig-tu",
+   "typ": "Feedback",
+   "titel": "Regler (Rad der Markeneinstellung): billig, uneinheitlich, ohne Bedienhilfe, Pole zu weit weg (Chris, …",
+   "text": "Anlass: Frage 5 des Surveys p03 („Was hältst du von der Marke nüssje?“, Mechanik batterie, Rad mit Logo in der Nabe), Wortpaar 2 von 6 („negativ“ / „positiv“) am Handy (Vorschau 0a28428). Im zweiten Paar ist vom Bogen nur ein kurzes Stück zu sehen, der Griff ist ein weißer, durchsichtiger Punkt, die Polwörter stehen tief unten neben den Bogenenden. Wörtlich: > Wieso sehen die anders aus? Ist nicht schön zu Ende gearbeitet der Regler. > > Weißer Punkt Durchsichtig. Zeigt Kreisbogen dahinter. Billig. Haptic wirkt eindimensional. Farbe und Verlauf könnte > stylisher und mit aquarelle bleed …",
+   "zustand": "geschlossen",
+   "status": "verarbeitet (Beleg: Learning L-25 in qm-loops/LEARNINGS.md, Bedienhilfe bedienhilfe.js, Regler 859511a und 574dd70; Linie os-p03-nuessje P03-I13, I16, I26, 30.11.)",
+   "seit": "2026-11-26",
+   "alterTage": 4,
+   "quelle": "gehirn/mittel/feedback/2026-11-26-regler-billig-tutorial-pole.md",
+   "naechster": "Learnings L-02 (Rückfall: billig), L-05 (Pole aus dem Blick), neu L-25 (Bedienhilfe beim ersten Auftreten"
+  },
+  {
+   "id": "F-1126-regler-worte-und",
+   "typ": "Feedback",
+   "titel": "Regler: Stufe beim Ziehen als Wort einblenden, Klägs begleitet mit wechselnder Stimmung (Chris, 26.11.2026)",
+   "text": "Anlass: Frage 6 des Surveys p03 („Was schätzt du: Wie wird dir nüssje Strawberry Cheesecake gefallen?“, Regler ladung, neun Stufen, Werbung im Handy), Bildschirmfoto 11:47. Beschriftet sind nur die Pole; Klägs schaut mit der Lupe, die Stufe unter dem Griff hat kein Wort. Wörtlich: > Bei Reglern die Nuancen auch schriftlich wir hier mitnehmen (oder Prozent, oder welche Skala auch immer). > > Beim sliden also die Skalen textlich einblenden. Prominent! In harmony dazu eine stark Differenzierte sophisticates Klags > animation dazu Orchestrieren. > > Klags soll die Skala mit wechselnder emotion …",
+   "zustand": "geschlossen",
+   "status": "verarbeitet (Beleg: E37, Stufenworte 859511a, Zwischenwörter 06d818e (E38 Nr. 1), Zug-Gesichter b2dbccc (X15); Linie os-p03-nuessje P03-I19, I23, 30.11.)",
+   "seit": "2026-11-26",
+   "alterTage": 4,
+   "quelle": "gehirn/mittel/feedback/2026-11-26-regler-worte-und-klaegs-stimmung.md",
+   "naechster": "E37. Jeder Regler zeigt beim Ziehen die aktuelle Stufe prominent als Wort (oder Zahl, Prozent, je nach"
+  },
+  {
+   "id": "F-1126-scratch-card-sta",
+   "typ": "Feedback",
+   "titel": "Testerkarte als Scratch-Card statt „Aufreißen“, pompöser Reward, Sammlung zeigen; Fable nur hierfür (Chris, …",
+   "text": "Anlass: Moment „Testkarte aufgerissen“ der Kampagne (Loot nach einem Level) im Survey p03, kurz nach dem Auftrag, die Testerkarten aus Mein SNÄGS zu verwenden (2026-11-26-testerkarten-verwenden.md). Wörtlich: > \"Aufreißen\" Animation = maximal veraltet. Nimm die Testerkarte und erstelle an Stelle dessen (sophisticated!! nutze NUR > hierfür Fable als designer und umsetzer der ANimation) dieser Testerkarte (3D-ified -> siehe Testerkarten Templates) ABER > als SCRATCH-CARD da!!! > > Die Animation soll den user scratchen lassen (einfach, nicht zu viel arbeit machen) und dann eine pompöse Reward …",
+   "zustand": "wartet auf Chris",
+   "status": "in Arbeit, wartet auf Chris: Rubbelkarte (Erhalt und Sammlung, 0a1f8a9) am Gerät abnehmen (Vorschlag: ein Gesamturteil an der Vorschau claude-mein-anbindung, E39)",
+   "seit": "2026-11-26",
+   "alterTage": 4,
+   "quelle": "gehirn/mittel/feedback/2026-11-26-scratch-card-statt-aufreissen.md",
+   "naechster": "E36 (Fable-Freigabe, nur dieser Bereich). Das Aufreißen fällt weg. Die Testerkarte (3D, Stil 4) liegt als"
+  },
+  {
+   "id": "F-1126-tagesfrage-ohne",
+   "typ": "Feedback",
+   "titel": "Tagesfrage ohne Produkt und mit leerem Rahmen; alte Survey-Fragmente überall aktualisieren (Chris, 26.11.2026)",
+   "text": "Anlass: Mein SNÄGS (Staging christo-malaga.github.io/snaegs-staging/vorschau/mein-snaegs/), Raum Heute, „Tagesfragen · Frage 1 von 5“: „Was fällt dir im Regal zuerst auf?“, darunter ein leerer Bildrahmen (nur Ecken), Antworten „Die Farbe“, „Die Form“, „Der Preis“, „Ein Siegel“. Kein Produkt, keine Marke, kein Bild. Bildschirmfoto 17:38. Wörtlich: > Worum geht es hier? > > Das Kuss doch Produkt related sein.... > > Suche weitere lose ends und alte survey Fragmente und Update alles auf den aktuellsten Stand. Alles muss sinn ergeben. Rückfall-Suche (node werkzeug/rueckfall.mjs): L-09 (Produkt …",
+   "zustand": "offen",
+   "status": "in Arbeit (Mein-Bereich: Profil läuft über das OS; die Tagesfragen und Test-Etappen folgen als B1 im Plan gehirn/kurz/plan-mein-anbindung.md, E40)",
+   "seit": "2026-11-26",
+   "alterTage": 4,
+   "quelle": "gehirn/mittel/feedback/2026-11-26-tagesfrage-ohne-produkt.md",
+   "naechster": "Inventur aller Survey- und Fragen-Fragmente in allen Repos (OS, Mein SNÄGS, Website, Business) gegen den"
+  },
+  {
+   "id": "F-1126-testerkarten-ver",
+   "typ": "Feedback",
+   "titel": "Testerkarten aus Mein SNÄGS im Survey verwenden, für fehlende Produkte selbst erzeugen (Chris, 26.11.2026)",
+   "text": "Anlass: Chris während der Korrekturrunde am Survey p03. In Mein SNÄGS gibt es seit 25.11. das Kartensystem „Stil 4“ (snaegs-member-area, site/mein/karten3d/, Commit 02a0e51, Album 4e4bfd0): sechs Testerkarten als künstlerische Zertifikate je Schritt (beworben, dabei, angekommen, eindruck, meinung, getestet), Produkt als echtes Bild, Klägs aus der Engine in einer Szene mit dem Produkt, Material je Schritt, erzeugt ohne Handarbeit aus den Eingaben einer Marke (karten3d/eingaben/<produkt>.json, kern/schema.js, werkzeug/backen.mjs). Wörtlich: > Testerkarten! Wir haben jetzt ein Design für …",
+   "zustand": "geschlossen",
+   "status": "verarbeitet (Beleg: Kartensystem als Kopie 1a37b40, werkzeug/karten-abgleich.mjs, Regel TESTERKARTEN 1.0.0; Linie os-p03-nuessje P03-I17, 30.11.)",
+   "seit": "2026-11-26",
+   "alterTage": 4,
+   "quelle": "gehirn/mittel/feedback/2026-11-26-testerkarten-verwenden.md",
+   "naechster": "Die Karten des Surveys sind Testerkarten aus dem Kartensystem (Reuse, E12: Mein SNÄGS führt, Kopie mit"
+  },
+  {
+   "id": "F-1126-visuelle-anker-s",
+   "typ": "Feedback",
+   "titel": "Visuelle Anker: Gegenstand illustrieren, Schlüsselwort im Titel markieren (Chris, 26.11.2026)",
+   "text": "Anlass: Fragen 1 und 2 des Surveys p03 am Handy (Vorschau 0a28428): „Hast du in den letzten drei Monaten Snacknüsse gekauft, für dich oder für andere?“ (Ankreuzen ja/nein) und „Wie oft hast du in den letzten drei Monaten Snacknüsse gegessen?“ (Strichliste). Langer Titel, Antworten zum Wählen, kein Bild. Wörtlich: > Hier geht es um Snacknüsse. Illustriere das und Highlighte im Titel nach design Bible. > > Male ne Muss (oder was auch immer kommen wird in auto generated surveys. In der OS Systemik stark berücksichtigen!) > > Hintergrund ist, dass user bei derartigen Frage appearances (längerer …",
+   "zustand": "geschlossen",
+   "status": "verarbeitet (Beleg: E34 ed7f593, Leitmotiv „Sekunden sparen“ in der Design-Bibel, Learning L-16, 30.11.)",
+   "seit": "2026-11-26",
+   "alterTage": 4,
+   "quelle": "gehirn/mittel/feedback/2026-11-26-visuelle-anker-statt-einlesen.md",
+   "naechster": "Entscheidung E34, Design-Bibel 1 (Leitmotiv „Sekunden sparen“), Learning L-16. Jede Frage hat einen"
+  },
+  {
+   "id": "F-1126-zoom-naeher-ans",
+   "typ": "Feedback",
+   "titel": "Produkt-Zoom, näher ans Produkt, beim Geruch Nase oder schnuppernder Klägs (Chris, 26.11.2026)",
+   "text": "Anlass: Frage 7 des Surveys p03 („Bevor du probierst: Wie gefällt dir, wie nüssje Strawberry Cheesecake aussieht?“, Mechanik ring, zwei Teilfragen Aussehen und Geruch, „1 von 2“), Bildschirmfoto 11:52. Die Dose steht klein in der Nabe, kein Zoom, Klägs schaut nur zu. Wörtlich: > Hier muss zoom rein. Ist schon gebaut. Siehe Website demos oder business site demo survey. Weiß es nicht genau. Template > gibt es ! Muss auch im os sein. Wenn nicht - add. > > Zudem: hier geht es um Interaktion mit dem Produkt (Aussehen, Geruch, etc.) > > Visuell müssen wir viel näher an das Produkt. Verstehste? > > …",
+   "zustand": "geschlossen",
+   "status": "verarbeitet (Beleg: Lupe 859511a, Drehteller 627bc18 (E38 Nr. 2), Lupe an der Dose f0fb362, Schnuppern bcf7731; Linie os-p03-nuessje P03-I20, I24, 30.11.)",
+   "seit": "2026-11-26",
+   "alterTage": 4,
+   "quelle": "gehirn/mittel/feedback/2026-11-26-zoom-naeher-ans-produkt-riechen.md",
+   "naechster": "Learnings L-09 (Rückfall, wie MS-13), L-18 (Rückfall: Zoom gebaut, aber nicht im Survey)."
+  },
+  {
+   "id": "F-1127-farbe-korrelatio",
+   "typ": "Feedback",
+   "titel": "Falsche Farbe an den Häkchen: zeigt die Korrelation zum Produkt nicht (Chris, 27.11.2026)",
+   "text": "Anlass: Vorschau p03, „Was hat dir an nüssje Strawberry Cheesecake gefallen?“ (ankreuzen), Bildschirmfoto am Handy (Kopie: /tmp/claude-0/-home-user/8f0a9420-469e-5615-9afb-7f5eef253f00/scratchpad/chris-farbe-korrelation.png). Lasur unter den Kreuzen und Marker unter „gefallen“ in Cyan (Sinn „neugier“), daneben der Packshot in Erdbeer-Rosa. Wörtlich: > Nimmst du hier ernsthaft eine andere Farbe? Eine die nicht zur CI gehört? Eine die die Korrelation NICHT zeigt?! > > WTF!? > > Wir können derartige Schlampereien mach 1 ganzen Nacht passieren?!!! Rückfall: L-28 (dritter Rückfall). L-28 galt …",
+   "zustand": "geschlossen",
+   "status": "verarbeitet (S6 8b95068: Generator 0.14.0 anker.farbe: \"shot\" bei Bezug Testprodukt, Laufzeit setzt die Shot-Farbe für Marker, Lasur, Tupfer, Spuren, Nadel; Probe der ganzen Frage in pruefstand/shotfarbe.mjs 1.1.0; G33)",
+   "seit": "2026-11-27",
+   "alterTage": 3,
+   "quelle": "gehirn/mittel/feedback/2026-11-27-farbe-korrelation.md",
+   "naechster": "In jeder Frage, die sich auf das Testprodukt bezieht (Bezug testprodukt, G31), tragen alle Aquarell-Akzente die"
+  },
+  {
+   "id": "F-1127-versiegeln-neu",
+   "typ": "Feedback",
+   "titel": "„Test versiegeln“ wegwerfen, Versiegelung neu und hochwertig (Chris, 27.11.2026)",
+   "text": "Anlass: Vorschau p03, letzter Schritt „Test versiegeln“ (Boss, Boss.jsx, QuestFinalBoss der Vorlage): „Zieh die drei Teile in die Dose. Dann halten zum Versiegeln.“ Dose im Kreis, darunter drei Antwort-Zettel („beim Gaming“, „ein Energy-Produkt draus machen“, Freitext), „Nächstes Teil hineinlegen“. Bildschirmfoto am Handy (Kopie: /tmp/claude-0/-home-user/8f0a9420-469e-5615-9afb-7f5eef253f00/scratchpad/chris-versiegeln.png). Wörtlich: > Diese Art und Weise der Versiegelung ist kontextlos super schwierig für den User nachzuvollziehen, dumm und offensichtlich auch > sehr clumsy. In der …",
+   "zustand": "wartet auf Chris",
+   "status": "in Arbeit, wartet auf Chris: neues Versiegeln (Testbogen mit Siegel, 3175733) am Gerät abnehmen (Vorschlag: Vorschau claude-mein-anbindung ansehen; dazu Brief-Ziel und 14 Münzen gegen das Wiki klären)",
+   "seit": "2026-11-27",
+   "alterTage": 3,
+   "quelle": "gehirn/mittel/feedback/2026-11-27-versiegeln-neu.md",
+   "naechster": "Das Leitmotiv Versiegelung bleibt, die Mechanik der Vorlage (Teile in den Kern ziehen, halten) fällt weg. Der Test"
+  },
+  {
+   "id": "F-1127-video-zu-klein",
+   "typ": "Feedback",
+   "titel": "Video im Handy viel zu klein, Anweisung doppelt (Chris, 27.11.2026)",
+   "text": "Anlass: Vorschau p03, Frage 14 „Wie gut eignet sich das Aufmachen von nüssje Strawberry Cheesecake für ein Video?“ (ladung mit Werbung im Handy), Bildschirmfoto am Handy (Kopie: /tmp/claude-0/-home-user/8f0a9420-469e-5615-9afb-7f5eef253f00/scratchpad/chris-video-klein.png). Das Handy war rund 135 px hoch, darunter 200 px leer; über der Linie stand „Tipp auf die Linie, wo du stehst.“, im Kopf dasselbe noch einmal. Wörtlich: > Video VIEL zu klein. Viel! Zu klein... > > Muss man nicht erwähnen. Lesart des Lead: „Muss man nicht erwähnen“ gilt der doppelten Anweisung (Kopf und Bedienhilfe an der …",
+   "zustand": "geschlossen",
+   "status": "verarbeitet (Lead 27.11.: ladung 1.9.0, spur 1.3.0, rad 1.6.0, Kampagne; P03-I31)",
+   "seit": "2026-11-27",
+   "alterTage": 3,
+   "quelle": "gehirn/mittel/feedback/2026-11-27-video-zu-klein.md",
+   "naechster": ""
+  },
+  {
+   "id": "F-1130-dashboard-ticket",
+   "typ": "Feedback",
+   "titel": "Dashboard OS: Tickets offen/geschlossen, Antworten und Prompten je Zeile, Plan (Chris, 30.11.2026)",
+   "text": "Anlass: Dashboard des OS (Vorschau claude-mein-anbindung), Abschnitte Offene Schleifen, Bedarf, Gates, Feedback, Experimente. Wörtlich: > Dasboard OS: Ich brauche > > 1. KLARE Indikation OFFEN versus Geschlossene \"TICKETS\"; > 2. einfaches weitergeben von Tickets zB über Copy Paste Funktion mit dahinterliegender Instruktion. Ich will hier \"Antworten und > prompten\" können je LINE ITEM. WICHTIG dabei ist, das hieraus ein SINNHAFTER plan für optimierte Umsetzung geschieht. einige Tickets > sind schon älter, wie sich sehe. Was daraus folgt: Alles, was offen ist (Schleifen, Experimente, Feedback, …",
+   "zustand": "wartet auf Chris",
+   "status": "in Arbeit, wartet auf Chris: Blick auf die Ticket-Ansicht in der Vorschau (T1 3febb0f Ansicht mit Zustand, Antwort, Prompt, Plan-Prompt; T2 cf071f1 Sichtung: 56 offen, 23 wartet, 53 geschlossen)",
+   "seit": "2026-11-30",
+   "alterTage": 0,
+   "quelle": "gehirn/mittel/feedback/2026-11-30-dashboard-tickets.md",
+   "naechster": "Alles, was offen ist (Schleifen, Experimente, Feedback, Bedarf, offene Entscheidungen, Gates ohne Messung), wird im"
+  },
+  {
+   "id": "B-freitext",
+   "typ": "Bedarf",
+   "titel": "freitext (Prio 1, generator)",
+   "text": "Baustein „wort“ des Format-Baukastens als eigene Mechanik anmelden (ein Wort oder ein Satz, mit „Fällt mir nichts ein“)",
+   "zustand": "offen",
+   "status": "offen",
+   "seit": "2026-11-20",
+   "alterTage": 10,
+   "quelle": "templates/INVENTUR.md",
+   "naechster": "Wartet darauf: beispiel-nuessje-kurztest:verbessern"
+  },
+  {
+   "id": "B-lupe",
+   "typ": "Bedarf",
+   "titel": "lupe (Prio 2, engine)",
+   "text": "Mechanik „Lupe“ entkoppeln: Bild und Detailpunkte der Creator-Szene",
+   "zustand": "offen",
+   "status": "offen",
+   "seit": "2026-11-20",
+   "alterTage": 10,
+   "quelle": "templates/INVENTUR.md",
+   "naechster": ""
+  },
+  {
+   "id": "B-baustein-bestbad",
+   "typ": "Bedarf",
+   "titel": "baustein:bestbad (Prio 2, formate)",
+   "text": "Baustein „bestbad“ (registrieren): Bester und schwächster aus vier (MaxDiff spielerisch); bis dahin duell",
+   "zustand": "offen",
+   "status": "offen",
+   "seit": "2026-11-20",
+   "alterTage": 10,
+   "quelle": "templates/INVENTUR.md",
+   "naechster": ""
+  },
+  {
+   "id": "B-baustein-hotspot",
+   "typ": "Bedarf",
+   "titel": "baustein:hotspot (Prio 2, formate)",
+   "text": "Baustein „hotspot“ (registrieren): Stelle auf dem Packshot antippen; bis dahin hotspot",
+   "zustand": "offen",
+   "status": "offen",
+   "seit": "2026-11-20",
+   "alterTage": 10,
+   "quelle": "templates/INVENTUR.md",
+   "naechster": ""
+  },
+  {
+   "id": "B-baustein-stapel",
+   "typ": "Bedarf",
+   "titel": "baustein:stapel (Prio 2, formate)",
+   "text": "Baustein „stapel“ (bauen): Ja oder nein wischen, Tasten J und N; bis dahin wahl-k",
+   "zustand": "offen",
+   "status": "offen",
+   "seit": "2026-11-20",
+   "alterTage": 10,
+   "quelle": "templates/INVENTUR.md",
+   "naechster": ""
+  },
+  {
+   "id": "B-format-erster-blick",
+   "typ": "Bedarf",
+   "titel": "format:erster-blick (Prio 2, formate)",
+   "text": "Format „erster-blick“ (registrieren): Erster Blick; bis dahin kategorie",
+   "zustand": "offen",
+   "status": "offen",
+   "seit": "2026-11-20",
+   "alterTage": 10,
+   "quelle": "templates/INVENTUR.md",
+   "naechster": ""
+  },
+  {
+   "id": "B-format-ja-oder-nein",
+   "typ": "Bedarf",
+   "titel": "format:ja-oder-nein (Prio 2, formate)",
+   "text": "Format „ja-oder-nein“ (bauen): Ja oder nein; bis dahin liste",
+   "zustand": "offen",
+   "status": "offen",
+   "seit": "2026-11-20",
+   "alterTage": 10,
+   "quelle": "templates/INVENTUR.md",
+   "naechster": ""
+  },
+  {
+   "id": "B-format-moodboard",
+   "typ": "Bedarf",
+   "titel": "format:moodboard (Prio 2, formate)",
+   "text": "Format „moodboard“ (registrieren): Moodboard; bis dahin skala",
+   "zustand": "offen",
+   "status": "offen",
+   "seit": "2026-11-20",
+   "alterTage": 10,
+   "quelle": "templates/INVENTUR.md",
+   "naechster": ""
+  },
+  {
+   "id": "B-format-preisgefuehl",
+   "typ": "Bedarf",
+   "titel": "format:preisgefuehl (Prio 2, formate)",
+   "text": "Format „preisgefuehl“ (ablauf): Preisgefühl; bis dahin preisliste",
+   "zustand": "offen",
+   "status": "offen",
+   "seit": "2026-11-20",
+   "alterTage": 10,
+   "quelle": "templates/INVENTUR.md",
+   "naechster": ""
+  },
+  {
+   "id": "B-format-top-und-flop",
+   "typ": "Bedarf",
+   "titel": "format:top-und-flop (Prio 2, formate)",
+   "text": "Format „top-und-flop“ (registrieren): Top und Flop; bis dahin rangliste",
+   "zustand": "offen",
+   "status": "offen",
+   "seit": "2026-11-20",
+   "alterTage": 10,
+   "quelle": "templates/INVENTUR.md",
+   "naechster": ""
+  },
+  {
+   "id": "B-format-vibe",
+   "typ": "Bedarf",
+   "titel": "format:vibe (Prio 2, formate)",
+   "text": "Format „vibe“ (ablauf): Vibe; bis dahin wortliste",
+   "zustand": "offen",
+   "status": "offen",
+   "seit": "2026-11-20",
+   "alterTage": 10,
+   "quelle": "templates/INVENTUR.md",
+   "naechster": ""
+  },
+  {
+   "id": "B-traeger-schlauch",
+   "typ": "Bedarf",
+   "titel": "traeger-schlauch (Prio 3, engine)",
+   "text": "Träger „Schlauch (Quick-Check)“ aus Daten spielen: liest fragen.js und endet in der Registrierung der Voranmeldung",
+   "zustand": "offen",
+   "status": "offen",
+   "seit": "2026-11-20",
+   "alterTage": 10,
+   "quelle": "templates/INVENTUR.md",
+   "naechster": ""
+  },
+  {
+   "id": "B-baustein-regal",
+   "typ": "Bedarf",
+   "titel": "baustein:regal (Prio 3, formate)",
+   "text": "Baustein „regal“ (bauen): Regal mit 12 Packungen, Suchzeit bis zum Fund; bis dahin feld",
+   "zustand": "offen",
+   "status": "offen",
+   "seit": "2026-11-20",
+   "alterTage": 10,
+   "quelle": "templates/INVENTUR.md",
+   "naechster": ""
+  },
+  {
+   "id": "B-baustein-takt-spot",
+   "typ": "Bedarf",
+   "titel": "baustein:takt-spot (Prio 3, formate)",
+   "text": "Baustein „takt-spot“ (bauen): Tippen während eines Animatics (Momentkurve, Dial-Test)",
+   "zustand": "offen",
+   "status": "offen",
+   "seit": "2026-11-20",
+   "alterTage": 10,
+   "quelle": "templates/INVENTUR.md",
+   "naechster": ""
+  },
+  {
+   "id": "B-baustein-verteilen",
+   "typ": "Bedarf",
+   "titel": "baustein:verteilen (Prio 3, formate)",
+   "text": "Baustein „verteilen“ (bauen): Konstantsumme (24 Stunden auf Tätigkeiten); bis dahin skala",
+   "zustand": "offen",
+   "status": "offen",
+   "seit": "2026-11-20",
+   "alterTage": 10,
+   "quelle": "templates/INVENTUR.md",
+   "naechster": ""
+  },
+  {
+   "id": "B-format-dein-tag",
+   "typ": "Bedarf",
+   "titel": "format:dein-tag (Prio 3, formate)",
+   "text": "Format „dein-tag“ (bauen): Dein Tag; bis dahin skala",
+   "zustand": "offen",
+   "status": "offen",
+   "seit": "2026-11-20",
+   "alterTage": 10,
+   "quelle": "templates/INVENTUR.md",
+   "naechster": ""
+  },
+  {
+   "id": "B-format-regalblick",
+   "typ": "Bedarf",
+   "titel": "format:regalblick (Prio 3, formate)",
+   "text": "Format „regalblick“ (bauen): Regalblick; bis dahin suchliste",
+   "zustand": "offen",
+   "status": "offen",
+   "seit": "2026-11-20",
+   "alterTage": 10,
+   "quelle": "templates/INVENTUR.md",
+   "naechster": ""
+  },
+  {
+   "id": "B-format-spot-takt",
+   "typ": "Bedarf",
+   "titel": "format:spot-takt (Prio 3, formate)",
+   "text": "Format „spot-takt“ (bauen): Spot-Takt; bis dahin skala",
+   "zustand": "offen",
+   "status": "offen",
+   "seit": "2026-11-20",
+   "alterTage": 10,
+   "quelle": "templates/INVENTUR.md",
+   "naechster": ""
+  },
+  {
+   "id": "G2",
+   "typ": "Gate",
+   "titel": "G2 Handy zuerst",
+   "text": "Jeder Screen bei 390 × 844 und 320 × 640 vollständig bedienbar, nichts angeschnitten, kein seitliches Scrollen",
+   "zustand": "offen",
+   "status": "offen (Surveys aus Daten grün 20.11.; Demo-Surveys ohne Skript)",
+   "seit": "2026-11-20",
+   "alterTage": 10,
+   "quelle": "gehirn/lang/gates.md:9",
+   "naechster": "Messung: Surveys aus Daten: node pruefstand/spiel.mjs --alle und mit --breite 320 --hoehe 640 (Aufnahme je Frage, scrollWidth). Demo-Surveys: kein Skript"
+  },
+  {
+   "id": "G3",
+   "typ": "Gate",
+   "titel": "G3 Zu Ende gespielt",
+   "text": "Jeder Survey und jede Mechanik wird am Handy durchgespielt, nicht nur geladen (ANFORDERUNGEN 29)",
+   "zustand": "offen",
+   "status": "offen (Surveys aus Daten grün 20.11.; Demo-Surveys nur angespielt)",
+   "seit": "2026-11-20",
+   "alterTage": 10,
+   "quelle": "gehirn/lang/gates.md:10",
+   "naechster": "Messung: Surveys aus Daten: node pruefstand/spiel.mjs --alle (jede Frage beantwortet, Ende erreicht, Ausstieg geprüft). Produkttest und Quick-Check: nur angespielt (rauch.mjs)"
+  },
+  {
+   "id": "G4",
+   "typ": "Gate",
+   "titel": "G4 Produkt im Bild",
+   "text": "Es ist ein Produkttest: Produkt sichtbar und zentral, echtes Bild, nie Attrappe (ANFORDERUNGEN 5)",
+   "zustand": "offen",
+   "status": "offen, kein Skript",
+   "seit": "2026-11-19",
+   "alterTage": 11,
+   "quelle": "gehirn/lang/gates.md:11",
+   "naechster": "Messung: Sichtprüfung Start, Level-Start, Pack-Fragen"
+  },
+  {
+   "id": "G5",
+   "typ": "Gate",
+   "titel": "G5 Belohnung ohne Zahl",
+   "text": "Belohnung bei jeder Interaktion; keine festen Punktwerte, keine Reward-Versprechen (ANFORDERUNGEN 8, 9)",
+   "zustand": "offen",
+   "status": "offen (Surveys aus Daten grün 20.11.; Demo-Surveys ohne Skript)",
+   "seit": "2026-11-20",
+   "alterTage": 10,
+   "quelle": "gehirn/lang/gates.md:12",
+   "naechster": "Messung: Surveys aus Daten: schema/index.js LOHN_ZAHL in pruefstand/baukasten.mjs (mit Negativfall). Demo-Surveys: kein Skript"
+  },
+  {
+   "id": "G6",
+   "typ": "Gate",
+   "titel": "G6 Klägs neutral",
+   "text": "Klägs zeigt bei gleichwertigen Antworten nie auf eine einzelne und wählt nie für den Nutzer (ANFORDERUNGEN 24, 45)",
+   "zustand": "offen",
+   "status": "offen, kein Skript",
+   "seit": "2026-11-19",
+   "alterTage": 11,
+   "quelle": "gehirn/lang/gates.md:13",
+   "naechster": "Messung: Sichtprüfung je Mechanik, Regel in der Klägs-Führung"
+  },
+  {
+   "id": "G7",
+   "typ": "Gate",
+   "titel": "G7 Klägs echt",
+   "text": "Klägs kommt aus seiner Engine, Design unverändert, nie nachgezeichnet",
+   "zustand": "offen",
+   "status": "offen, kein Skript",
+   "seit": "2026-11-19",
+   "alterTage": 11,
+   "quelle": "gehirn/lang/gates.md:14",
+   "naechster": "Messung: Diff: keine Klägs-Grafik außerhalb app/src/klecks"
+  },
+  {
+   "id": "G8",
+   "typ": "Gate",
+   "titel": "G8 Fläche",
+   "text": "Interaktionsfläche mindestens 50 % des Screens, Ziel 75 % (ANFORDERUNGEN 19)",
+   "zustand": "offen",
+   "status": "offen, kein Skript",
+   "seit": "2026-11-19",
+   "alterTage": 11,
+   "quelle": "gehirn/lang/gates.md:15",
+   "naechster": "Messung: Messung der Trefferfläche je Mechanik"
+  },
+  {
+   "id": "G9",
+   "typ": "Gate",
+   "titel": "G9 CI",
+   "text": "Nur CI-Farben, kein Glow, Motive nur aus der Strich-Engine",
+   "zustand": "offen",
+   "status": "offen, kein Skript",
+   "seit": "2026-11-19",
+   "alterTage": 11,
+   "quelle": "gehirn/lang/gates.md:16",
+   "naechster": "Messung: Sichtprüfung, Farb-Scan"
+  },
+  {
+   "id": "G10",
+   "typ": "Gate",
+   "titel": "G10 Leicht am Handy",
+   "text": "Auf iPhone und iPad kein Hänger: keine Aufgabe über 50 ms im Ablauf, WebGL sparsam (Quellen: lang/quellen/labor/apple-leicht.md)",
+   "zustand": "offen",
+   "status": "offen, kein Skript",
+   "seit": "2026-11-19",
+   "alterTage": 11,
+   "quelle": "gehirn/lang/gates.md:17",
+   "naechster": "Messung: Messung mit CPU 4×; echtes Gerät durch Chris"
+  },
+  {
+   "id": "G22",
+   "typ": "Gate",
+   "titel": "G22 Research mit Tiefe",
+   "text": "Jede Quelle trägt Datum, Typ, Lesetiefe (Volltext, Teil, nur Abstract) und Zugriff. „Nur Abstract“ trägt keine Aussage. Jede Aussage im Fragenkatalog hat eine Primärquelle im Volltext und zwei unabhängige Quellen oder den Vermerk „Einzelbeleg“; Anbieter über sich selbst stehen als Eigenaussage; jeder Link ist aufgelöst. Jede Welle endet mit Zahlen (gefunden, gelesen, gesperrt, verworfen). Kein Research im Schnellverfahren ohne Chris' Wort",
+   "zustand": "offen",
+   "status": "offen (24.11., Plan steht)",
+   "seit": "2026-11-24",
+   "alterTage": 6,
+   "quelle": "gehirn/lang/gates.md:28",
+   "naechster": "Messung: Kritiker-Agent je Welle (lang/research/2026-11-24-plan-goldstandard.md); Skript offen, sobald der Katalog als Daten vorliegt"
+  },
+  {
+   "id": "G23",
+   "typ": "Gate",
+   "titel": "G23 Verbrauch ansagen",
+   "text": "Vor jedem Lauf mit mehr als drei Agents oder mit Fable-Agents nennt die Session den erwarteten Verbrauch in Tokens je Rolle und in Summe und holt eine Obergrenze von Chris. Nach jeder Welle steht der Verbrauch neben dem Ergebnis. Ist die Obergrenze zu 80 % erreicht, hält die Session an und fragt. Richtwerte aus dem Research vom 24.11.: Sammler (Sonnet) 0,2 bis 0,4 Mio. Tokens je Lauf, Leser (Opus) 0,4 bis 0,7 Mio., Kritiker (Fable, höchster Aufwand) 0,55 bis 0,8 Mio.",
+   "zustand": "offen",
+   "status": "offen (24.11., nach Verstoß)",
+   "seit": "2026-11-24",
+   "alterTage": 6,
+   "quelle": "gehirn/lang/gates.md:29",
+   "naechster": "Messung: Sichtprüfung im Verlauf; Zahlen aus den Abschlussmeldungen der Agents"
+  },
+  {
+   "id": "G24",
+   "typ": "Gate",
+   "titel": "G24 Erst ein fertiger Schnitt, dann Breite",
+   "text": "Bei jedem großen Auftrag entsteht zuerst ein vollständiger, nutzbarer Schnitt durch alle Stufen bis zum bestellten Endprodukt (beim Research: ein Survey-Typ von der Quelle bis zum geprüften Katalogeintrag). Chris sieht ihn, bevor Budget in die Breite geht. Zwischenstufen sind kein Ergebnis und werden nicht als Fortschritt gemeldet",
+   "zustand": "offen",
+   "status": "offen (24.11., nach Verstoß)",
+   "seit": "2026-11-24",
+   "alterTage": 6,
+   "quelle": "gehirn/lang/gates.md:30",
+   "naechster": "Messung: Sichtprüfung im Verlauf"
+  },
+  {
+   "id": "G25",
+   "typ": "Gate",
+   "titel": "G25 Vom Produkt her planen, Markt zuerst",
+   "text": "Jeder Research-Auftrag beginnt mit der Frage, welches Produkt am Ende in Chris' Hand liegt und woran man sieht, dass es den Markt schlägt. Zuerst die Grundlinie des Markts (beim Fragenkatalog: alle Fragen, die Wettbewerber öffentlich stellen), dann der Mehrwert. Nebenprodukte (Recht, Kontext, Methodik) werden nicht als Ergebnis verkauft",
+   "zustand": "offen",
+   "status": "offen (24.11., nach Verstoß)",
+   "seit": "2026-11-24",
+   "alterTage": 6,
+   "quelle": "gehirn/lang/gates.md:31",
+   "naechster": "Messung: Sichtprüfung im Plan"
+  },
+  {
+   "id": "G27",
+   "typ": "Gate",
+   "titel": "G27 Nur den bestellten Schritt",
+   "text": "Gebaut wird nur, was Chris in diesem Schritt bestellt hat. Keine erfundenen Beispieldaten, keine vorgezogenen Folgeschritte; was danach käme, steht als Vorschlag im Abschluss-Block. Das Gesamtbild (Kette Auftrag bis Survey) steht in lang/bauplan.md und wird mitgedacht, nicht vorweggebaut",
+   "zustand": "offen",
+   "status": "offen (25.11., nach Verstoß)",
+   "seit": "2026-11-25",
+   "alterTage": 5,
+   "quelle": "gehirn/lang/gates.md:33",
+   "naechster": "Messung: Sichtprüfung vor jedem Bau: Steht der Schritt so in Chris' letzter Nachricht?"
+  },
+  {
+   "id": "G28",
+   "typ": "Gate",
+   "titel": "G28 Klägs im Element, alles gezeichnet, Ablauf gesehen",
+   "text": "Kein neuer Baustein geht an Chris, bevor der Lead ihn als Ablauf (Bildfolge vor, während, nach der Antwort bei 390 × 844) selbst gesehen hat und alle drei Punkte ja sind: (1) jedes Element ist im Zeichenstil der Strich-Engine, kein CSS-Rahmen, kein Standard-Knopf; (2) Klägs handelt IM Element (setzt das Kreuz in das gewählte Kästchen, legt das Gewicht auf die Waage), nie daneben, nie doppelt zur Komponente und nie über Text (Wiederholung von X1 seit 20.11., Jarvis 25.11. B4); (3) nichts davon ist eine Erzählung. Ein Nein heißt: nicht zeigen, sondern bauen. Anlass Chris 25.11.: „KLÄGS …",
+   "zustand": "offen",
+   "status": "neu 25.11.",
+   "seit": "2026-11-25",
+   "alterTage": 5,
+   "quelle": "gehirn/lang/gates.md:34",
+   "naechster": "Messung: Lead, vor jedem Zeigen; Kritiker prüft es mit"
+  },
+  {
+   "id": "G29",
+   "typ": "Gate",
+   "titel": "G29 Drei-Sekunden-Verständnis",
+   "text": "Jeder Schirm eines Surveys ist für einen Erstnutzer in drei Sekunden klar: was er hier tut, womit, und was seine Antwort bedeutet. Keine abgeschnittenen Beschriftungen, keine Elemente ohne erkennbaren Zweck, die Frage der aktuellen Zeile steht beim Bedienelement, Pole stehen an den Enden der Geste. Ein UX-Agent (Skill ui-ux-pro-max) prüft jeden neuen oder geänderten Schirm vor dem Zeigen, unabhängig vom Builder, mit Bild bei 390 × 844. Anlass Chris 25.11.: „Ich verstehe gar nicht, was ich hier machen soll … Warum sind da keine UX-Agents dran?“ (Batterie), vorher „Niemand versteht das“ …",
+   "zustand": "offen",
+   "status": "neu 25.11.",
+   "seit": "2026-11-25",
+   "alterTage": 5,
+   "quelle": "gehirn/lang/gates.md:35",
+   "naechster": "Messung: UX-Agent je Schirm; Kritiker misst mit"
+  },
+  {
+   "id": "G30",
+   "typ": "Gate",
+   "titel": "G30 Aktionsfenster",
+   "text": "Klägs beginnt in jeder Frage sofort mit dem Element: erste Interaktion ≤ 350 ms nach dem Erscheinen (≤ 650 ms, wenn er noch die Marke der vorigen Antwort zieht), Kern ≤ 2 s; Anteil der Fragen ≥ 90 % normal, ≥ 80 % beim Flitzen. Danach wird er ruhiger. Niemand wartet auf ihn: Tipp bis Commit ≤ 700 ms, wo seine Marke den Commit hält (sonst ≤ 1500 ms), Commit bis nächste Frage ≤ 1000 ms, ein Spiegel läuft höchstens 450 ms in die neue Frage. Anlass Chris 26.11. („die ersten 1-2 sekunden sind das ACTION window“), dritte Schleife nach Labor RW-039 (9.11.) und RW-046 (17.11.); Muster aus dem Labor …",
+   "zustand": "offen",
+   "status": "neu 26.11. (p03: 88 % bei 390, 91 % bei 320; Kurztest 69 % und 85 %, unter der Grenze)",
+   "seit": "2026-11-26",
+   "alterTage": 4,
+   "quelle": "gehirn/lang/gates.md:36",
+   "naechster": "Messung: pruefstand/zeitprofil.mjs in jedem spiel.mjs-Lauf, pruefstand/aktionsfenster.mjs, 15 Prüfpunkte in baukasten.mjs"
+  },
+  {
+   "id": "G31",
+   "typ": "Gate",
+   "titel": "G31 Bedeutung vor Regel",
+   "text": "Jede Wahl im Survey (Anker, Bild, Motiv, Geste, Wort) folgt aus dem Bezug der Frage, nicht aus einem Stichwort: Worauf bezieht sie sich (Kategorie, Testprodukt, Marke, Wettbewerber, Eigenschaft oder Sinn, Anlass, Person)? Das konkreteste echte Asset gewinnt: Testprodukt zeigt seinen Product Shot, Marke ihr Logo, nur die Kategorie ein generisches Motiv. Jede Wahl trägt eine Begründung in den Daten (grund). Jede Abnahme stellt die Frage „Würde ein Mensch genau dieses Bild an genau diese Frage legen?“ und prüft sie blind: Ein frischer Blick sieht nur Bild und Antworten und sagt, worum es geht. …",
+   "zustand": "offen",
+   "status": "neu 26.11.; Farbe am Produkt grün (26.11., p03 und Kurztest bei 390 und 320)",
+   "seit": "2026-11-26",
+   "alterTage": 4,
+   "quelle": "gehirn/lang/gates.md:37",
+   "naechster": "Messung: Generator-Regel mit Negativfall (Testprodukt im Titel ohne Packshot-Anker = Fehler); Blindprüfung je Abnahme; Farbton jeder Aquarell-Fläche am Packshot gegen die dominante Farbe des Shots: Pixelprobe pruefstand/shotfarbe.mjs in jedem spiel.mjs-Lauf (Negativfall im Bild), Daten schema/index.js shotFehler und python3 werkzeug/shot-farbe.py --pruefen (Vision III, 26.11.)"
+  },
+  {
+   "id": "G32",
+   "typ": "Gate",
+   "titel": "G32 Bis zum letzten Bild messen",
+   "text": "Jedes Prüfwerkzeug für einen Ablauf misst jeden Schirm bis zum Endbild und bis zum Knopf „Zurück“, mit denselben Maßstäben wie die Fragen: nichts rollt, Knopf, Lohn- und App-Zeile im Schirm, Klägs frei von Text und Knopf in Ruhe und während der Geste, Wörter ganz, auf allen Größen und bei reduzierter Bewegung, gegen den Build (L-29), nicht nur den Dev-Server. Ein Endbild, das kein Werkzeug misst, gilt als ungeprüft",
+   "zustand": "offen",
+   "status": "offen (27.11., nach Blind-Abnahme d50f158)",
+   "seit": "2026-11-27",
+   "alterTage": 3,
+   "quelle": "gehirn/lang/gates.md:38",
+   "naechster": "Messung: Mein SNÄGS werkzeug/ablauf-tagesfragen.mjs (Endbild als eigener Schritt, Mantis VI); OS pruefstand/spiel.mjs (Level-Bilanz, Finale)"
+  },
+  {
+   "id": "G33",
+   "typ": "Gate",
+   "titel": "G33 Neue Regel löst alte auf, ganzer Schirm",
+   "text": "Kommt eine neue Regel von Chris, sucht der Lead zuerst jede ältere Regel in Code, Daten und Gehirn, die ihr widerspricht (z. B. „neugier (Cyan) fürs Produkt“ in kampagne.js gegen L-28), und löst sie im selben Auftrag auf. Umgesetzt wird der Sinn der Regel, nicht ihr Wortlaut (G31). Danach wird jede betroffene Frage als ganzer Schirm gegen die Regel geprüft, nicht nur die genannte Stelle; eine Messung, die nur einen Ausschnitt sieht, ersetzt diesen Blick nie",
+   "zustand": "offen",
+   "status": "offen (27.11., nach P03-I31)",
+   "seit": "2026-11-27",
+   "alterTage": 3,
+   "quelle": "gehirn/lang/gates.md:39",
+   "naechster": "Messung: Sichtprüfung des Lead je neuer Regel (Liste der gefundenen Widersprüche im Feedback-Eintrag)"
+  },
+  {
+   "id": "C-wortlaut-profil-entwurf",
+   "typ": "Chris",
+   "titel": "Wortlaut Profil (Entwurf)",
+   "text": "Wortlaut Profil (Entwurf)",
+   "zustand": "wartet auf Chris",
+   "status": "offen bei Chris",
+   "seit": "2026-11-27",
+   "alterTage": 3,
+   "quelle": "gehirn/kurz/uebergabe.md:28",
+   "naechster": "Chris entscheidet"
+  },
+  {
+   "id": "C-wochenchallenge-statt-samsta",
+   "typ": "Chris",
+   "titel": "Wochenchallenge statt Samstagsturnier (Haupt-Session Mein)",
+   "text": "Wochenchallenge statt Samstagsturnier (Haupt-Session Mein)",
+   "zustand": "wartet auf Chris",
+   "status": "offen bei Chris",
+   "seit": "2026-11-27",
+   "alterTage": 3,
+   "quelle": "gehirn/kurz/uebergabe.md:28",
+   "naechster": "Chris entscheidet"
+  },
+  {
+   "id": "C-versiegeln-brief-ziel-14-mue",
+   "typ": "Chris",
+   "titel": "Versiegeln: Brief-Ziel, 14 Münzen gegen Wiki ·",
+   "text": "Versiegeln: Brief-Ziel, 14 Münzen gegen Wiki ·",
+   "zustand": "wartet auf Chris",
+   "status": "offen bei Chris",
+   "seit": "2026-11-27",
+   "alterTage": 3,
+   "quelle": "gehirn/kurz/uebergabe.md:28",
+   "naechster": "Chris entscheidet"
+  }
+ ],
  "experimente": [
   {
    "id": "X1",
    "titel": "Klägs verdeckt das Ende langer Fragetitel",
-   "status": "offen"
+   "status": "entschieden (erledigt, Beleg: Klägs nie über Text 3619ace und dffb116, Gate G28, X14 Stand Groot II, 26.11.)"
   },
   {
    "id": "X2",
    "titel": "Anweisung läuft unter Klägs",
-   "status": "offen"
+   "status": "entschieden (erledigt, Beleg: Anweisung und Klägs-Sitz in dffb116 (Hinweis vor dem Knopfrand, Schrift je Schirm), P03-I21 H2, 26.11.)"
   },
   {
    "id": "X3",
@@ -919,12 +2512,12 @@
   {
    "id": "X6",
    "titel": "Spiegeln nach der Antwort trifft Klägs am falschen Ort",
-   "status": "läuft (E19 erlaubt Spiegeln; Bau in der Führung auf claude/leben-qm)"
+   "status": "entschieden (erledigt, Beleg: Chris' Ja E19 am 24.11., Spiegel aus einer Quelle 9d0d913, Spiegel im Zug E37 und X15 b2dbccc, 30.11.)"
   },
   {
    "id": "X7",
    "titel": "Vormachen mit leerem Zettel",
-   "status": "offen"
+   "status": "wartet auf Chris: seit 20.11., überholt am 26.11. durch L-25 und die Bedienhilfe (bedienhilfe.js, Vormachen je Geste), Vorschlag schließen"
   },
   {
    "id": "X8",
@@ -934,12 +2527,12 @@
   {
    "id": "X9",
    "titel": "Systemtest „Ingest nüssje Strawberry Cheesecake“: das System liefert null Surveys",
-   "status": "offen"
+   "status": "entschieden (erledigt, Beleg: Brücke Auftrag zu Fragebogen werkzeug/bruecke-fragebogen.mjs und auftrag-bauen.mjs a8f780a 25.11.; Ingest für beliebige Formate bleibt in S1)"
   },
   {
    "id": "X10",
    "titel": "Simulation mit angeschlossener Bibliothek: vier Fragebögen, keiner einsatzbereit",
-   "status": "offen"
+   "status": "wartet auf Chris: überholt durch X12 und den Bau von p03 (Chris' echter Input, Shaping, E33), Vorschlag schließen"
   },
   {
    "id": "X11",
@@ -959,22 +2552,22 @@
   {
    "id": "X14",
    "titel": "Erster echter Survey, Iteration 1: Kritik und Chris' Test",
-   "status": "läuft"
+   "status": "entschieden (erledigt, Beleg: Korrekturrunde Spider aa289a4, Groot 0941e6f, Shuri a4499ea; Fortsetzung in der Linie os-p03-nuessje, 26.11.)"
   },
   {
    "id": "X15",
    "titel": "Klägs beim Ziehen: Blindtest der fünf Zug-Gesichter",
-   "status": "bestanden (Runde 2, 26.11.); Freigabe der Gesichter (entwurf → freigegeben) durch Chris offen"
+   "status": "wartet auf Chris: Freigabe der fünf Zug-Gesichter (entwurf zu freigegeben) (Vorschlag: freigeben, Blindtest Runde 2 bestanden am 26.11.; Feinschliff nach E39 nicht iterieren)"
   },
   {
    "id": "X16",
    "titel": "Bogen-Regler: nach der Bedienhilfe kein Griff, die Anweisung sagt „Zieh den Punkt“",
-   "status": "korrigiert (Shuri IV, 26.11.), Abnahme offen"
+   "status": "wartet auf Chris: Abnahme am Gerät (korrigiert in Shuri IV, 26.11.) (Vorschlag: ein Gesamturteil an der Vorschau claude-mein-anbindung)"
   },
   {
    "id": "X17",
    "titel": "Blindtest G31 der Anker (Teil 6): Bezug ja, Eigenschaft oft nein",
-   "status": "ausgewertet 26.11.; Folgebau offen"
+   "status": "wartet auf Chris: Merkmal-Ausschnitt für Eigenschaftsfragen entscheiden (Blindtest 26.11.) (Vorschlag: nicht bauen, bis Chris es am Bild vermisst; E39). Regler-Paket nach Hawkeye ist gebaut (87da84f, 574dd70)"
   },
   {
    "id": "X18",
@@ -1298,139 +2891,127 @@
    "nr": "S1",
    "seit": "19.11.",
    "was": "Betrieb: bis auf 3D-Weg entschieden (24.11., E19 bis E24). Offen nur noch: Ingest-Agent für beliebige Formate (Sprachnachricht, PDF, Excel, Mail) mit Wahl „umformulieren und anordnen“ oder „genauso übernehmen“",
-   "schritt": "Ingest als Teil des Builds mit Agents bauen (S21); Feld ingest im Schema"
+   "schritt": "Ingest-Agent für beliebige Formate (Sprachnachricht, PDF, Excel, Mail) mit Wahl „umformulieren und anordnen“ oder „genauso übernehmen“ (E19) als Teil des Builds mit Agents (S21) bauen; Feld ingest im Schema. Der strukturierte Eingang läuft schon (Kundenseite, werkzeug/auftrag-bauen.mjs, Mein-Eingang eingang/mein-profil/)."
   },
   {
    "nr": "S2",
    "seit": "19.11.",
    "was": "Prinzipien sind Fassung 0. Die Quellen (ANFORDERUNGEN, QUEST-BRAIN, Research, Labor-Gedächtnis, dazu jetzt docs/KONZEPT-R9-FRAGEN.md und KONZEPT-R10-ERSTEINDRUCK.md in Mein SNÄGS) sind nicht vollständig destilliert",
-   "schritt": "Alle Dateien in lang/quellen/ lesen, prinzipien.md auf Fassung 1 bringen, Widersprüche benennen (z. B. G5 „keine Zahl“ gegen „+4 Punkte“ im Mitgliederbereich)"
+   "schritt": "Alle Dateien in lang/quellen/ lesen, prinzipien.md auf Fassung 1 bringen, Widersprüche benennen (z. B. G5 „keine Zahl“ gegen „+4 Punkte“ im Mitgliederbereich). Lesearbeit, kein Feinschliff (E39), Sonnet genügt."
   },
   {
    "nr": "S5",
    "seit": "19.11.",
    "was": "Gates ohne Skript: G4, G6 bis G10 ganz; G2, G3, G5 für Produkttest und Quick-Check",
-   "schritt": "Durchspiel-Skript für die Kampagne (G3), Messung der Trefferfläche (G8), lange Aufgaben mit CPU 4× (G10)"
+   "schritt": "wartet auf Chris: überholt durch E39 Regel 3 (keine neuen Messwerkzeuge, die keinen sichtbaren Fehler beheben), Vorschlag schließen; G4, G6 bis G10 bleiben Sichtprüfung am Bild, G2 und G3 messen pruefstand/spiel.mjs für alle Surveys aus Daten"
   },
   {
    "nr": "S7",
    "seit": "19.11.",
    "was": "Demo-Surveys: „da geht aber noch was“ bei Haptik und Psychologie",
-   "schritt": "Nach S2: Kritik je Level gegen die Prinzipien, Vorschläge mit Beleg an Chris. Befunde aus dem ersten erzeugten Survey stehen schon in experimente.md (X1 bis X5)"
+   "schritt": "wartet auf Chris: überholt durch E39 Regel 2 (keine Feinschliff-Runden) und die Entscheide X3 bis X5, Vorschlag schließen; Haptik und Psychologie laufen jetzt über die Linie os-p03-nuessje und Chris' Rückmeldungen"
   },
   {
    "nr": "S8",
    "seit": "19.11.",
    "was": "OS ist die Quelle des Surveys (E25, 24.11.). Labor (Website, Business-Seite) führt ihn noch selbst",
-   "schritt": "Abgleich umdrehen: labor-abgleich.mjs zeigt, was im Labor älter ist; Übergabe an die Labor-Session mit Liste der Dateien; die sieben geänderten Engine-Dateien sind dort noch alt"
+   "schritt": "Abgleich umdrehen: labor-abgleich.mjs <labor> gegen website-v3 77bab1c laufen lassen (Labor hat die Klägs-Befunde behoben, S26), Abweichungen in app/HERKUNFT.md ablösen, danach dem Labor die Liste der Dateien geben, die dort noch alt sind"
   },
   {
    "nr": "S9",
    "seit": "19.11.",
    "was": "Am echten iPhone ungeprüft. Die Cloud hat kein WebKit. Neu dazu: spiel.html?s=beispiel-nuessje-kurztest",
-   "schritt": "Chris testet die Vorschau am Gerät"
+   "schritt": "wartet auf Chris: iPhone-Test (Cloud hat kein WebKit) (Vorschlag: Vorschau https://christo-malaga.github.io/snaegs-staging/vorschau/survey-os/claude-mein-anbindung/ am iPhone öffnen, p03 und Kurztest einmal spielen, Befund sagen)"
   },
   {
    "nr": "S10",
    "seit": "19.11.",
    "was": "Framework-Paket: Quelle ist Chris' lokales Framework-Repo. Hier liegt der Stand vom 17.11. (G14 grün)",
-   "schritt": "Jede Session: Start-Hook lesen; ist ein Nachbar neuer, mit werkzeug/framework-abgleich.mjs --holen nachziehen. Chris: lokal cloud-sync um dieses Repo erweitern"
+   "schritt": "wartet auf Chris: lokal cloud-sync um dieses Repo erweitern und .claude/framework-inbox/ abholen (drei Dateien, 24. und 26.11.) (Vorschlag: bei der nächsten lokalen Sitzung); hier liegt der Stand vom 17.11. (G14 grün)"
   },
   {
    "nr": "S12",
    "seit": "19.11.",
    "was": "Alte Branches markiert als überflüssig (E27), Löschen ist Aufgabe lokaler Sessions",
-   "schritt": "kurz/lokal-erinnerungen.md; Zeile streichen, wenn gelöscht"
+   "schritt": "wartet auf Chris: überflüssige Branches löschen, aus der Cloud nicht möglich (origin/claude/dashboard-vorschau und origin/claude/lead-struktur bestehen am 30.11. noch) (Vorschlag: die Befehle aus kurz/lokal-erinnerungen.md lokal ausführen); danach Zeile streichen"
   },
   {
    "nr": "S13",
    "seit": "20.11.",
    "was": "Format-Baukasten: das OS führt ab 24.11. (E25). Mein SNÄGS holt künftig von hier. Befund für dort: regeln.js textFehler erkennt „öffnen“ nie (Wortgrenze vor „ö“)",
-   "schritt": "Fehler hier im Baukasten beheben (jetzt erlaubt), Mein-SNÄGS-Session informieren, Abgleich-Richtung umdrehen. 25.11.: lecker und sauer stehen jetzt in der Liste SPIEGEL statt in NIE_AUF_ANTWORT (E19, Groot); die Prüfung der Kopie site/mein/formate/klaegs.js meldet „lecker“ an einer Wahl dadurch nicht mehr (siehe app/HERKUNFT.md). Mein SNÄGS informieren."
+   "schritt": "Fehler hier im Baukasten beheben (am 30.11. bestätigt: textFehler(\"Das Paket öffnen\") meldet nichts, \\b vor „ö“ greift in JavaScript nie), Mein-SNÄGS-Session informieren, Abgleich-Richtung umdrehen. 25.11.: lecker und sauer stehen jetzt in der Liste SPIEGEL statt in NIE_AUF_ANTWORT (E19, Groot); die Prüfung der Kopie site/mein/formate/klaegs.js meldet „lecker“ an einer Wahl dadurch nicht mehr (siehe app/HERKUNFT.md). Mein SNÄGS informieren."
   },
   {
    "nr": "S14",
    "seit": "20.11.",
    "was": "Kampagne aus Daten: läuft, Reste offen (E17). Erzeugte Surveys spielen auf der Kampagne. Offen: Der nüssje-Run selbst liegt noch nicht als Datensatz vor; hotspot läuft nur für die nüssje-Dose (feste Bereiche), lupe gar nicht; das Profil nach Level 1 gibt es nur im nüssje-Run; der Text der Testkarten („Alle zwei gesammelt“) und die Boss-Teile sind generisch",
-   "schritt": "hotspot mit Bereichen und Koordinaten aus dem Produkt; nüssje-Run als Datensatz spiegeln (Vorher-Nachher-Aufnahmen); Durchspiel-Skript auch für survey.html"
-  },
-  {
-   "nr": "S15",
-   "seit": "20.11.",
-   "was": "Lücke Freitext: Der Beispiel-Fragebogen hat eine offene Frage („Was sollten wir an der Sorte ändern?“), es gibt keinen Baustein dafür. Bau-Punkt freitext, Prio 1",
-   "schritt": "Kreislauf 2 (templates/README.md): Baustein „wort“ des Format-Baukastens als eigene Mechanik prüfen; Entwurf, Prüfseite, Kontrolle"
+   "schritt": "Offen vom 20.11.: hotspot mit Bereichen und Koordinaten aus dem Produkt (Bedarf Prio 2), lupe entkoppeln (Bedarf Prio 2), Durchspiel-Skript auch für survey.html (nach E39 nur, wenn ein sichtbarer Fehler es verlangt). Erledigt seit dem Eintrag: nüssje-Run als Datensatz (p03), Testkarten (E38 Nr. 3, 1a37b40), Boss durch Versiegeln ersetzt (3175733)."
   },
   {
    "nr": "S16",
    "seit": "20.11.",
    "was": "Ereignis-Katalog und Antworten: Die Formate melden Ereignisse und Messwerte nur in ein Protokoll im Browser (adapter/os.js); der Katalog der Ereignisse aus Mein SNÄGS ist nicht übernommen, Antworten haben kein Ziel",
-   "schritt": "Hängt an S1 (wohin gehen die Antworten). Dann Katalog übernehmen und pruefKontext damit füttern"
+   "schritt": "wartet auf Chris: überholt durch E21 (Speicher und Auswertung baut ein anderes Team, das OS liefert nur die Schnittstelle) und E40 (Brücke und Momente bleiben bei Mein SNÄGS), Vorschlag schließen; Katalog der Ereignisse übernehmen, sobald das Backend-Team die Schnittstelle braucht"
   },
   {
    "nr": "S17",
    "seit": "20.11.",
    "was": "Asset-Datenbank und Mein SNÄGS wissen noch nichts vom neuen Stand. surveys/README.md der Asset-Datenbank nennt templates/, schema/, generator/ als „im Aufbau“; die Beispiel-Produktbilder (Mondbeere, Kieselfein, zwei nüssje-Sorten) liegen jetzt auch in app/public/produkte/",
-   "schritt": "Nach „übernehmen“: Verweis in der Asset-Datenbank nachziehen (diese Session hatte dort nur Lesezugriff); Bilder langfristig aus der Datenbank beziehen (E4)"
+   "schritt": "surveys/README.md der Asset-Datenbank sagt am 30.11. noch „im Aufbau“ (Stand e00bbe3), obwohl main seit 24.11. das Fundament trägt: Verweis nachziehen, sobald snaegs-social-assets mit Schreibrecht an der Session hängt (add_repo, access „push“); Bilder langfristig aus der Datenbank beziehen (E4)"
   },
   {
    "nr": "S18",
    "seit": "20.11.",
    "was": "Leben und Gefühl mit QM (E19): Spiegeln beim Ziehen und nach der Antwort erlaubt. QM-Analyse vom 24.11.: von 41 wertfähigen Momenten sind 37 nicht authentisch belegt; leben.js spielt Gold-Gefühle auf Antworten und verlegen (liest sich als „nervös“); Spiegeln geht nur bei Skalen",
-   "schritt": "Bau läuft auf claude/leben-qm: Liste SPIEGEL statt Sperre, Spiegel in Klägs' Führung, Wert je Option, Bauliste der zehn Reaktionen mit Blindtest (lang/research/2026-11-24-klaegs-repertoire-qm.md)"
+   "schritt": "Spiegel gebaut (Liste SPIEGEL, Spiegel im Zug E37, Zug-Gesichter X15 b2dbccc; die Gesichter selbst stehen als Frage in X15). Offen: Rest der Bauliste der zehn Reaktionen (lang/research/2026-11-24-klaegs-repertoire-qm.md, Abschnitt 5) gegen den Stand abgleichen; nach E39 nur, was ein sichtbarer Fehler verlangt"
   },
   {
    "nr": "S19",
    "seit": "20.11.",
    "was": "Demo-Surveys nach den Engine-Änderungen nur per Rauchtest geprüft. kampagne.js, Kampagne.jsx, LevelStart, LevelClear, Loot, Start, Testkarte lesen jetzt wahlweise eine Spec; ohne Spec soll alles gleich bleiben",
-   "schritt": "Durchspiel-Skript für survey.html (S5) und Vorher-Nachher-Aufnahmen; dem Labor die Änderung anbieten oder beim nächsten Abgleich als Abweichung führen"
+   "schritt": "wartet auf Chris: überholt durch E39 Regel 3 (Durchspiel-Skript wäre ein neues Messwerkzeug) und S8 (die Änderungen an den Engine-Dateien stehen als Abweichung in app/HERKUNFT.md und gehen im Abgleich auf), Vorschlag schließen"
   },
   {
    "nr": "S20",
    "seit": "24.11.",
    "was": "3D-Weg offen (E22): Modell von der Marke; Alternativen Open-World-Engines aus Fotos oder Blender MCP, nie generische Foto-Engines",
-   "schritt": "Chris entscheidet später; bis dahin freigestellte Packshots"
+   "schritt": "wartet auf Chris: 3D-Weg wählen (Modell der Marke, Open-World-Engine aus Fotos oder Blender MCP, nie generische Foto-Engines, E22) (Vorschlag: bis ein Auftrag 3D braucht bei freigestellten Packshots bleiben, dann entscheiden)"
   },
   {
    "nr": "S21",
    "seit": "24.11.",
    "was": "Kunden-Survey als Build mit Agents (E23): Ingest, Analyse der Ziele, Level und Gesten, Bau fehlender Elemente, Einbau von Produkt und Marke, Klägs, QM. Heute macht der Generator nur die Zuordnung",
-   "schritt": "Ablauf als Team-Konfiguration mit Rollen und Gates beschreiben (generator/README.md, Kreislauf 1), am Beispiel eines echten Fragebogens erproben"
+   "schritt": "Ablauf als Team-Konfiguration mit Rollen und Gates in generator/README.md (Kreislauf 1) beschreiben; zwei Läufe liegen vor, die als Vorlage taugen: nüssje p03 (kunde/build/…) und Mein-Profil (E40, Kette in kurz/plan-mein-anbindung.md)"
   },
   {
    "nr": "S22",
    "seit": "24.11.",
    "was": "Pflege-Loop wöchentlich (E24)",
-   "schritt": "Geplante Session mit Repo einrichten (Gate „Geplanter Start“), Startprüfung; Inhalt: nächster Lernschritt, Abschluss an Chris"
+   "schritt": "wartet auf Chris: Pflege-Loop (E24) einrichten oder schließen, weil E39 „keine Agents über Nacht ohne konkreten Auftrag“ verlangt (Vorschlag: schließen; die Pflege läuft auf Zuruf mit dem Lagebild npm run lage); eine geplante Session gibt es nicht (30.11.)"
   },
   {
    "nr": "S23",
    "seit": "24.11.",
    "was": "Research Markenfragen: drei Stränge, kein gemeinsamer Katalog, keine Standardfragen, Skalen in vier Formen, keine echten Antworten (lang/research/2026-11-24-markenfragen.md)",
-   "schritt": "Einen Fragenkatalog als Daten anlegen (Standardfragen, Formen je Messgröße), aus dem Builder-Agents wählen; Widersprüche Chris vorlegen"
-  },
-  {
-   "nr": "S24",
-   "seit": "24.11.",
-   "was": "Research „Goldstandard als Minimum“ (E28, E29, G22): Basis ist Logik und Inhalt, ohne jeden Bezug auf das Frontend. Plan mit drei Achsen (Survey-Typen, Wissensfelder, Fragetypen), Auswertungsleiter und Schatzliste steht (lang/research/2026-11-24-plan-goldstandard.md). Ersetzt den Weg von S23; der Katalog als Daten entsteht in Welle 4",
-   "schritt": "Welle 0 läuft seit 24.11. (drei Opus, vier Sonnet, E30). Danach: Ergebnisse zur Typen-Landkarte zusammenführen, an Chris zur Freigabe; dann Welle 1 (Sonnet-Sammler für alle zehn Felder)"
+   "schritt": "wartet auf Chris: überholt durch S24 (ersetzt den Weg von S23) und die Bibliothek bibliothek/ (485 Einträge, Prüfbericht 25.11.), Vorschlag schließen"
   },
   {
    "nr": "S25",
    "seit": "24.11.",
    "was": "Bibliothek ausgeliefert, Pretest offen: 106 Wortlaute „Entwurf, Pretest nötig“, 127 Testpunkte, Nutzungsrechte mit Entscheidungen für Chris (bibliothek/PRUEFBERICHT.md, pretest.md, nutzungsrechte.md)",
-   "schritt": "Chris entscheidet Nutzungsrechte und Start des Pretests; danach Wortlaute nach Ergebnis freigeben"
+   "schritt": "wartet auf Chris: Nutzungsrechte entscheiden (bibliothek/nutzungsrechte.md, 49 Entscheidungen in PRUEFBERICHT.md Abschnitt 7, 23 davon vor dem ersten Einsatz) und Start des Pretests (pretest.md) freigeben (Vorschlag: zuerst die 23, die vor dem ersten Einsatz stehen; Wortlaute nach Ergebnis freigeben)"
   },
   {
    "nr": "S26",
    "seit": "26.11.",
    "was": "Befunde für die Quelle snaegs-relaunch (Labor, Klägs-Engine), noch nicht gemeldet: (1) rebrand-lab/src/klecks/leitmotiv.js Zeile 579 (const p = zustand.spitze();, Stand 1d1c32e) läuft weiter, auch wenn der Takt schon abgebrochen ist (Groot II/III); (2) klecks-fuehrung.js sitz() sucht 6 bis 94 %, klemmt auf den Bildrand und bleibt dort, liegt der Körper im Kopf, weicht die Führung auf eine beliebige freie Stelle aus (Mein SNÄGS, Mantis III, Ursache „Klägs flach am Rand“); (3) platz() springt auch bei weiten Wegen im Bogen über Titel und Produkt, wechsle() geht durchs Papier; (4) lasur.js kennt keine Hex-Farbe (blockt L-28 an Lasur-Flächen); (5) in der ersten Frage einer Etappe entsteht Klägs erst nach 1,3 bis 2,3 s (L-11). Nachtrag Mantis IV (27.11.): (6) nach dem Feld-Haken findet auslaufVon nur Punkte auf Text, Klägs formt sich im Kopf zurück und hüpft im Bogen über den Titel (Vorschlag: Auslauf Richtung heimPunkt); (7) der Feld-Haken (bis 22 px) ragt über die Zeile „Frage x von 5“; (8) weite Gesten (achso/aha, Winken, Ausruf, Hüpfer) brauchen etwa 55 px und kommen zu zufälligen Zeiten (Vorschlag: nur, wenn platz.js Raum meldet). Nachtrag Mantis V (27.11.): (9) Klägs' Größe nur je Breite, auf niedrigen Schirmen größer als der Packshot (Mein SNÄGS meldet eine eigene Rolle an; Vorschlag rolle(name, { R })); (10) hyphens: auto in Kette, Takt und Stein; (11) .sk-karotte 13 px mit Ellipse; (12) Ausdrücke kurz bis 5,9 R², Jubel-Arme 1,6 R; zu (4): Zugspur der Fang-Nadel bis 1,1 s in Cyan oder Violett. Nachtrag Groot V (27.11.): (13) die Führung korrigiert keinen Sitz außerhalb des Bilds (Platzwache prüft nur Schrift, sitz() nimmt sitzFrei ungeprüft, abtauchen aus dem Auftauchen setzt nur bleibUnten), im OS mit Rand-Wache behoben (X23). Nachtrag Mantis VI (27.11.): (14) gesten-xl.js:94 blendet das Wort nach fester Zeit aus, auch wenn der Stift noch schreibt („hac“); (15) klecks.js _zeige setzt Wörter immer zur Inhaltsseite; (16) springe()/freieStelle springt weit, sobald Schrift nah ist; (17) Jubel läuft bis 1,5 s ins Endbild; (18) dynamik.js:126 „aufblaehen“ 1,36-fach für etwa 1 s. Im OS sind (1) bis (3) über eigene Abweichungen umgangen (app/HERKUNFT.md), Mein SNÄGS darf die Basis nicht ändern",
-   "schritt": "27.11. 00:10 an die Relaunch-Session gemeldet (send_message, alle acht Punkte, mit Zustimmung der Haupt-Session Mein SNÄGS): festhalten, auf eigenem Themen-Branch beheben, übernehmen nur auf Chris' Wort. 27.11. 12:27: Labor meldet 1 bis 18 behoben und live (website-v3 Merge 77bab1c, Gedächtnis efdda9a, Deploy 41a74c6); neue APIs: klecks.rolle(name, { R }), useLasur(ref, { farbe: \"#hex\" }) bzw. --sk-lasur-farbe, shotfarbe.js im Labor, woerterGanz/zeilePasst in survey-muster/woerter.js, Rand und Wege in klecks-fuehrung.js/platz.js/klecks.js, Prüfwerkzeug werkzeug/pruefen/klaegs-rand.mjs. Nächster Schritt OS: labor-abgleich.mjs gegen 77bab1c, Abweichungen in app/HERKUNFT.md (Groot V Rand-Wache, S6 Hex-Lasur, Vision IV) ablösen, nach dem Siegel-Bau. Vorher: Nachtrag (9) bis (18) gemeldet; die Relaunch-Session wartet auf Chris' Wahl „festhalten“ oder „festhalten + fixen“. Offen, bis ein Branch dort benannt ist; danach Abgleich ins OS (labor-abgleich.mjs) und die Abweichungen in app/HERKUNFT.md zurücknehmen"
+   "schritt": "27.11. 00:10 an die Relaunch-Session gemeldet (alle Punkte); 27.11. 12:27: Labor meldet 1 bis 18 behoben und live (website-v3 Merge 77bab1c, Gedächtnis efdda9a, Deploy 41a74c6); neue APIs: klecks.rolle(name, { R }), useLasur(ref, { farbe: \"#hex\" }) bzw. --sk-lasur-farbe, shotfarbe.js im Labor, woerterGanz/zeilePasst in survey-muster/woerter.js, Rand und Wege in klecks-fuehrung.js/platz.js/klecks.js, Prüfwerkzeug werkzeug/pruefen/klaegs-rand.mjs. Offen nur die OS-Seite (gleiche Arbeit wie S8): labor-abgleich.mjs gegen 77bab1c, die Abweichungen in app/HERKUNFT.md (Groot V Rand-Wache, S6 Hex-Lasur, Vision IV) ablösen."
   },
   {
    "nr": "S27",
    "seit": "26.11.",
    "was": "Befund für Mein SNÄGS (Testerkarten, Kopie app/site/mein/karten3d/, hier unverändert), L-28: Der Fond der Testerkarte ist eine Lasur in der Markenfarbe (kern/bauplan.js Regel 2: Markenfarbe, bei schwachem Kontrast der Akzent), nicht in der dominanten Farbe des Packshots, der auf der Karte steht. Bei nüssje Strawberry Cheesecake liegen beide im selben Farbton (Marke #D80A17, Shot #d97c72), bei Chili Lime (Shot #d8e4a0) oder einer Marke mit Akzent-Tausch (nüssje-Akzent Blau #01379B) nicht. Die Rahmen in Materialfarbe (Gold, Violett) sind Material, keine Inszenierung. Vision III hat nur die Inszenierung im OS umgestellt (Erhalt, Sammlung, Finale)",
-   "schritt": "Mein-SNÄGS- bzw. Testerkarten-Session: Fond aus farbeShot(produkt.id) (marken.js FARBE_SHOT), ohne Messung wie bisher oder ohne Lasur (Regel 3a); danach Kopie per node werkzeug/karten-abgleich.mjs holen · 27.11. 00:49: von der Haupt-Session Mein SNÄGS geprüft (kern/bauplan.js Z. 110–113) und an die Testerkarten-Session gegeben (Fond aus farbeShot, ohne Messung neutral, Rahmen bleiben, neu backen); die Kopie im OS kommt mit dem neuen Stand per Abgleich S13"
+   "schritt": "Mein hat den Fond der Testerkarte nach farbeShot umgestellt (snaegs-member-area main, 9a7eec3, kern/bauplan.js Zeile 111). Die Kopie hier (app/site/mein/karten3d/) ist noch alt: node werkzeug/karten-abgleich.mjs <pfad-zu-snaegs-member-area> --holen, Karten neu backen, Build und Rauchtest"
   }
  ],
  "entscheidungen": [
@@ -1637,6 +3218,12 @@
  ],
  "feedback": [
   {
+   "datei": "2026-11-30-dashboard-tickets.md",
+   "datum": "30.11.2026",
+   "titel": "Dashboard OS: Tickets offen/geschlossen, Antworten und Prompten je Zeile, Plan (Chris, 30.11.2026)",
+   "status": "in Arbeit, wartet auf Chris: Blick auf die Ticket-Ansicht in der Vorschau (T1 3febb0f Ansicht mit Zustand, Antwort, Prompt, Plan-Prompt; T2 cf071f1 Sichtung: 56 offen, 23 wartet, 53 geschlossen)"
+  },
+  {
    "datei": "2026-11-27-video-zu-klein.md",
    "datum": "27.11.2026",
    "titel": "Video im Handy viel zu klein, Anweisung doppelt (Chris, 27.11.2026)",
@@ -1646,7 +3233,7 @@
    "datei": "2026-11-27-versiegeln-neu.md",
    "datum": "27.11.2026",
    "titel": "„Test versiegeln“ wegwerfen, Versiegelung neu und hochwertig (Chris, 27.11.2026)",
-   "status": "in Arbeit (Lead 27.11., Auftrag an Siegel-Agent, Opus)"
+   "status": "in Arbeit, wartet auf Chris: neues Versiegeln (Testbogen mit Siegel, 3175733) am Gerät abnehmen (Vorschlag: Vorschau claude-mein-anbindung ansehen; dazu Brief-Ziel und 14 Münzen gegen das Wiki klären)"
   },
   {
    "datei": "2026-11-27-farbe-korrelation.md",
@@ -1658,43 +3245,43 @@
    "datei": "2026-11-26-zoom-naeher-ans-produkt-riechen.md",
    "datum": "26.11.2026",
    "titel": "Produkt-Zoom, näher ans Produkt, beim Geruch Nase oder schnuppernder Klägs (Chris, 26.11.2026)",
-   "status": "in Arbeit"
+   "status": "verarbeitet (Beleg: Lupe 859511a, Drehteller 627bc18 (E38 Nr. 2), Lupe an der Dose f0fb362, Schnuppern bcf7731; Linie os-p03-nuessje P03-I20, I24, 30.11.)"
   },
   {
    "datei": "2026-11-26-visuelle-anker-statt-einlesen.md",
    "datum": "26.11.2026",
    "titel": "Visuelle Anker: Gegenstand illustrieren, Schlüsselwort im Titel markieren (Chris, 26.11.2026)",
-   "status": "in Arbeit"
+   "status": "verarbeitet (Beleg: E34 ed7f593, Leitmotiv „Sekunden sparen“ in der Design-Bibel, Learning L-16, 30.11.)"
   },
   {
    "datei": "2026-11-26-testerkarten-verwenden.md",
    "datum": "26.11.2026",
    "titel": "Testerkarten aus Mein SNÄGS im Survey verwenden, für fehlende Produkte selbst erzeugen (Chris, 26.11.2026)",
-   "status": "in Arbeit"
+   "status": "verarbeitet (Beleg: Kartensystem als Kopie 1a37b40, werkzeug/karten-abgleich.mjs, Regel TESTERKARTEN 1.0.0; Linie os-p03-nuessje P03-I17, 30.11.)"
   },
   {
    "datei": "2026-11-26-tagesfrage-ohne-produkt.md",
    "datum": "26.11.2026",
    "titel": "Tagesfrage ohne Produkt und mit leerem Rahmen; alte Survey-Fragmente überall aktualisieren (Chris, 26.11.2026)",
-   "status": "in Arbeit"
+   "status": "in Arbeit (Mein-Bereich: Profil läuft über das OS; die Tagesfragen und Test-Etappen folgen als B1 im Plan gehirn/kurz/plan-mein-anbindung.md, E40)"
   },
   {
    "datei": "2026-11-26-scratch-card-statt-aufreissen.md",
    "datum": "26.11.2026",
    "titel": "Testerkarte als Scratch-Card statt „Aufreißen“, pompöser Reward, Sammlung zeigen; Fable nur hierfür (Chris, 26.11.2026)",
-   "status": "in Arbeit"
+   "status": "in Arbeit, wartet auf Chris: Rubbelkarte (Erhalt und Sammlung, 0a1f8a9) am Gerät abnehmen (Vorschlag: ein Gesamturteil an der Vorschau claude-mein-anbindung, E39)"
   },
   {
    "datei": "2026-11-26-regler-worte-und-klaegs-stimmung.md",
    "datum": "26.11.2026",
    "titel": "Regler: Stufe beim Ziehen als Wort einblenden, Klägs begleitet mit wechselnder Stimmung (Chris, 26.11.2026)",
-   "status": "in Arbeit"
+   "status": "verarbeitet (Beleg: E37, Stufenworte 859511a, Zwischenwörter 06d818e (E38 Nr. 1), Zug-Gesichter b2dbccc (X15); Linie os-p03-nuessje P03-I19, I23, 30.11.)"
   },
   {
    "datei": "2026-11-26-regler-billig-tutorial-pole.md",
    "datum": "26.11.2026",
    "titel": "Regler (Rad der Markeneinstellung): billig, uneinheitlich, ohne Bedienhilfe, Pole zu weit weg (Chris, 26.11.2026)",
-   "status": "in Arbeit"
+   "status": "verarbeitet (Beleg: Learning L-25 in qm-loops/LEARNINGS.md, Bedienhilfe bedienhilfe.js, Regler 859511a und 574dd70; Linie os-p03-nuessje P03-I13, I16, I26, 30.11.)"
   },
   {
    "datei": "2026-11-26-ohne-obergrenze.md",
@@ -1706,13 +3293,13 @@
    "datei": "2026-11-26-nachfrage-mit-bezug.md",
    "datum": "26.11.2026",
    "titel": "Nachfrage zur offenen Option: Bezug sichtbar machen, ein Flow (Chris, 26.11.2026)",
-   "status": "in Arbeit"
+   "status": "verarbeitet (Beleg: E35, Baustein nachfrage 20024c6, pruefstand/nachfrage.mjs; Linie os-p03-nuessje P03-I15, 30.11.)"
   },
   {
    "datei": "2026-11-26-klaegs-action-window.md",
    "datum": "26.11.2026",
    "titel": "Klägs: Aktion in den ersten 1 bis 2 Sekunden, danach ruhiger (Chris, 26.11.2026)",
-   "status": "in Arbeit"
+   "status": "verarbeitet (Beleg: Gate G30, pruefstand/aktionsfenster.mjs, QM-Loop-Logs in gehirn/mittel/qm-loops/, 30.11.)"
   },
   {
    "datei": "2026-11-26-aquarell-farbe-aus-packshot.md",
@@ -1724,7 +3311,7 @@
    "datei": "2026-11-26-anker-produkt-statt-generischer-nuss.md",
    "datum": "26.11.2026",
    "titel": "Anker nach Bedeutung: konkretes Produkt zeigt den Product Shot, nicht die generische Nuss (Chris, 26.11.2026)",
-   "status": "in Arbeit"
+   "status": "verarbeitet (Beleg: Harness gegen Rückfälle d22b080 mit Pflichtkopf, Hook brief-pruefen.mjs, werkzeug/rueckfall.mjs; Anker E34 ed7f593, 30.11.)"
   },
   {
    "datei": "2026-11-25-wo-sind-die-surveys.md",
@@ -1754,7 +3341,7 @@
    "datei": "2026-11-25-produktbild-promo-statt-leerer-flaeche.md",
    "datum": "25.11.2026",
    "titel": "Erwartungsfrage: Product Shot oder Werbemotiv statt leerer Fläche (Chris, 25.11.2026)",
-   "status": "in Arbeit"
+   "status": "verarbeitet (Beleg: Video 032902c, Werbung im Handy ccfc227, Handy präziser 2f08459, Video groß a5a416c; Linie os-p03-nuessje P03-I9, I10, I31, 30.11.)"
   },
   {
    "datei": "2026-11-25-methodik-wording.md",
@@ -1766,13 +3353,13 @@
    "datei": "2026-11-25-logos-zeigen.md",
    "datum": "25.11.2026",
    "titel": "Keine Logos in Markenfragen (Chris, 25.11.2026)",
-   "status": "in Arbeit"
+   "status": "verarbeitet (Beleg: E32 7d17df2, Logos aus offiziellen Quellen 131fca1 und 876164c; Linie os-p03-nuessje P03-I8, 30.11.)"
   },
   {
    "datei": "2026-11-25-kundenseite-unbedienbar.md",
    "datum": "25.11.2026",
    "titel": "Rückmeldung 25.11.2026 · Kundenseite nicht verständlich, nicht bedienbar",
-   "status": "in Arbeit (Kundenseite neu je Auftrag: Briefing vorausgefüllt, nur fehlende Angaben nach Thema, Fragen der Surveys aufklappbar; wartet auf Chris' Urteil)"
+   "status": "in Arbeit, wartet auf Chris: Urteil zur neu gebauten Kundenseite je Auftrag (Vorschlag: nur ansehen, wenn der nächste echte Kunden-Input ansteht, bis dahin parken)"
   },
   {
    "datei": "2026-11-25-kundeninput.md",
@@ -1784,37 +3371,37 @@
    "datei": "2026-11-25-keine-beispiele-schritt-fuer-schritt.md",
    "datum": "25.11.2026",
    "titel": "Rückmeldung 25.11.2026 · Keine Beispiele, nur was gefragt ist, Schritt für Schritt mit Gesamtbild",
-   "status": "in Arbeit (Kundenseite ohne Beispiele, Kopierknopf; Chris füllt aus, dann Bau aus seinen Antworten)"
+   "status": "verarbeitet (Beleg: Eingaben der Marke kunde/eingaben/nuessje-strawberry-cheesecake.json, Bau daraus (X12), Survey p03; Reihenfolge Input, Shaping, Bau ist eingehalten, 30.11.)"
   },
   {
    "datei": "2026-11-25-kein-cringe-storytelling.md",
    "datum": "25.11.2026",
    "titel": "Kein Storytelling über dem Survey (Chris, 25.11.2026)",
-   "status": "in Arbeit"
+   "status": "verarbeitet (Beleg: Drehbuch ohne Rahmengeschichte 98bf38c, Leitidee ee1e2b2, Bibel 5.4 Nr. 11; Linie os-p03-nuessje P03-I1, 30.11.)"
   },
   {
    "datei": "2026-11-25-fertig-wie-antwort.md",
    "datum": "25.11.2026",
    "titel": "„Fertig“ sieht aus wie eine Antwort (Chris, 25.11.2026)",
-   "status": "in Arbeit"
+   "status": "verarbeitet (Beleg: Bibel 5.4 Nr. 12 25bf2db, Fertig immer unten aa289a4; Linie os-p03-nuessje P03-I7, 30.11.)"
   },
   {
    "datei": "2026-11-25-erster-survey-kreativ-bauen.md",
    "datum": "25.11.2026",
    "titel": "Rückmeldung 25.11.2026 · Ersten Survey echt bauen, kreativ und kontextuell, mit Klägs",
-   "status": "in Arbeit (Design-Bibel, Wording-Prüfung, Kreativ-Drehbuch, Bau des Produkttests zu Hause)"
+   "status": "verarbeitet (Beleg: Design-Bibel gehirn/lang/design-bibel.md, Reuse-Atlas templates/REUSE-ATLAS.md, Survey p03 gebaut und in Iterationen geprüft, Linie os-p03-nuessje, 30.11.)"
   },
   {
    "datei": "2026-11-25-batterie-versteht-man-nicht.md",
    "datum": "25.11.2026",
    "titel": "Regler-Folge Markeneinstellung: unverständlich, keine UX (Chris, 25.11.2026)",
-   "status": "in Arbeit"
+   "status": "verarbeitet (Beleg: Gate G29 7e1e7b1, UX-Vorgaben 4df94ac, Mischpult b1ca549; Linie os-p03-nuessje P03-I6, 30.11.)"
   },
   {
    "datei": "2026-11-25-ankreuzen-klaegs-nicht-im-element.md",
    "datum": "25.11.2026",
    "titel": "Ankreuzen: hässlich, nicht im Zeichenstil, Klägs nicht Teil des Elements (Chris, 25.11.2026)",
-   "status": "in Arbeit"
+   "status": "verarbeitet (Beleg: Gate G28 3ed64e2, Ankreuzen 0.2.0 und Strichliste 27a452c, Logo-Fang 002634b, Korb 39610ea; Linie os-p03-nuessje P03-I2 bis I4, 30.11.)"
   },
   {
    "datei": "2026-11-24-wo-ist-der-wert.md",
@@ -1832,7 +3419,7 @@
    "datei": "2026-11-24-umfrage-offene-punkte.md",
    "datum": "24.11.2026",
    "titel": "Feedback 24.11.2026 · Umfrage zu den offenen Punkten des Dashboards, Runde 1",
-   "status": "in Arbeit (Übernahme nach main am 24.11.; Leben mit QM als nächster Bau)"
+   "status": "verarbeitet (Beleg: Antworten als E19 bis E27 eingearbeitet, Übernahme in main 170cd5a am 24.11.; Leben und Gefühl läuft weiter als Schleife S18, 30.11.)"
   },
   {
    "datei": "2026-11-24-research-goldstandard.md",
@@ -1862,13 +3449,13 @@
    "datei": "2026-11-20-lead-struktur-lernen-generieren.md",
    "datum": "20.11.2026",
    "titel": "Auftrag 20.11.2026 · Lead übernehmen: strukturieren, zusammenführen, lernen, generieren",
-   "status": "in Arbeit (Fundament gebaut am 20.11., Branch claude/lead-struktur; offen ist, was in schleifen.md steht)"
+   "status": "verarbeitet (Beleg: Branch in main seit 170cd5a am 24.11., Bauplan gehirn/lang/bauplan.md, E11 bis E18; was danach blieb, steht in schleifen.md, 30.11.)"
   },
   {
    "datei": "2026-11-20-erzeugter-survey-ohne-haptikstruktur.md",
    "datum": "20.11.2026",
    "titel": "Feedback 20.11.2026 · Der erzeugte Survey nutzt nicht die bestehende Haptikstruktur",
-   "status": "in Arbeit (Korrektur im selben Turn begonnen: erzeugte Surveys laufen auf der Kampagne)"
+   "status": "verarbeitet (Beleg: E17 und Gate G20, Commit 1c6aad3 20.11.; Leben und Gefühl aus Nachricht 4 in E18, E19 und E37; Folgen in der Linie os-p03-nuessje, 30.11.)"
   },
   {
    "datei": "2026-11-20-ersteindruck-produktfeedback.md",
@@ -1886,7 +3473,7 @@
    "datei": "2026-11-19-auftrag-survey-content-os.md",
    "datum": "19.11.2026",
    "titel": "Auftrag Survey Content OS (Chris, 19.11.2026)",
-   "status": "in Arbeit (Fundament gebaut am 20.11., siehe 2026-11-20-lead-struktur-lernen-generieren.md; die fünf Fragen unten sind weiter offen, Schleife S1)"
+   "status": "verarbeitet (Beleg: alle fünf Fragen beantwortet in E19 bis E23 und mittel/feedback/2026-11-24-umfrage-offene-punkte.md; Fundament in main seit 170cd5a, 30.11.)"
   }
  ],
  "prinzipien": {
