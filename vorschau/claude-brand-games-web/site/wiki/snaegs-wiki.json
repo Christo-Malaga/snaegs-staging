@@ -171,6 +171,16 @@
               "x": "XP zeigen deinen Fortschritt in Ligen und beim Avatar. Gegen Boxen tauschen kannst du sie nie."
             }
           ]
+        },
+        {
+          "heading": "Brand Stars",
+          "slug": "brand-stars",
+          "body": [
+            {
+              "t": "p",
+              "x": "Brand Stars aus unseren zusätzlichen Brand Games werden getrennt von deinem regulären SNÄGS-Punktekonto gespeichert. Sie können weder gegen Reward Boxen eingelöst noch auf deine Wochenchallenge angerechnet werden."
+            }
+          ]
         }
       ],
       "missing": []
@@ -293,6 +303,16 @@
             }
           ],
           "lernen": "zahlen"
+        },
+        {
+          "heading": "Brand Stars, unabhängig vom Tageslimit",
+          "slug": "brand-stars",
+          "body": [
+            {
+              "t": "p",
+              "x": "Unabhängig von deinem täglichen SNÄGS-Punktelimit kannst du in den verfügbaren Brand Games zusätzliche Brand Stars sammeln. Pro Marke stehen dir täglich maximal zwei Spiele zur Verfügung. Deine regulären SNÄGS-Punkte bleiben davon unberührt."
+            }
+          ]
         },
         {
           "heading": "Zählt auch für die Wochenchallenge",
@@ -474,11 +494,15 @@
             },
             {
               "t": "li",
-              "x": "Winner Boxen: 10 bis 50 € Warenwert, in der wöchentlichen Verlosung oder bei angekündigten Sonderturnieren. Sie kosten keine Punkte."
+              "x": "Winner Boxen: 10 bis 50 € Warenwert, in der wöchentlichen Verlosung. Sie kosten keine Punkte."
             },
             {
               "t": "p",
               "x": "Beide laufen unabhängig voneinander. Wer eine Winner Box gewinnt, behält alle Punkte für die nächste Reward Box."
+            },
+            {
+              "t": "p",
+              "x": "Für deine Reward Box benötigst du ausschließlich reguläre SNÄGS-Punkte. Brand Stars dienen nur zur Teilnahme an den jeweiligen Markenverlosungen und können nicht gegen Reward Boxen eingetauscht werden."
             }
           ],
           "lernen": "zahlen"
@@ -683,74 +707,329 @@
               "x": "Die genauen Teilnahmebedingungen erscheinen vor dem Start."
             }
           ]
+        },
+        {
+          "heading": "Brauche ich Brand Stars für die Wochenchallenge?",
+          "slug": "brand-games",
+          "body": [
+            {
+              "t": "p",
+              "x": "Die Wochenchallenge und die Brand Games sind voneinander unabhängige Angebote. Für deine Wochenchallenge benötigst du keine Brand Stars. Auch die Teilnahme an einer Markenverlosung setzt keine erfolgreiche Wochenchallenge voraus."
+            }
+          ]
         }
       ],
       "missing": []
     },
     {
       "n": 7,
-      "title": "Sonderturniere",
-      "slug": "sonderturniere",
-      "subtitle": "Besondere Events, rechtzeitig angekündigt.",
+      "title": "Brand Games & Brand Stars",
+      "slug": "brand-games",
+      "subtitle": "Deine Marken. Deine Stars. Deine zusätzlichen Gewinnchancen.",
       "icon": "",
-      "motiv": "pokal",
+      "motiv": "brand-star",
       "weiter": {
         "text": "Zur Game Arena",
-        "href": "/snaegs-staging/vorschau/claude-brand-games-web/site/arena.html?von=wiki-sonderturniere#sonderturniere"
+        "href": "/snaegs-staging/vorschau/claude-brand-games-web/site/arena.html?von=wiki-brand-games#brand-games"
       },
       "intro": [],
       "sections": [
         {
-          "heading": "Was Sonderturniere sind",
+          "heading": "Was Brand Games sind",
           "slug": "was",
           "body": [
             {
               "t": "p",
-              "x": "SNÄGS veranstaltet neben der wöchentlichen Wochenchallenge auch besondere Gaming-Turniere. Diese Turniere finden nicht nach einem festen Wochenplan statt."
+              "x": "Neben dem regulären SNÄGS Game findest du in unserer Game Arena wechselnde Brand Games unserer Markenpartner."
             },
             {
               "t": "p",
-              "x": "Sie werden von Markenpartnern gesponsert oder von SNÄGS selbst zu besonderen Anlässen veranstaltet."
-            }
-          ]
-        },
-        {
-          "heading": "Wer mitspielen kann",
-          "slug": "teilnahme",
-          "body": [
-            {
-              "t": "p",
-              "x": "Die Teilnahmebedingungen können je nach Turnier unterschiedlich sein. Bei einigen Events kann jeder direkt mitspielen. Bei anderen Veranstaltungen ist eine vorherige Qualifikation erforderlich."
+              "x": "Jede teilnehmende Marke erhält für 30 Tage eine eigene Spielwelt mit individuellem Design, eigenen Markenfragen und einer abschließenden Verlosung."
             },
             {
               "t": "p",
-              "x": "Auch die Teilnehmerzahl, die Preise und der genaue Ablauf können sich unterscheiden."
+              "x": "Du kannst selbst entscheiden, welche Brand Games du spielen möchtest. Die Teilnahme ist kostenlos und vollkommen freiwillig."
             }
           ]
         },
         {
-          "heading": "Wann du davon erfährst",
-          "slug": "ankuendigung",
+          "heading": "So sammelst du Brand Stars",
+          "slug": "stars",
           "body": [
             {
               "t": "p",
-              "x": "Alle Informationen werden vor dem jeweiligen Turnier rechtzeitig bekannt gegeben."
+              "x": "Vor jedem Brand Game beantwortest du drei kurze Fragen zur jeweiligen Marke oder deren Produkten."
+            },
+            {
+              "t": "p",
+              "x": "Anschließend absolvierst du das Spiel und erhältst dafür einen Brand Star."
+            },
+            {
+              "t": "p",
+              "x": "Ob du das Spiel gewinnst oder verlierst, spielt für deinen Brand Star keine Rolle. Auch die Richtigkeit deiner Antworten entscheidet nicht darüber, ob du einen Star erhältst. Wichtig ist, dass du den Fragenblock und das Spiel vollständig abschließt."
             }
           ]
         },
         {
-          "heading": "Getrennt von der Wochenchallenge",
+          "heading": "Dein tägliches Spiellimit",
+          "slug": "spiellimit",
+          "body": [
+            {
+              "t": "p",
+              "x": "Du kannst jedes verfügbare Brand Game maximal zweimal pro Tag spielen."
+            },
+            {
+              "t": "p",
+              "x": "Damit kannst du pro Marke täglich bis zu zwei Brand Stars sammeln."
+            },
+            {
+              "t": "p",
+              "x": "Hast du beide Spiele abgeschlossen, steht dir das jeweilige Brand Game am nächsten Tag wieder zur Verfügung, sofern deine Challenge noch nicht abgeschlossen ist."
+            },
+            {
+              "t": "p",
+              "x": "Du musst nicht jeden Tag spielen. Innerhalb der 30-tägigen Kampagnenlaufzeit entscheidest du selbst, wann du deine Stars sammelst."
+            }
+          ],
+          "lernen": "zahlen"
+        },
+        {
+          "heading": "So qualifizierst du dich",
+          "slug": "qualifizieren",
+          "body": [
+            {
+              "t": "p",
+              "x": "Für die Teilnahme an einer Markenverlosung benötigst du zehn Brand Stars der jeweiligen Marke."
+            },
+            {
+              "t": "p",
+              "x": "Da du pro Marke maximal zwei Stars täglich sammeln kannst, benötigst du mindestens fünf unterschiedliche Spieltage."
+            },
+            {
+              "t": "p",
+              "x": "Du kannst dir deine zehn Spiele aber auch über einen längeren Zeitraum innerhalb der Kampagne verteilen."
+            },
+            {
+              "t": "p",
+              "x": "Sobald du zehn Brand Stars gesammelt hast, bist du automatisch für die jeweilige Markenverlosung qualifiziert."
+            },
+            {
+              "t": "p",
+              "x": "Deine persönliche Challenge ist damit abgeschlossen. Weitere Spiele sind für die Teilnahme an dieser Verlosung nicht erforderlich."
+            }
+          ],
+          "lernen": "zahlen"
+        },
+        {
+          "heading": "Mehrere Marken, mehr Chancen",
+          "slug": "mehrere-marken",
+          "body": [
+            {
+              "t": "p",
+              "x": "Bei SNÄGS können mehrere Brand Games gleichzeitig verfügbar sein."
+            },
+            {
+              "t": "p",
+              "x": "Du entscheidest selbst, bei welchen Marken du mitspielen möchtest."
+            },
+            {
+              "t": "p",
+              "x": "Für jedes Brand Game sammelst du eigene Brand Stars. Die Stars verschiedener Marken können nicht miteinander kombiniert oder auf andere Kampagnen übertragen werden."
+            },
+            {
+              "t": "p",
+              "x": "Wenn du bei mehreren Marken jeweils zehn Brand Stars sammelst, bist du für mehrere Markenverlosungen qualifiziert."
+            }
+          ]
+        },
+        {
+          "heading": "Was nach 30 Tagen passiert",
+          "slug": "nach-30-tagen",
+          "body": [
+            {
+              "t": "p",
+              "x": "Jedes Brand Game ist für einen festgelegten Zeitraum von 30 Tagen verfügbar."
+            },
+            {
+              "t": "p",
+              "x": "Nach Ablauf der Kampagne findet die jeweilige Markenverlosung statt. Alle Mitglieder, die innerhalb des Kampagnenzeitraums zehn Brand Stars gesammelt haben und die Teilnahmebedingungen erfüllen, nehmen an der Verlosung teil."
+            },
+            {
+              "t": "p",
+              "x": "Die jeweiligen Gewinne, den genauen Verlosungstermin und alle weiteren Informationen findest du direkt beim entsprechenden Brand Game."
+            },
+            {
+              "t": "p",
+              "x": "Nach Abschluss der Kampagne endet auch die Gültigkeit der zugehörigen Brand Stars. Nicht vollständig abgeschlossene Challenges können nicht auf andere Brand Games übertragen werden."
+            }
+          ]
+        },
+        {
+          "heading": "Getrennt von deinen SNÄGS-Punkten",
           "slug": "getrennt",
           "body": [
             {
               "t": "p",
-              "x": "Wochenchallenge und Sonderturniere sind zwei eigenständige Funktionen. Die Teilnahme an einem Sonderturnier ist keine Voraussetzung für die Wochenverlosung."
+              "x": "Brand Stars und SNÄGS-Punkte sind zwei unterschiedliche Belohnungssysteme."
             },
             {
               "t": "p",
-              "x": "Ebenso ist eine erfolgreiche Wochenchallenge nicht automatisch eine Qualifikation für jedes Sonderturnier."
+              "x": "Deine regulären SNÄGS-Punkte sammelst du weiterhin im Testerclub, im regulären SNÄGS Game oder in beiden Bereichen."
+            },
+            {
+              "t": "p",
+              "x": "Diese Punkte zählen für deine Reward Box und, soweit anrechenbar, für deine Wochenchallenge."
+            },
+            {
+              "t": "p",
+              "x": "Brand Stars sammelst du ausschließlich in den jeweiligen Brand Games. Sie zählen nur für die entsprechende Markenverlosung."
+            },
+            {
+              "t": "p",
+              "x": "Die Teilnahme an Brand Games ist keine Voraussetzung für deine Reward Box oder deine Wochenchallenge."
+            },
+            {
+              "t": "p",
+              "x": "Du kannst SNÄGS weiterhin genauso nutzen, wie du möchtest."
+            },
+            {
+              "t": "p",
+              "x": "Kostenlos. Freiwillig. Ab 18 Jahren."
             }
           ]
+        },
+        {
+          "heading": "Häufige Fragen",
+          "slug": "fragen",
+          "body": [
+            {
+              "t": "p",
+              "x": "Was sind Brand Games?",
+              "frage": true
+            },
+            {
+              "t": "p",
+              "x": "Brand Games sind individuell gestaltete Spiele unserer Markenpartner. Jedes Brand Game ist für 30 Tage verfügbar und bietet dir die Möglichkeit, Brand Stars zu sammeln und an einer besonderen Markenverlosung teilzunehmen."
+            },
+            {
+              "t": "p",
+              "x": "Wie sammle ich Brand Stars?",
+              "frage": true
+            },
+            {
+              "t": "p",
+              "x": "Beantworte vor jedem Brand Game drei kurze Markenfragen und absolviere anschließend dein Spiel. Für jedes vollständig abgeschlossene Game erhältst du einen Brand Star."
+            },
+            {
+              "t": "p",
+              "x": "Wie viele Brand Games kann ich täglich spielen?",
+              "frage": true
+            },
+            {
+              "t": "p",
+              "x": "Du kannst pro Marke maximal zwei Games täglich absolvieren und dadurch bis zu zwei Brand Stars sammeln."
+            },
+            {
+              "t": "p",
+              "x": "Wie nehme ich an einer Markenverlosung teil?",
+              "frage": true
+            },
+            {
+              "t": "p",
+              "x": "Sammle innerhalb der jeweiligen Kampagnenlaufzeit zehn Brand Stars der entsprechenden Marke. Sobald du dieses Ziel erreicht hast und die Teilnahmebedingungen erfüllst, bist du automatisch für die Verlosung qualifiziert."
+            },
+            {
+              "t": "p",
+              "x": "Muss ich jeden Tag Brand Games spielen?",
+              "frage": true
+            },
+            {
+              "t": "p",
+              "x": "Nein. Du entscheidest selbst, an welchen Tagen du deine Brand Stars sammelst. Wichtig ist lediglich, dass du innerhalb der 30-tägigen Kampagnenlaufzeit zehn Stars erreichst."
+            },
+            {
+              "t": "p",
+              "x": "Kann ich bei mehreren Marken gleichzeitig mitspielen?",
+              "frage": true
+            },
+            {
+              "t": "p",
+              "x": "Ja. Du kannst bei allen verfügbaren Brand Games mitmachen und dich unabhängig voneinander für unterschiedliche Markenverlosungen qualifizieren."
+            },
+            {
+              "t": "p",
+              "x": "Muss ich ein Spiel gewinnen, um einen Brand Star zu erhalten?",
+              "frage": true
+            },
+            {
+              "t": "p",
+              "x": "Nein. Du erhältst deinen Brand Star für ein vollständig abgeschlossenes Spiel, unabhängig davon, ob du gewinnst oder verlierst."
+            },
+            {
+              "t": "p",
+              "x": "Muss ich alle Markenfragen richtig beantworten?",
+              "frage": true
+            },
+            {
+              "t": "p",
+              "x": "Nein. Entscheidend ist, dass du den Fragenblock vollständig beantwortest und das anschließende Game abschließt."
+            },
+            {
+              "t": "p",
+              "x": "Zählen Brand Stars für meine Reward Box?",
+              "frage": true
+            },
+            {
+              "t": "p",
+              "x": "Nein. Brand Stars gelten ausschließlich für die jeweilige Markenverlosung. Deine regulären SNÄGS-Punkte bleiben davon unabhängig."
+            },
+            {
+              "t": "p",
+              "x": "Muss ich zuerst meine regulären SNÄGS Games spielen?",
+              "frage": true
+            },
+            {
+              "t": "p",
+              "x": "Nein. Brand Games sind ein freiwilliges Zusatzangebot und können unabhängig von deinen regulären Aktivitäten genutzt werden."
+            },
+            {
+              "t": "p",
+              "x": "Was passiert mit meinen Brand Stars nach der Kampagne?",
+              "frage": true
+            },
+            {
+              "t": "p",
+              "x": "Nach Abschluss der Markenkampagne endet die Gültigkeit der zugehörigen Brand Stars. Sie können nicht auf andere Marken oder zukünftige Kampagnen übertragen werden."
+            },
+            {
+              "t": "p",
+              "x": "Kann ich mitmachen, wenn eine Kampagne bereits läuft?",
+              "frage": true
+            },
+            {
+              "t": "p",
+              "x": "Ja. Solange die Kampagne noch aktiv ist, kannst du jederzeit einsteigen. Beachte jedoch, dass du wegen des täglichen Spiellimits mindestens fünf verfügbare Spieltage benötigst, um zehn Stars zu sammeln."
+            },
+            {
+              "t": "p",
+              "x": "Kostet die Teilnahme an Brand Games etwas?",
+              "frage": true
+            },
+            {
+              "t": "p",
+              "x": "Nein. Die Teilnahme ist kostenlos und freiwillig."
+            },
+            {
+              "t": "p",
+              "x": "Muss ich Brand Games spielen, um SNÄGS weiterhin nutzen zu können?",
+              "frage": true
+            },
+            {
+              "t": "p",
+              "x": "Nein. Du kannst weiterhin ausschließlich den Testerclub nutzen, das reguläre SNÄGS Game spielen oder beide Bereiche miteinander kombinieren. Brand Games sind lediglich eine zusätzliche Möglichkeit."
+            }
+          ],
+          "faq": true
         }
       ],
       "missing": []
@@ -881,6 +1160,10 @@
             },
             {
               "t": "p",
+              "x": "Mit deinem SNÄGS-Account kannst du sowohl den Testerclub als auch die Game Arena nutzen. Sobald Brand Games unserer Markenpartner verfügbar sind, kannst du auch an diesen kostenlos teilnehmen. Eine zusätzliche Registrierung ist nicht erforderlich."
+            },
+            {
+              "t": "p",
               "x": "Benachrichtigungen schaltest du in den Einstellungen ab, wenn du keine willst."
             }
           ]
@@ -908,6 +1191,18 @@
             {
               "t": "p",
               "x": "Die Punkte bucht unser Server. So kann niemand nachhelfen."
+            },
+            {
+              "t": "p",
+              "x": "Auch jeder Brand Star wird nur einmal gutgeschrieben. Ein Star wird deinem jeweiligen Brand Game erst dann zugeordnet, wenn du den Fragenblock und das Spiel vollständig abgeschlossen hast."
+            },
+            {
+              "t": "p",
+              "x": "Abgebrochene Brand Games, Zweitaccounts oder andere Manipulationsversuche führen nicht zu zusätzlichen Brand Stars."
+            },
+            {
+              "t": "p",
+              "x": "Die täglichen Spiellimits und dein persönlicher Fortschritt werden serverseitig verwaltet."
             }
           ]
         },
