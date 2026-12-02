@@ -1,0 +1,1 @@
+import{t as e}from"./klecks-DNpGa-fC.js";export{e as Klecks};
