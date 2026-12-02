@@ -120,35 +120,9 @@
           "body": [
             {
               "t": "p",
-              "x": "In der SNÄGS-App siehst du deinen Punktestand und jede Buchung. So kann das aussehen:"
-            },
-            {
-              "t": "li",
-              "x": "+150 Early-Bird-Punkte aus der Registrierung"
-            },
-            {
-              "t": "li",
-              "x": "+3 Täglicher Login"
-            },
-            {
-              "t": "li",
-              "x": "+4 Produktfrage"
-            },
-            {
-              "t": "li",
-              "x": "+5 Game abgeschlossen"
-            },
-            {
-              "t": "li",
-              "x": "+25 Freund eingeladen"
-            },
-            {
-              "t": "li",
-              "x": "−2.500 Reward Box eingelöst"
+              "x": "In der SNÄGS-App siehst du deinen Punktestand und jede Buchung."
             }
-          ],
-          "auszug": true,
-          "lernen": "zahlen"
+          ]
         },
         {
           "heading": "Punkte, Winner Boxen und XP",
@@ -190,34 +164,15 @@
           "body": [
             {
               "t": "li",
-              "x": "3 Punkte fürs erste Reinschauen in die App, einmal am Tag"
+              "x": "Im SNÄGS Testerclub, zum Beispiel für deine Antworten auf Fragen zu Produkten und Marken"
             },
             {
               "t": "li",
-              "x": "2 Punkte für deine Serie, ab dem zweiten Tag in Folge"
-            },
-            {
-              "t": "li",
-              "x": "4 Punkte je Produktfrage, bis zu 5 Fragen am Tag"
-            },
-            {
-              "t": "li",
-              "x": "5 Punkte je abgeschlossenem Game, bis zu 4 Games am Tag"
-            }
-          ],
-          "lernen": "zahlen"
-        },
-        {
-          "heading": "Deine Serie",
-          "slug": "serie",
-          "body": [
-            {
-              "t": "p",
-              "x": "Die Serie läuft, solange du jeden Tag mindestens eine Frage beantwortest oder ein Game abschließt. Nur reinschauen reicht dafür nicht."
+              "x": "In der Game Arena für deine Games, ab Januar 2027"
             },
             {
               "t": "p",
-              "x": "Lässt du einen Tag aus, beginnt sie wieder bei Tag 1. Auch eine lange Serie bringt 2 Punkte am Tag, nicht mehr."
+              "x": "Jede Antwort und jedes Game bringt dir Punkte, bis dein Tageslimit erreicht ist."
             }
           ]
         },
@@ -227,11 +182,11 @@
           "body": [
             {
               "t": "p",
-              "x": "Im SNÄGS Testerclub warten jeden Tag bis zu fünf Fragen zu Produkten und Marken. Jede Frage zählt einmal."
+              "x": "Im SNÄGS Testerclub warten regelmäßig neue Fragen zu Produkten und Marken."
             },
             {
               "t": "p",
-              "x": "Für jede ehrliche Antwort gibt's die Punkte, egal ob du die Marke magst."
+              "x": "Für jede ehrliche Antwort gibt's Punkte, egal ob du die Marke magst."
             }
           ]
         },
@@ -259,11 +214,11 @@
           "body": [
             {
               "t": "p",
-              "x": "Auch ein verlorenes Game bringt 5 Punkte. Ob du gegen Freunde, andere Spieler oder einen Bot spielst, ist egal."
+              "x": "Auch ein verlorenes Game bringt Punkte. Ob du gegen Freunde, andere Spieler oder einen Bot spielst, ist egal."
             },
             {
               "t": "p",
-              "x": "Weiterspielen darfst du, so lange du willst. Punkte gibt's für die ersten vier abgeschlossenen Games am Tag."
+              "x": "Weiterspielen darfst du, so lange du willst. Punkte gibt's bis zu deinem Tageslimit."
             }
           ]
         },
@@ -289,7 +244,7 @@
             },
             {
               "t": "p",
-              "x": "Am ersten Tag sind es 2 Punkte weniger, weil die Serie erst ab dem zweiten zählt. Um Mitternacht beginnt ein neuer Tag."
+              "x": "Am nächsten Tag kannst du wieder neu sammeln."
             }
           ],
           "lernen": "zahlen"
@@ -798,7 +753,7 @@
           "body": [
             {
               "t": "p",
-              "x": "Jede Woche warten Aufgaben auf dich, etwa sieben Tage Serie am Stück. Geschafft bringen sie XP, ein Abzeichen oder ein Extra für deinen Avatar."
+              "x": "Jede Woche warten Aufgaben auf dich, etwa an sieben Tagen am Stück dabei sein. Geschafft bringen sie XP, ein Abzeichen oder ein Extra für deinen Avatar."
             },
             {
               "t": "p",
@@ -903,7 +858,7 @@
           "body": [
             {
               "t": "p",
-              "x": "Jede Frage, jedes Game und jeder Login zählt einmal. Doppelt tippen oder neu laden bringt nichts."
+              "x": "Jede Antwort und jedes Game zählt einmal. Doppelt tippen oder neu laden bringt nichts."
             },
             {
               "t": "p",

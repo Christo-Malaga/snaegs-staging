@@ -110,7 +110,9 @@ export async function starteSeite(o = {}) {
       return bluete(rect, liste[0], { pigments: liste, duration: 1800, coverage: 0.5, spread: 0.35, body: 0.7, textSafe: false, avoid: "none", persist: 2600 });
     },
   });
-  klecks.rolleName = rolle;
+  // Survey (und andere Rollen außer „seite“): über rolle(), damit R auch der sichtbaren Höhe folgt (klecks.js ROLLEN, Befund 9)
+  if (rolle === "seite") klecks.rolleName = rolle;
+  else klecks.rolle(rolle);
   window.__klecks = klecks;
   // Klecks malt nur ausgewählte Höhepunkte mit (traeger: "klecks"), alles andere zeichnet der unsichtbare Stift
   stift.standardTraeger = null;
@@ -154,7 +156,9 @@ export async function starteSeite(o = {}) {
  * sofort da; der Punkt verblasst wie sonst auch. Ohne o.kurz unverändert.
  */
 export function geburt(klecks, host, x, y, o = {}) {
-  const punkt = stift.zeichne(host, G.punkt(x, y - 3, 900, { r: 3.2 }), { sofort: true, stimmung: "ruhig", warte: 260 });
+  // o.ruhe, o.warte (ms): wie lange der Punkt ruht und wann der Stift ansetzt. Survey (Befund 5 vom 27.11.): kurz, damit
+  // er in der ersten Sekunde da ist; Webseiten ohne Angabe wie bisher (900, 260)
+  const punkt = stift.zeichne(host, G.punkt(x, y - 3, o.ruhe ?? 900, { r: 3.2 }), { sofort: true, stimmung: "ruhig", warte: o.warte ?? 260 });
   return (o.kurz ? Promise.race([punkt.fertig, o.kurz]) : punkt.fertig).then(() => {
     const hb = host.getBoundingClientRect();
     klecks.geboren(hb.left + x, hb.top + y - klecks.R + 2);

@@ -1,1 +1,0 @@
-import{d as e}from"./tinte-kyxX5-UB.js";export{e as tinteSofort};
