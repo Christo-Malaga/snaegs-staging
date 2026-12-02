@@ -1,1 +1,0 @@
-import{t as e}from"./teaser-BFqtUsEb.js";export{e as mountTeaser};
