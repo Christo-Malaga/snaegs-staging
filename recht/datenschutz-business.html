@@ -21,8 +21,8 @@
     <script type="module" crossorigin src="/snaegs-staging/assets/motive-konsum-CXSw0FG0.js"></script>
     <script type="module" crossorigin src="/snaegs-staging/assets/motive-tech-DaphEZaM.js"></script>
     <script type="module" crossorigin src="/snaegs-staging/assets/motive-symbole-CdDJDXFE.js"></script>
-    <script type="module" crossorigin src="/snaegs-staging/assets/strich-DVrZynx9.js"></script>
-    <script type="module" crossorigin src="/snaegs-staging/assets/seite-BvEdpKco.js"></script>
+    <script type="module" crossorigin src="/snaegs-staging/assets/strich-ByhTDePq.js"></script>
+    <script type="module" crossorigin src="/snaegs-staging/assets/seite-DgkAKbA5.js"></script>
     <link rel="stylesheet" crossorigin href="/snaegs-staging/assets/seite-DtnqDgS2.css">
     <link rel="stylesheet" crossorigin href="/snaegs-staging/assets/testerclub-C6rkhVSA.css">
   </head>
@@ -38,6 +38,7 @@
        1. Formular: Rechtsgrundlage Einwilligung (lit. a), weil das Häkchen heute „Ich bin einverstanden …“ sagt; bei
           Vertragsbezug zusätzlich lit. b. Alternative: Häkchen zum reinen Hinweis umbauen, dann nur lit. b/f.
        2. Die Anfrage läuft technisch über den Hosting-Anbieter (EU) und landet als Mail im IONOS-Postfach; kein CRM.
+          26.11.2026: FormSubmit ersetzt durch die eigene Snägs-API auf Hetzner (Server DE), Mailversand Brevo (EU), beide AV.
           ÜBERHOLT 14.11.2026 (Jack: „kein serverside, free und clientside“, „ohne registrierung“): Der Browser schickt
           das Formular an FormSubmit (formsubmit.co, Devro LABS; kein Konto, kein Schlüssel), FormSubmit leitet als Mail ins
           IONOS-Postfach weiter. Laut formsubmit.co: Anfragen 30 Tage aufbewahrt; Rechtsform, Sitz, Serverstandort und
@@ -90,7 +91,7 @@
             <h2 id="vorab">1. Das Wichtigste vorab</h2>
             <div class="re-kurz">
               <p class="re-kurz__titel">Kurz gesagt</p>
-              <p>Diese Erklärung gilt für die Business-Seite von SNÄGS, für Anfragen und unsere Ansprache von Unternehmen. Analyse- oder Werbe-Cookies setzen wir nicht ein. Das Formular verschicken wir über den Dienst FormSubmit.</p>
+              <p>Diese Erklärung gilt für die Business-Seite von SNÄGS, für Anfragen und unsere Ansprache von Unternehmen. Analyse- oder Werbe-Cookies setzen wir nicht ein. Das Formular verschicken wir über unseren eigenen Server in Deutschland.</p>
             </div>
 
             <h3 id="vorab-geltung">1.1 Wofür diese Erklärung gilt</h3>
@@ -100,8 +101,8 @@
             <h3 id="vorab-grundsaetze">1.2 Was Sie wissen sollten</h3>
             <ul>
               <li>Analyse- oder Werbe-Cookies, Pixel und Social-Plugins setzen wir nicht ein (<a href="#browser-speicher">Abschnitt 6</a>).</li>
-              <li>Ihre Anfrage aus dem Formular schickt Ihr Browser an den Formular-Dienst FormSubmit, der sie in unser Postfach bei IONOS in Deutschland weiterleitet (<a href="#kontaktformular">Abschnitt 4</a>).</li>
-              <li>Daten verlassen die EU nur, wenn Sie das Formular absenden: FormSubmit verarbeitet sie außerhalb der EU, mit Ihrer ausdrücklichen Einwilligung über das Häkchen im Formular (<a href="#formular-drittland">Abschnitt 4.1</a>).</li>
+              <li>Ihre Anfrage aus dem Formular schickt Ihr Browser an unseren eigenen Server in Deutschland, der sie speichert und in unser Postfach bei IONOS weiterleitet (<a href="#kontaktformular">Abschnitt 4</a>).</li>
+              <li>Ihre Angaben aus dem Formular bleiben in der EU (<a href="#formular-drittland">Abschnitt 4.1</a>).</li>
               <!-- Cal.com ausgeblendet: <li>Daten verlassen die EU nur bei der Terminbuchung über Cal.com in den USA, abgesichert über das EU-US Data Privacy Framework (<a href="#terminbuchung">Abschnitt 5</a>).</li> -->
               <li>Werbende E-Mails schicken wir Ihnen nur mit Ihrer Einwilligung (<a href="#ansprache">Abschnitt 5</a>).</li>
               <li>Für Auskunft, Löschung oder Widerspruch genügt eine Mail an <a href="mailto:info@xn--sngs-moa.de">info@snägs.de</a> (<a href="#ihre-rechte">Abschnitt 8</a>).</li>
@@ -180,7 +181,7 @@
             <h2 id="kontaktformular">4. Kontaktformular und E-Mail</h2>
             <div class="re-kurz">
               <p class="re-kurz__titel">Kurz gesagt</p>
-              <p>Ihre Anfrage aus dem Formular schickt Ihr Browser an den Formular-Dienst FormSubmit, der sie als E-Mail in unser Postfach bei IONOS weiterleitet. Wir nutzen sie, um Ihnen zu antworten, und löschen sie 6 Monate nach Abschluss, wenn daraus kein Auftrag wird.</p>
+              <p>Ihre Anfrage aus dem Formular schickt Ihr Browser an unseren eigenen Server, der sie speichert und als E-Mail in unser Postfach bei IONOS weiterleitet. Wir nutzen sie, um Ihnen zu antworten, und löschen sie 6 Monate nach Abschluss, wenn daraus kein Auftrag wird.</p>
             </div>
 
             <div class="re-tabelle">
@@ -193,7 +194,7 @@
                     <td data-label="Wozu">Ihre Anfrage beantworten, ein Gespräch vorbereiten</td>
                     <td data-label="Rechtsgrundlage">Einwilligung über das Häkchen (Art.&nbsp;6 Abs.&nbsp;1 lit.&nbsp;a DSGVO). Zielt Ihre Anfrage auf einen Vertrag, zusätzlich Vertrag (Art.&nbsp;6 Abs.&nbsp;1 lit.&nbsp;b DSGVO).</td>
                     <td data-label="Wie lange">6 Monate nach Abschluss der Anfrage. Wird daraus ein Auftrag, wie unter „Kampagne und Vertrag“.</td>
-                    <td data-label="Wer bekommt sie">FormSubmit (Devro LABS, außerhalb der EU) für die Übermittlung, IONOS SE (Deutschland, Auftragsverarbeiter) für das Postfach</td>
+                    <td data-label="Wer bekommt sie">Hetzner Online GmbH (Deutschland) für unseren Server, Brevo (Sendinblue GmbH, Deutschland) für den Mailversand, IONOS SE (Deutschland) für das Postfach; alle als Auftragsverarbeiter</td>
                   </tr>
                   <tr>
                     <th scope="row">E-Mail und Telefon</th>
@@ -217,9 +218,8 @@
             <p>Name, Firma und E-Mail-Adresse brauchen wir, um Ihnen zu antworten. Alle anderen Felder sind freiwillig.</p>
             <p>Ihre Einwilligung können Sie jederzeit per E-Mail widerrufen. Dann löschen wir Ihre Anfrage, soweit wir sie nicht für einen Vertrag mit Ihnen brauchen.</p>
 
-            <h3 id="formular-drittland">4.1 Formular-Dienst FormSubmit und Übermittlung ins Ausland</h3>
-            <p>Wenn Sie das Formular absenden, schickt Ihr Browser Ihre Angaben direkt an FormSubmit (formsubmit.co), einen kostenlosen Dienst von Devro LABS. FormSubmit erhält dabei auch Ihre IP-Adresse und Angaben zu Ihrem Browser und leitet die Anfrage als E-Mail an uns weiter. Nach eigenen Angaben bewahrt FormSubmit Anfragen 30 Tage auf.</p>
-            <p>FormSubmit sitzt außerhalb der EU und nennt weder seinen Serverstandort noch Garantien nach der DSGVO, etwa Standardvertragsklauseln. Ein angemessenes Datenschutzniveau ist deshalb nicht sichergestellt: Behörden im Land des Anbieters könnten auf Ihre Daten zugreifen, und Ihre Rechte lassen sich dort womöglich schwerer durchsetzen. Wir übermitteln Ihre Angaben nur, weil Sie mit dem Häkchen im Formular ausdrücklich eingewilligt haben (Art.&nbsp;49 Abs.&nbsp;1 lit.&nbsp;a DSGVO). Möchten Sie das nicht, schreiben Sie uns einfach direkt an <a href="mailto:info@xn--sngs-moa.de">info@snägs.de</a>.</p>
+            <h3 id="formular-drittland">4.1 Unser Server für das Formular</h3>
+            <p>Wenn Sie das Formular absenden, schickt Ihr Browser Ihre Angaben an unseren eigenen Server (api.snaegs.de). Er steht in einem Rechenzentrum der Hetzner Online GmbH in Deutschland, speichert Ihre Anfrage in unserer Datenbank und leitet sie über den Mailversand von Brevo (Sendinblue GmbH, Berlin) an unser Postfach weiter. Ihre IP-Adresse speichern wir nicht im Klartext, sondern nur als verschlüsselten Prüfwert, um Missbrauch zu erkennen. Hetzner und Brevo arbeiten in unserem Auftrag (Art.&nbsp;28 DSGVO).</p>
           </section>
 
           <!-- 5 AUSGEBLENDET (Cal.com, 14.11.2026). Zum Wiederherstellen diesen Kommentar auflösen und die Abschnitte
@@ -337,7 +337,7 @@
             <h2 id="dienstleister">7. Dienstleister und Drittland</h2>
             <div class="re-kurz">
               <p class="re-kurz__titel">Kurz gesagt</p>
-              <p>Unsere Dienstleister arbeiten in unserem Auftrag und nur nach unseren Weisungen, mit Sitz oder Servern in der EU. Die einzige Ausnahme ist FormSubmit für das Kontaktformular.<!-- Cal.com ausgeblendet: Die einzige Ausnahme ist Cal.com für die Terminbuchung. --></p>
+              <p>Unsere Dienstleister arbeiten in unserem Auftrag und nur nach unseren Weisungen, mit Sitz oder Servern in der EU. <!-- Cal.com ausgeblendet: Die einzige Ausnahme ist Cal.com für die Terminbuchung. --></p>
             </div>
 
             <p>Jeder Auftragsverarbeiter arbeitet auf Grundlage eines Vertrags nach Art.&nbsp;28 DSGVO. Für das Hosting nennen wir hier die Art des Dienstleisters, den Namen des Anbieters nennen wir Ihnen auf Anfrage.</p>
@@ -346,7 +346,8 @@
                 <thead><tr><th scope="col">Wer</th><th scope="col">Wofür</th><th scope="col">Wo</th><th scope="col">Rolle</th></tr></thead>
                 <tbody>
                   <tr><th scope="row">Hosting-Anbieter</th><td data-label="Wofür">Business-Seite, Server-Logs</td><td data-label="Wo">Server in der EU</td><td data-label="Rolle">Auftragsverarbeiter</td></tr>
-                  <tr><th scope="row">FormSubmit (Devro LABS)</th><td data-label="Wofür">Kontaktformular, Weiterleitung an unser Postfach</td><td data-label="Wo">außerhalb der EU, Standort nicht angegeben</td><td data-label="Rolle">Übermittlung mit Ihrer Einwilligung (<a href="#formular-drittland">4.1</a>)</td></tr>
+                  <tr><th scope="row">Hetzner Online GmbH</th><td data-label="Wofür">Server und Datenbank für das Kontaktformular</td><td data-label="Wo">Deutschland</td><td data-label="Rolle">Auftragsverarbeiter (<a href="#formular-drittland">4.1</a>)</td></tr>
+                  <tr><th scope="row">Brevo (Sendinblue GmbH)</th><td data-label="Wofür">Weiterleitung der Anfrage per Mail</td><td data-label="Wo">EU</td><td data-label="Rolle">Auftragsverarbeiter (<a href="#formular-drittland">4.1</a>)</td></tr>
                   <tr><th scope="row">IONOS SE</th><td data-label="Wofür">unser Postfach info@snägs.de</td><td data-label="Wo">Deutschland</td><td data-label="Rolle">Auftragsverarbeiter</td></tr>
                   <!-- Cal.com ausgeblendet: <tr><th scope="row">Cal.com, Inc.</th><td>Terminbuchung</td><td>USA</td><td>Auftragsverarbeiter, Data Privacy Framework (5.3)</td></tr> -->
                   <tr><th scope="row">LinkedIn Ireland Unlimited Company</th><td data-label="Wofür">Nachrichten, wenn wir Sie dort anschreiben</td><td data-label="Wo">Irland</td><td data-label="Rolle">eigene Verantwortung</td></tr>
