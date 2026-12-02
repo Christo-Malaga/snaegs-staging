@@ -1,0 +1,1 @@
+import{t as e}from"./klecks-oBHNJYTZ.js";export{e as Klecks};
