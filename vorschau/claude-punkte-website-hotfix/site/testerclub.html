@@ -363,11 +363,11 @@
             <button type="button" class="v2-zeig" data-nochmal-fragen><span class="v2-zeig__zeichen" aria-hidden="true"></span>Nochmal</button>
           </div>
         </div>
-        <!-- Feedback-Runde 1 (11.11.): Nach jeder Antwort steht sichtbar „+4 Punkte“ am Konto, der Stand zählt hoch (4, 8,
-             12). 4 Punkte je Produktfrage wie im Wiki; Verhalten schau/sektionen.js urteil() -->
+        <!-- Nach jeder Antwort „Punkte dazu“ am Konto, die Münzen stapeln sich. Chris 02.12.: öffentlich keine Einzelwerte
+             je Antwort (nur bis 25 am Tag), deshalb ist die Zahl ausgeblendet; Verhalten schau/sektionen.js urteil() -->
         <div class="s-urteil__konto" aria-live="polite" aria-atomic="true">
           <canvas class="s-urteil__muenzen" data-muenzen width="120" height="64" aria-hidden="true"></canvas>
-          <p class="s-urteil__stand"><span data-konto-text>Deine Punkte</span> <b class="s-urteil__zahl" data-konto-zahl>0</b></p>
+          <p class="s-urteil__stand"><span data-konto-text>Deine Punkte</span> <b class="s-urteil__zahl" data-konto-zahl hidden>0</b></p>
           <span class="s-urteil__plus" data-konto-plus aria-hidden="true">Punkte dazu</span>
         </div>
       </section>
