@@ -728,6 +728,7 @@
       "subtitle": "Deine Marken. Deine Stars. Deine zusätzlichen Gewinnchancen.",
       "icon": "",
       "motiv": "brand-star",
+      "kopfbild": "nuessje",
       "weiter": {
         "text": "Zur Game Arena",
         "href": "/snaegs-staging/vorschau/claude-brand-games-web/site/arena.html?von=wiki-brand-games#brand-games"
@@ -750,7 +751,18 @@
               "t": "p",
               "x": "Du kannst selbst entscheiden, welche Brand Games du spielen möchtest. Die Teilnahme ist kostenlos und vollkommen freiwillig."
             }
-          ]
+          ],
+          "bild": {
+            "schirme": [
+              "spiel-snaegs",
+              "spiel"
+            ],
+            "unter": [
+              "SNÄGS Game",
+              "nüssje Brand Game"
+            ],
+            "nach": 1
+          }
         },
         {
           "heading": "So sammelst du Brand Stars",
@@ -768,7 +780,18 @@
               "t": "p",
               "x": "Ob du das Spiel gewinnst oder verlierst, spielt für deinen Brand Star keine Rolle. Auch die Richtigkeit deiner Antworten entscheidet nicht darüber, ob du einen Star erhältst. Wichtig ist, dass du den Fragenblock und das Spiel vollständig abschließt."
             }
-          ]
+          ],
+          "bild": {
+            "schirme": [
+              "fragen",
+              "stern"
+            ],
+            "unter": [
+              "3 kurze Markenfragen",
+              "+1 Brand Star"
+            ],
+            "nach": 1
+          }
         },
         {
           "heading": "Dein tägliches Spiellimit",
@@ -818,7 +841,16 @@
               "x": "Deine persönliche Challenge ist damit abgeschlossen. Weitere Spiele sind für die Teilnahme an dieser Verlosung nicht erforderlich."
             }
           ],
-          "lernen": "zahlen"
+          "lernen": "zahlen",
+          "bild": {
+            "schirme": [
+              "verlosung"
+            ],
+            "unter": [
+              "10 von 10 Stars"
+            ],
+            "nach": 3
+          }
         },
         {
           "heading": "Mehrere Marken, mehr Chancen",
