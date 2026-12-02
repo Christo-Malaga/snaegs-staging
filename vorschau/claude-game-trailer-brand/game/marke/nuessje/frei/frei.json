@@ -2,6 +2,8 @@
   "stand": "2026-12-02",
   "fertig": true,
   "marke": "nuessje",
+  "sterne": "markenfarbe",
+  "sternFarbe": "#c8102e",
   "kamera": "Handys: alle mit derselben Kamera (frontal, Gerät leicht gedreht wie im Trailer), gemeinsamer Zuschnitt auf die Alpha-Hülle; Bildschirme: frontal und flach aufs Glas, 390 × 845 bei DPR 2",
   "markeJson": "game/marke/nuessje/frei/marke.json",
   "dateien": [
@@ -49,9 +51,9 @@
       "marke": "nuessje",
       "breite": 780,
       "hoehe": 1690,
-      "bytes": 52104,
+      "bytes": 52334,
       "qualitaet": 85,
-      "alt": "Bildschirm ohne Gerät mit dem nüssje Brand Game nach dem Spiel: „+1 Brand Star“, sechs von zehn Sternen violett gefüllt, darunter die Dose nüssje Strawberry Cheesecake"
+      "alt": "Bildschirm ohne Gerät mit dem nüssje Brand Game nach dem Spiel: „+1 Brand Star“, sechs von zehn Sternen in nüssje-Rot gefüllt, darunter die Dose nüssje Strawberry Cheesecake"
     },
     {
       "datei": "bildschirm-verlosung.webp",
@@ -61,9 +63,9 @@
       "marke": "nuessje",
       "breite": 780,
       "hoehe": 1690,
-      "bytes": 59544,
+      "bytes": 60344,
       "qualitaet": 85,
-      "alt": "Bildschirm ohne Gerät mit dem nüssje Brand Game: „Geschafft! Du bist dabei.“, alle zehn Sterne violett, „Du hast dich für die Markenverlosung qualifiziert.“, darunter die Dose nüssje Strawberry Cheesecake als Markengewinn"
+      "alt": "Bildschirm ohne Gerät mit dem nüssje Brand Game: „Geschafft! Du bist dabei.“, alle zehn Sterne in nüssje-Rot, „Du hast dich für die Markenverlosung qualifiziert.“, darunter die Dose nüssje Strawberry Cheesecake als Markengewinn"
     },
     {
       "datei": "handy-spiel-720.webp",
@@ -145,9 +147,9 @@
       "marke": "nuessje",
       "breite": 351,
       "hoehe": 720,
-      "bytes": 26412,
+      "bytes": 26478,
       "qualitaet": 85,
-      "alt": "Handy mit dem nüssje Brand Game nach dem Spiel: „+1 Brand Star“, sechs von zehn Sternen violett gefüllt, darunter die Dose nüssje Strawberry Cheesecake"
+      "alt": "Handy mit dem nüssje Brand Game nach dem Spiel: „+1 Brand Star“, sechs von zehn Sternen in nüssje-Rot gefüllt, darunter die Dose nüssje Strawberry Cheesecake"
     },
     {
       "datei": "handy-stern.webp",
@@ -157,9 +159,9 @@
       "marke": "nuessje",
       "breite": 682,
       "hoehe": 1400,
-      "bytes": 54450,
+      "bytes": 54580,
       "qualitaet": 85,
-      "alt": "Handy mit dem nüssje Brand Game nach dem Spiel: „+1 Brand Star“, sechs von zehn Sternen violett gefüllt, darunter die Dose nüssje Strawberry Cheesecake"
+      "alt": "Handy mit dem nüssje Brand Game nach dem Spiel: „+1 Brand Star“, sechs von zehn Sternen in nüssje-Rot gefüllt, darunter die Dose nüssje Strawberry Cheesecake"
     },
     {
       "datei": "handy-verlosung-720.webp",
@@ -169,9 +171,9 @@
       "marke": "nuessje",
       "breite": 351,
       "hoehe": 720,
-      "bytes": 29980,
+      "bytes": 30110,
       "qualitaet": 85,
-      "alt": "Handy mit dem nüssje Brand Game: „Geschafft! Du bist dabei.“, alle zehn Sterne violett, „Du hast dich für die Markenverlosung qualifiziert.“, darunter die Dose nüssje Strawberry Cheesecake als Markengewinn"
+      "alt": "Handy mit dem nüssje Brand Game: „Geschafft! Du bist dabei.“, alle zehn Sterne in nüssje-Rot, „Du hast dich für die Markenverlosung qualifiziert.“, darunter die Dose nüssje Strawberry Cheesecake als Markengewinn"
     },
     {
       "datei": "handy-verlosung.webp",
@@ -181,9 +183,9 @@
       "marke": "nuessje",
       "breite": 682,
       "hoehe": 1400,
-      "bytes": 61848,
+      "bytes": 62220,
       "qualitaet": 85,
-      "alt": "Handy mit dem nüssje Brand Game: „Geschafft! Du bist dabei.“, alle zehn Sterne violett, „Du hast dich für die Markenverlosung qualifiziert.“, darunter die Dose nüssje Strawberry Cheesecake als Markengewinn"
+      "alt": "Handy mit dem nüssje Brand Game: „Geschafft! Du bist dabei.“, alle zehn Sterne in nüssje-Rot, „Du hast dich für die Markenverlosung qualifiziert.“, darunter die Dose nüssje Strawberry Cheesecake als Markengewinn"
     }
   ]
 }
