@@ -25,7 +25,7 @@
             },
             {
               "t": "li",
-              "x": "150 Early-Bird-Punkte, gutgeschrieben im Januar 2027"
+              "x": "150 Early-Bird-Punkte, gutgeschrieben, sobald du dein App-Konto aktivierst (spätestens bis 31.03.2027)"
             },
             {
               "t": "li",
@@ -337,7 +337,7 @@
             },
             {
               "t": "li",
-              "x": "und in den ersten 30 Tagen an 7 Tagen eine Frage beantwortet oder ein Game abschließt."
+              "x": "und danach regelmäßig aktiv dabei ist."
             },
             {
               "t": "p",
@@ -502,7 +502,7 @@
             },
             {
               "t": "p",
-              "x": "Am darauffolgenden Montag beginnt automatisch eine neue Wochenchallenge. Los geht's im Januar 2027. Alle Uhrzeiten gelten für Deutschland und die Niederlande."
+              "x": "Am darauffolgenden Montag beginnt automatisch eine neue Wochenchallenge. Los geht's im Januar 2027. Alle Uhrzeiten nach deutscher Zeit."
             }
           ],
           "lernen": "zahlen"
@@ -1054,7 +1054,7 @@
             },
             {
               "t": "p",
-              "x": "Jede Woche trittst du mit deinen XP in einer kleinen Gruppe an, die Besten steigen auf. Auch wer nur den SNÄGS Testerclub nutzt, kann aufsteigen."
+              "x": "Es gibt fünf Ligen: Bronze, Silber, Gold, Platin und Diamant. Wie du aufsteigst, erfährst du zum Start im Januar 2027."
             }
           ]
         },
@@ -1078,7 +1078,7 @@
           "body": [
             {
               "t": "p",
-              "x": "Deinen Avatar gestaltest du selbst. Frisuren, Outfits, Hüte oder Profilrahmen schaltest du frei, wenn du aktiv bist, Challenges schaffst oder aufsteigst. Kaufen musst du nichts."
+              "x": "Deinen Avatar gestaltest du selbst und schaltest neue Teile frei, wenn du aktiv bist. Kaufen musst du nichts."
             }
           ]
         },
@@ -1088,7 +1088,7 @@
           "body": [
             {
               "t": "p",
-              "x": "Abzeichen gibt's für Meilensteine, zum Beispiel 30 Tage in Folge aktiv oder deine erste Reward Box. Zu besonderen Zeiten kommen Sonderstücke dazu, etwa ein Outfit zu Weihnachten."
+              "x": "Abzeichen gibt's für besondere Meilensteine."
             },
             {
               "t": "p",
@@ -1103,11 +1103,11 @@
       "n": 9,
       "title": "Registrierung & Start",
       "slug": "start",
-      "subtitle": "Kostenlos registrieren, Start im Januar 2027.",
+      "subtitle": "Jetzt voranmelden, Start im Januar 2027.",
       "icon": "",
       "motiv": "muenze",
       "weiter": {
-        "text": "Jetzt kostenlos registrieren",
+        "text": "Jetzt voranmelden",
         "href": "/snaegs-staging/vorschau/claude-gesamt-website-0212/vorregistrierung.html?von=wiki-start"
       },
       "intro": [],
@@ -1118,7 +1118,7 @@
           "body": [
             {
               "t": "p",
-              "x": "Wer sich bis 31.12.2026 registriert, bekommt 150 Early-Bird-Punkte. Im Januar 2027 schreiben wir sie deinem SNÄGS-Punktekonto gut."
+              "x": "Wer sich bis 31.12.2026 registriert, bekommt 150 Early-Bird-Punkte. Wir schreiben sie deinem SNÄGS-Punktekonto gut, sobald du dein App-Konto aktivierst, spätestens bis 31.03.2027."
             },
             {
               "t": "p",
@@ -1143,7 +1143,7 @@
           "body": [
             {
               "t": "p",
-              "x": "Registrieren kannst du dich hier auf der Website oder direkt in der App. Punkte sammelst du in der SNÄGS-App, dort wählst du zwischen SNÄGS Testerclub und Game Arena."
+              "x": "Voranmelden kannst du dich jetzt hier auf der Website. Ab Januar 2027 sammelst du Punkte in der SNÄGS-App, dort wählst du zwischen SNÄGS Testerclub und Game Arena."
             },
             {
               "t": "p",
