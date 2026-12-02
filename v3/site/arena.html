@@ -9,7 +9,7 @@
     <meta name="description" content="Die SNÄGS Game Arena startet im Januar 2027: kostenlos zocken, Freunde herausfordern, Punkte für Reward Boxen sammeln. Dazu die SNÄGS Wochenchallenge mit 50 Winner Boxen jeden Sonntag und wechselnde Brand Games unserer Markenpartner mit eigenen Markenverlosungen. Kostenlos, ab 18." />
     <link rel="preload" href="/snaegs-staging/v3/fonts/tiktok-sans-latin-var.woff2" as="font" type="font/woff2" crossorigin />
     <script src="/snaegs-staging/v3/site/v2/wege/vorab.js"></script>
-    <script type="module" crossorigin src="/snaegs-staging/v3/assets/arena-DMVaBhxo.js"></script>
+    <script type="module" crossorigin src="/snaegs-staging/v3/assets/arena-BStNT2gp.js"></script>
     <link rel="modulepreload" crossorigin href="/snaegs-staging/v3/assets/modulepreload-polyfill-Dezn_h7o.js">
     <link rel="modulepreload" crossorigin href="/snaegs-staging/v3/assets/umgebung-KH9xfuQS.js">
     <link rel="modulepreload" crossorigin href="/snaegs-staging/v3/assets/rolldown-runtime-QTnfLwEv.js">
@@ -69,7 +69,7 @@
     <link rel="stylesheet" crossorigin href="/snaegs-staging/v3/assets/testerclub-Dzsj6VnE.css">
     <link rel="stylesheet" crossorigin href="/snaegs-staging/v3/assets/wege-4ctpNIVi.css">
     <link rel="stylesheet" crossorigin href="/snaegs-staging/v3/assets/seiten-DqnrJ1cq.css">
-    <link rel="stylesheet" crossorigin href="/snaegs-staging/v3/assets/beispiel-CQSBrk9S.css">
+    <link rel="stylesheet" crossorigin href="/snaegs-staging/v3/assets/beispiel-di_yWypm.css">
   </head>
   <!-- Game Arena (A, 06.11., Nachricht 10 Punkt 1b; Wochenchallenge 23.11.; Brand Games 02.12.2026, Christian Scholz,
        Community-Briefing §5–§10): oben das Game, das im Januar erscheint (Teaser, App-Knöpfe ab Januar), darunter die SNÄGS
@@ -248,7 +248,13 @@
              Sternreihe mit Zahl, Status. [data-bg-reihe] tritt zurück, sobald brand-games.json Kampagnen trägt (arena.js). -->
         <div class="bg-beispiele" data-bg-reihe>
           <div class="bg-buehne" role="group" aria-label="Beispiel: das nüssje Brand Game">
-            <img class="bg-buehne__handy" src="/snaegs-staging/v3/produkte/nuessje/brand-game/handy-spiel-720.webp" srcset="/snaegs-staging/v3/produkte/nuessje/brand-game/handy-spiel-720.webp 351w, /snaegs-staging/v3/produkte/nuessje/brand-game/handy-spiel.webp 682w" sizes="(min-width: 900px) 210px, 41vw" width="351" height="720" alt="Handy mit dem nüssje Brand Game mitten im Spiel: nüssje-Logo im Kopf, VS in nüssje-Rot, oben das Brett des Gegners, unten das eigene Brett mit Steinen in Erdbeere, Creme, Cheesecake und Erdnuss, Schild „Kombo ×3“, Klägs jubelt am Brett" loading="lazy" decoding="async" />
+            <!-- 02.12. abends (5), Chris: „Adde simple Animation. Game zu starts animation... transitional“: zwei deckungsgleiche
+                 Bildschirme (gleiche Kamera); der Star-Bildschirm blendet über das Game, die Karte bekommt im selben Moment den
+                 neuen Stern (5 → 6). Schleife nur im Bild und bei sichtbarem Tab (brand.js buehne); reduzierte Bewegung: Endzustand. -->
+            <div class="bg-buehne__handy" data-bg-wechsel data-bild="spiel" role="img" aria-label="Handy mit dem nüssje Brand Game mitten im Spiel: nüssje-Logo im Kopf, VS in nüssje-Rot, oben das Brett des Gegners, unten das eigene Brett mit Steinen in Erdbeere, Creme, Cheesecake und Erdnuss, Schild „Kombo ×3“, Klägs jubelt am Brett">
+              <img data-bg-bild="spiel" src="/snaegs-staging/v3/produkte/nuessje/brand-game/handy-spiel-720.webp" srcset="/snaegs-staging/v3/produkte/nuessje/brand-game/handy-spiel-720.webp 351w, /snaegs-staging/v3/produkte/nuessje/brand-game/handy-spiel.webp 682w" sizes="(min-width: 900px) 210px, 41vw" width="351" height="720" alt="" loading="lazy" decoding="async" />
+              <img data-bg-bild="stern" src="/snaegs-staging/v3/produkte/nuessje/brand-game/handy-stern-720.webp" srcset="/snaegs-staging/v3/produkte/nuessje/brand-game/handy-stern-720.webp 351w, /snaegs-staging/v3/produkte/nuessje/brand-game/handy-stern.webp 682w" sizes="(min-width: 900px) 210px, 41vw" width="351" height="720" alt="" loading="lazy" decoding="async" />
+            </div>
             <article class="bg-karte bg-karte--marke" data-bg-art="aktiv" data-marke="nuessje" style="--marke: #c8102e; --marke-grund: #fbe6e1" aria-label="Beispiel: nüssje Brand Game, Noch 18 Tage">
               <span class="bg-karte__sitz" data-sitz="brand" data-sitz-art="oben" data-sitz-u="0.16" aria-hidden="true"></span>
               <header class="bg-karte__kopf"><img class="bg-karte__logo" src="/snaegs-staging/v3/produkte/nuessje/logo-480.webp" width="480" height="301" alt="" loading="lazy" decoding="async" /><p class="bg-karte__marke"><span class="bg-karte__name">nüssje</span> Brand Game<span class="bg-karte__zeit"><span class="v2-sr"> – </span>Noch&nbsp;18 Tage</span></p><span class="bg-karte__bsp-marke">Beispiel</span></header>
