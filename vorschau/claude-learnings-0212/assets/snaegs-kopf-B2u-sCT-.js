@@ -1,0 +1,1 @@
+var e=`/snaegs-staging/vorschau/claude-learnings-0212/assets/snaegs-kopf-DpLZSmLl.svg`;export{e as t};

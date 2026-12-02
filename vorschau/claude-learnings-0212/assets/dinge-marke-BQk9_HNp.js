@@ -1,0 +1,1 @@
+import{n as e}from"./dinge-marke-BdLAd2az.js";export{e as WORTMARKE};
