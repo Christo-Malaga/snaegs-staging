@@ -1,0 +1,1 @@
+import{i as e}from"./ertrag-CIcxRq1m.js";export{e as ertragVon};
