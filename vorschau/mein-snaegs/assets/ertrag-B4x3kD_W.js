@@ -1,1 +1,0 @@
-import{i as e}from"./ertrag-CkzwppXX.js";export{e as ertragVon};
