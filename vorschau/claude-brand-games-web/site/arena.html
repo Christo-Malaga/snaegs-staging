@@ -9,7 +9,7 @@
     <meta name="description" content="Die SNÄGS Game Arena startet im Januar 2027: kostenlos zocken, Freunde herausfordern, Punkte für Reward Boxen sammeln. Dazu die SNÄGS Wochenchallenge mit 50 Winner Boxen jeden Sonntag und wechselnde Brand Games unserer Markenpartner mit eigenen Markenverlosungen. Kostenlos, ab 18." />
     <link rel="preload" href="/snaegs-staging/vorschau/claude-brand-games-web/fonts/tiktok-sans-latin-var.woff2" as="font" type="font/woff2" crossorigin />
     <script src="/snaegs-staging/vorschau/claude-brand-games-web/site/v2/wege/vorab.js"></script>
-    <script type="module" crossorigin src="/snaegs-staging/vorschau/claude-brand-games-web/assets/arena-DlKw0tLG.js"></script>
+    <script type="module" crossorigin src="/snaegs-staging/vorschau/claude-brand-games-web/assets/arena-xzGmStZQ.js"></script>
     <link rel="modulepreload" crossorigin href="/snaegs-staging/vorschau/claude-brand-games-web/assets/modulepreload-polyfill-Dezn_h7o.js">
     <link rel="modulepreload" crossorigin href="/snaegs-staging/vorschau/claude-brand-games-web/assets/umgebung-KH9xfuQS.js">
     <link rel="modulepreload" crossorigin href="/snaegs-staging/vorschau/claude-brand-games-web/assets/rolldown-runtime-QTnfLwEv.js">
@@ -69,7 +69,7 @@
     <link rel="stylesheet" crossorigin href="/snaegs-staging/vorschau/claude-brand-games-web/assets/testerclub-DWnSqgwW.css">
     <link rel="stylesheet" crossorigin href="/snaegs-staging/vorschau/claude-brand-games-web/assets/wege-4ctpNIVi.css">
     <link rel="stylesheet" crossorigin href="/snaegs-staging/vorschau/claude-brand-games-web/assets/seiten-CdLhZjMu.css">
-    <link rel="stylesheet" crossorigin href="/snaegs-staging/vorschau/claude-brand-games-web/assets/beispiel-di_yWypm.css">
+    <link rel="stylesheet" crossorigin href="/snaegs-staging/vorschau/claude-brand-games-web/assets/beispiel-Zzuqch3e.css">
   </head>
   <!-- Game Arena (A, 06.11., Nachricht 10 Punkt 1b; Wochenchallenge 23.11.; Brand Games 02.12.2026, Christian Scholz,
        Community-Briefing §5–§10): oben das Game, das im Januar erscheint (Teaser, App-Knöpfe ab Januar), darunter die SNÄGS
@@ -240,7 +240,10 @@
         <div class="ar-brand__kopf">
           <p class="ar-brand__dach">SNÄGS Brand Games</p>
           <h2 id="brand-titel" class="plakat ar-brand__titel">Deine Lieblingsmarken.<br /> Deine Games.<br /> Deine Gewinnchancen.</h2>
-          <p class="ar-brand__unter">Entdecke wechselnde Brand Games, sammle Stars und gewinne mit etwas Glück besondere Preise unserer Markenpartner.</p>
+          <!-- 03.12. (Chris: „Weitermachen wenn tägliche SNÄGS Punkte erreicht sind und für WEITERE Möglichkeiten abzusahnen (von
+               BRands direkt)“): ersetzt den Satz des Briefings; Fakten wie im Wiki (Brand Stars unabhängig vom Tageslimit, je Marke,
+               nicht gegen Reward Boxen). Öffentlich nie „Währung“, die zwei Zeichen (Münze, Stern) zeigen die Zweigleisigkeit. -->
+          <p class="ar-brand__unter">Deine SNÄGS-Punkte für heute sind voll? Dann geht's weiter: In jedem Brand Game sammelst du zusätzlich Stars dieser Marke und spielst um Gewinne direkt von ihr.</p>
         </div>
         <!-- 02.12. abends (4), Chris: „Hier musst du doch das nussje game zeigen!! Die anderen beiden Stars sammel boxes
              kleiner...“ Hauptbeispiel nüssje als Bühne: das echte Brand Game im Handy und die nüssje-Karte (6 von 10 Stars in
@@ -251,28 +254,47 @@
             <!-- 02.12. abends (5), Chris: „Adde simple Animation. Game zu starts animation... transitional“: zwei deckungsgleiche
                  Bildschirme (gleiche Kamera); der Star-Bildschirm blendet über das Game, die Karte bekommt im selben Moment den
                  neuen Stern (5 → 6). Schleife nur im Bild und bei sichtbarem Tab (brand.js buehne); reduzierte Bewegung: Endzustand. -->
+            <!-- 03.12.: Bühnen-Schleife des Game-Agents (53 Bilder, 3,8 s, Blöcke poppen als Erdnüsse, Cheesecake und Dose). sizes
+                 am Handy bewusst 27vw: Handys laden die 720er Schleife (0,9 MB statt 1,8 MB), bei 160 px Breite noch 2,2-fach scharf -->
             <div class="bg-buehne__handy" data-bg-wechsel data-bild="spiel" role="img" aria-label="Handy mit dem nüssje Brand Game mitten im Spiel: nüssje-Logo im Kopf, VS in nüssje-Rot, oben das Brett des Gegners, unten das eigene Brett mit Steinen in Erdbeere, Creme, Cheesecake und Erdnuss, Schild „Kombo ×3“, Klägs jubelt am Brett">
-              <img data-bg-bild="spiel" src="/snaegs-staging/vorschau/claude-brand-games-web/produkte/nuessje/brand-game/handy-spiel-720.webp" srcset="/snaegs-staging/vorschau/claude-brand-games-web/produkte/nuessje/brand-game/handy-spiel-720.webp 351w, /snaegs-staging/vorschau/claude-brand-games-web/produkte/nuessje/brand-game/handy-spiel.webp 682w" sizes="(min-width: 900px) 210px, 41vw" width="351" height="720" alt="" loading="lazy" decoding="async" />
+              <img data-bg-bild="poster" src="/snaegs-staging/vorschau/claude-brand-games-web/produkte/nuessje/brand-game/handy-spiel-720.webp" srcset="/snaegs-staging/vorschau/claude-brand-games-web/produkte/nuessje/brand-game/handy-spiel-720.webp 351w, /snaegs-staging/vorschau/claude-brand-games-web/produkte/nuessje/brand-game/handy-spiel.webp 682w" sizes="(min-width: 900px) 210px, 41vw" width="351" height="720" alt="" loading="lazy" decoding="async" />
+              <img data-bg-bild="spiel" src="/snaegs-staging/vorschau/claude-brand-games-web/produkte/nuessje/brand-game/buehne-schleife-720.webp" data-schleife srcset="/snaegs-staging/vorschau/claude-brand-games-web/produkte/nuessje/brand-game/buehne-schleife-720.webp 351w, /snaegs-staging/vorschau/claude-brand-games-web/produkte/nuessje/brand-game/buehne-schleife.webp 682w" sizes="(min-width: 900px) 210px, 27vw" width="351" height="720" alt="" loading="lazy" decoding="async" />
               <img data-bg-bild="stern" src="/snaegs-staging/vorschau/claude-brand-games-web/produkte/nuessje/brand-game/handy-stern-720.webp" srcset="/snaegs-staging/vorschau/claude-brand-games-web/produkte/nuessje/brand-game/handy-stern-720.webp 351w, /snaegs-staging/vorschau/claude-brand-games-web/produkte/nuessje/brand-game/handy-stern.webp 682w" sizes="(min-width: 900px) 210px, 41vw" width="351" height="720" alt="" loading="lazy" decoding="async" />
             </div>
-            <article class="bg-karte bg-karte--marke" data-bg-art="aktiv" data-marke="nuessje" style="--marke: #c8102e; --marke-grund: #fbe6e1" aria-label="Beispiel: nüssje Brand Game, Noch 18 Tage">
-              <span class="bg-karte__sitz" data-sitz="brand" data-sitz-art="oben" data-sitz-u="0.16" aria-hidden="true"></span>
-              <header class="bg-karte__kopf"><img class="bg-karte__logo" src="/snaegs-staging/vorschau/claude-brand-games-web/produkte/nuessje/logo-480.webp" width="480" height="301" alt="" loading="lazy" decoding="async" /><p class="bg-karte__marke"><span class="bg-karte__name">nüssje</span> Brand Game<span class="bg-karte__zeit"><span class="v2-sr"> – </span>Noch&nbsp;18 Tage</span></p><span class="bg-karte__bsp-marke">Beispiel</span></header>
-              <div class="bg-sterne" data-bg-sterne="6" data-bg-fuellen role="img" aria-label="6 von 10 Stars"></div>
-              <p class="bg-karte__zahl"><b data-bg-zahl>6</b> von 10 Stars</p>
-              <p class="bg-karte__gewinne bg-karte__gewinne--bild"><img class="bg-karte__dose" src="/snaegs-staging/vorschau/claude-brand-games-web/produkte/nuessje/brand-game/dose-240.webp" width="240" height="240" alt="" loading="lazy" decoding="async" /><span><b>Zu gewinnen:</b> nüssje Strawberry Cheesecake</span></p>
-            </article>
+            <div class="bg-buehne__links">
+              <!-- Zwei Zeichen, zwei Gleise (Chris 03.12.): goldene Münze = SNÄGS-Punkte (heute voll, 25/25 wie #punkte), Stern in
+                   der Farbe der Marke = Brand Stars dieser Marke, die du trotzdem weiter sammelst. Klägs' Sitz liegt auf dem Konto. -->
+              <div class="bg-konto" style="--stern: #c8102e" role="img" aria-label="Deine SNÄGS-Punkte für heute: 25 von 25, das Tageslimit ist erreicht. Brand Stars sammelst du trotzdem weiter.">
+                <span class="bg-karte__sitz" data-sitz="brand" data-sitz-art="oben" data-sitz-u="0.5" aria-hidden="true"></span>
+                <p class="bg-konto__zeile bg-konto__zeile--punkte"><span class="bg-konto__zeichen" data-wc-motiv="muenze" data-farbe="gold" aria-hidden="true"></span><span class="bg-konto__text">Punkte heute</span><span class="bg-konto__balken" aria-hidden="true"></span><b class="bg-konto__zahl">25/25</b></p>
+                <p class="bg-konto__zeile bg-konto__zeile--stars"><span class="bg-konto__zeichen bg-konto__stern" data-bg-zeichen aria-hidden="true"></span><span class="bg-konto__text">Brand Stars: weiter</span><span class="bg-konto__pfeil" data-wc-motiv="pfeil-kurz" aria-hidden="true"></span></p>
+              </div>
+              <article class="bg-karte bg-karte--marke" data-bg-art="aktiv" data-marke="nuessje" style="--marke: #c8102e; --marke-grund: #fbe6e1" aria-label="Beispiel: nüssje Brand Game, Noch 18 Tage">
+                <header class="bg-karte__kopf"><img class="bg-karte__logo" src="/snaegs-staging/vorschau/claude-brand-games-web/produkte/nuessje/logo-480.webp" width="480" height="301" alt="" loading="lazy" decoding="async" /><p class="bg-karte__marke"><span class="bg-karte__name">nüssje</span> Brand Game<span class="bg-karte__zeit"><span class="v2-sr"> – </span>Noch&nbsp;18 Tage</span></p><span class="bg-karte__bsp-marke">Beispiel</span></header>
+                <div class="bg-sterne" data-bg-sterne="6" data-bg-fuellen role="img" aria-label="6 von 10 Stars"></div>
+                <p class="bg-karte__zahl"><b data-bg-zahl>6</b> von 10 Stars</p>
+                <p class="bg-karte__gewinne bg-karte__gewinne--bild"><img class="bg-karte__dose" src="/snaegs-staging/vorschau/claude-brand-games-web/produkte/nuessje/brand-game/dose-240.webp" width="240" height="240" alt="" loading="lazy" decoding="async" /><span><b>Zu gewinnen:</b> nüssje Strawberry Cheesecake</span></p>
+              </article>
+            </div>
           </div>
-          <div class="bg-minis" role="list" aria-label="Weitere Beispiele: Brand Games anderer Marken">
-            <article class="bg-karte bg-karte--marke bg-karte--mini" role="listitem" data-bg-art="aktiv" data-marke="spruedje" style="--marke: #0a8a8f; --marke-grund: #dcf0ef" aria-label="Beispiel: sprüdje Brand Game, 2 von 10 Stars, Noch 25 Tage">
-              <header class="bg-karte__kopf"><img class="bg-karte__logo" src="/snaegs-staging/vorschau/claude-brand-games-web/produkte/spruedje/logo-480.webp" width="480" height="300" alt="" loading="lazy" decoding="async" /><span class="bg-karte__bsp-marke">Beispiel</span></header>
-              <div class="bg-sterne" data-bg-sterne="2" aria-hidden="true"></div>
-              <p class="bg-mini__stand" aria-hidden="true"><b>2</b>&thinsp;/&thinsp;10 · Noch&nbsp;25&nbsp;Tage</p>
+          <div class="bg-minis" role="list" aria-label="Mehr Marken, mehr Games: jede Marke hat ihr eigenes Brand Game, ihre eigenen Stars und ihre eigene Verlosung">
+            <article class="bg-karte bg-karte--marke bg-karte--mini" role="listitem" data-bg-art="aktiv" data-marke="spruedje" style="--marke: #0a8a8f; --marke-grund: #dcf0ef" aria-label="Beispiel: sprüdje Brand Game, 2 von 10 Stars, Noch 25 Tage, zu gewinnen: sprüdje Zitrone Minze">
+              <div class="bg-mini__handy"><img src="/snaegs-staging/vorschau/claude-brand-games-web/produkte/spruedje/brand-game/handy-spiel-720.webp" srcset="/snaegs-staging/vorschau/claude-brand-games-web/produkte/spruedje/brand-game/handy-spiel-720.webp 351w, /snaegs-staging/vorschau/claude-brand-games-web/produkte/spruedje/brand-game/handy-spiel.webp 682w" sizes="(min-width: 900px) 76px, 14vw" width="351" height="720" alt="" loading="lazy" decoding="async" /></div>
+              <div class="bg-mini__rest" aria-hidden="true">
+                <p class="bg-mini__kopf"><img class="bg-karte__logo" src="/snaegs-staging/vorschau/claude-brand-games-web/produkte/spruedje/logo-480.webp" width="480" height="300" alt="" loading="lazy" decoding="async" /><b class="bg-mini__zahl">2&thinsp;/&thinsp;10</b></p>
+                <div class="bg-sterne" data-bg-sterne="2"></div>
+                <p class="bg-mini__stand">Noch&nbsp;25&nbsp;Tage</p>
+                <p class="bg-mini__gewinn"><img src="/snaegs-staging/vorschau/claude-brand-games-web/produkte/spruedje/packshot-240.webp" width="240" height="240" alt="" loading="lazy" decoding="async" /><span>Zu gewinnen</span></p>
+              </div>
             </article>
-            <article class="bg-karte bg-karte--marke bg-karte--mini" role="listitem" data-bg-art="angekuendigt" data-marke="beerle" style="--marke: #2f45a8; --marke-grund: #e3e7f6" aria-label="Beispiel: Beerle Brand Game, Startet in Kürze">
-              <header class="bg-karte__kopf"><img class="bg-karte__logo" src="/snaegs-staging/vorschau/claude-brand-games-web/produkte/beerle/logo-480.webp" width="480" height="258" alt="" loading="lazy" decoding="async" /><span class="bg-karte__bsp-marke">Beispiel</span></header>
-              <div class="bg-sterne" data-bg-sterne="0" aria-hidden="true"></div>
-              <p class="bg-mini__stand" aria-hidden="true"><b>0</b>&thinsp;/&thinsp;10 · Startet in&nbsp;Kürze</p>
+            <article class="bg-karte bg-karte--marke bg-karte--mini" role="listitem" data-bg-art="angekuendigt" data-marke="beerle" style="--marke: #2f45a8; --marke-grund: #e3e7f6" aria-label="Beispiel: Beerle Brand Game, 0 von 10 Stars, Startet in Kürze, zu gewinnen: Beerle Heidelbeere Hafer">
+              <div class="bg-mini__handy"><img src="/snaegs-staging/vorschau/claude-brand-games-web/produkte/beerle/brand-game/handy-spiel-720.webp" srcset="/snaegs-staging/vorschau/claude-brand-games-web/produkte/beerle/brand-game/handy-spiel-720.webp 351w, /snaegs-staging/vorschau/claude-brand-games-web/produkte/beerle/brand-game/handy-spiel.webp 682w" sizes="(min-width: 900px) 76px, 14vw" width="351" height="720" alt="" loading="lazy" decoding="async" /></div>
+              <div class="bg-mini__rest" aria-hidden="true">
+                <p class="bg-mini__kopf"><img class="bg-karte__logo" src="/snaegs-staging/vorschau/claude-brand-games-web/produkte/beerle/logo-480.webp" width="480" height="258" alt="" loading="lazy" decoding="async" /><b class="bg-mini__zahl">0&thinsp;/&thinsp;10</b></p>
+                <div class="bg-sterne" data-bg-sterne="0"></div>
+                <p class="bg-mini__stand">Startet in&nbsp;Kürze</p>
+                <p class="bg-mini__gewinn"><img src="/snaegs-staging/vorschau/claude-brand-games-web/produkte/beerle/packshot-240.webp" width="240" height="240" alt="" loading="lazy" decoding="async" /><span>Zu gewinnen</span></p>
+              </div>
             </article>
           </div>
         </div>
