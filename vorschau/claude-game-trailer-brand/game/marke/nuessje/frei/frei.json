@@ -1,11 +1,17 @@
 {
-  "stand": "2026-12-02",
+  "stand": "2026-12-03",
   "fertig": true,
   "marke": "nuessje",
   "sterne": "markenfarbe",
   "sternFarbe": "#c8102e",
   "kamera": "Handys: alle mit derselben Kamera (frontal, Gerät leicht gedreht wie im Trailer), gemeinsamer Zuschnitt auf die Alpha-Hülle; Bildschirme: frontal und flach aufs Glas, 390 × 845 bei DPR 2",
   "markeJson": "game/marke/nuessje/frei/marke.json",
+  "zuschnitt": [
+    183,
+    177,
+    1097,
+    2052
+  ],
   "dateien": [
     {
       "datei": "bildschirm-spiel.webp",
@@ -15,9 +21,9 @@
       "marke": "nuessje",
       "breite": 780,
       "hoehe": 1690,
-      "bytes": 115198,
+      "bytes": 138482,
       "qualitaet": 85,
-      "alt": "Bildschirm ohne Gerät mit dem nüssje Brand Game mitten im Spiel: nüssje-Logo im Kopf, VS in nüssje-Rot, oben das Brett des Gegners, unten das eigene Brett mit Steinen in Erdbeere, Creme, Cheesecake und Erdnuss, Schild „Kombo ×3“, Klägs jubelt am Brett"
+      "alt": "Bildschirm ohne Gerät mit dem nüssje Brand Game mitten im Spiel: nüssje-Logo im Kopf, VS in nüssje-Rot, oben das Brett des Gegners, unten das eigene Brett mit Steinen in Erdbeere, Creme, Cheesecake und Erdnuss, Schild „Kombo ×3“, überzogene Erdnüsse, Cheesecake-Stücke und die Dose fliegen aus den gelösten Steinen, Klägs jubelt am Brett"
     },
     {
       "datei": "bildschirm-spiel-snaegs.webp",
@@ -27,9 +33,9 @@
       "marke": "snaegs",
       "breite": 780,
       "hoehe": 1690,
-      "bytes": 99060,
+      "bytes": 120934,
       "qualitaet": 85,
-      "alt": "Bildschirm ohne Gerät mit dem SNÄGS Game im selben Spielmoment: VS, oben das Brett des Gegners, unten das eigene Brett mit Steinen in Gold, Violett, Cyan und Erdbeere, Schild „Kombo ×3“, Klägs jubelt am Brett"
+      "alt": "Bildschirm ohne Gerät mit dem SNÄGS Game im selben Spielmoment: VS, oben das Brett des Gegners, unten das eigene Brett mit Steinen in Gold, Violett, Cyan und Erdbeere, Schild „Kombo ×3“, Würfel springen aus den gelösten Steinen, Klägs jubelt am Brett"
     },
     {
       "datei": "bildschirm-fragen.webp",
@@ -75,9 +81,9 @@
       "marke": "nuessje",
       "breite": 351,
       "hoehe": 720,
-      "bytes": 43348,
+      "bytes": 50534,
       "qualitaet": 85,
-      "alt": "Handy mit dem nüssje Brand Game mitten im Spiel: nüssje-Logo im Kopf, VS in nüssje-Rot, oben das Brett des Gegners, unten das eigene Brett mit Steinen in Erdbeere, Creme, Cheesecake und Erdnuss, Schild „Kombo ×3“, Klägs jubelt am Brett"
+      "alt": "Handy mit dem nüssje Brand Game mitten im Spiel: nüssje-Logo im Kopf, VS in nüssje-Rot, oben das Brett des Gegners, unten das eigene Brett mit Steinen in Erdbeere, Creme, Cheesecake und Erdnuss, Schild „Kombo ×3“, überzogene Erdnüsse, Cheesecake-Stücke und die Dose fliegen aus den gelösten Steinen, Klägs jubelt am Brett"
     },
     {
       "datei": "handy-spiel.webp",
@@ -87,9 +93,9 @@
       "marke": "nuessje",
       "breite": 682,
       "hoehe": 1400,
-      "bytes": 100164,
+      "bytes": 118042,
       "qualitaet": 85,
-      "alt": "Handy mit dem nüssje Brand Game mitten im Spiel: nüssje-Logo im Kopf, VS in nüssje-Rot, oben das Brett des Gegners, unten das eigene Brett mit Steinen in Erdbeere, Creme, Cheesecake und Erdnuss, Schild „Kombo ×3“, Klägs jubelt am Brett"
+      "alt": "Handy mit dem nüssje Brand Game mitten im Spiel: nüssje-Logo im Kopf, VS in nüssje-Rot, oben das Brett des Gegners, unten das eigene Brett mit Steinen in Erdbeere, Creme, Cheesecake und Erdnuss, Schild „Kombo ×3“, überzogene Erdnüsse, Cheesecake-Stücke und die Dose fliegen aus den gelösten Steinen, Klägs jubelt am Brett"
     },
     {
       "datei": "handy-spiel-snaegs-720.webp",
@@ -99,9 +105,9 @@
       "marke": "snaegs",
       "breite": 351,
       "hoehe": 720,
-      "bytes": 39998,
+      "bytes": 47458,
       "qualitaet": 85,
-      "alt": "Handy mit dem SNÄGS Game im selben Spielmoment: VS, oben das Brett des Gegners, unten das eigene Brett mit Steinen in Gold, Violett, Cyan und Erdbeere, Schild „Kombo ×3“, Klägs jubelt am Brett"
+      "alt": "Handy mit dem SNÄGS Game im selben Spielmoment: VS, oben das Brett des Gegners, unten das eigene Brett mit Steinen in Gold, Violett, Cyan und Erdbeere, Schild „Kombo ×3“, Würfel springen aus den gelösten Steinen, Klägs jubelt am Brett"
     },
     {
       "datei": "handy-spiel-snaegs.webp",
@@ -111,9 +117,9 @@
       "marke": "snaegs",
       "breite": 682,
       "hoehe": 1400,
-      "bytes": 89852,
+      "bytes": 107998,
       "qualitaet": 85,
-      "alt": "Handy mit dem SNÄGS Game im selben Spielmoment: VS, oben das Brett des Gegners, unten das eigene Brett mit Steinen in Gold, Violett, Cyan und Erdbeere, Schild „Kombo ×3“, Klägs jubelt am Brett"
+      "alt": "Handy mit dem SNÄGS Game im selben Spielmoment: VS, oben das Brett des Gegners, unten das eigene Brett mit Steinen in Gold, Violett, Cyan und Erdbeere, Schild „Kombo ×3“, Würfel springen aus den gelösten Steinen, Klägs jubelt am Brett"
     },
     {
       "datei": "handy-fragen-720.webp",

@@ -1,1 +1,0 @@
-import{t as e}from"./teaser-DIbKEJKD.js";export{e as mountTeaser};
