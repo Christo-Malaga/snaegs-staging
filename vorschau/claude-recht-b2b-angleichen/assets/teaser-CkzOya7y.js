@@ -1,0 +1,1 @@
+import{t as e}from"./teaser-BpRkdV0T.js";export{e as mountTeaser};
