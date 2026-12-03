@@ -1,0 +1,1 @@
+import{n as e,t}from"./motive-seiten-DRuoxF3o.js";export{t as KATALOG,e as MOTIVE};

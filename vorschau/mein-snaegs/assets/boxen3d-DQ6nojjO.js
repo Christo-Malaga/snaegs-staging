@@ -1,0 +1,1 @@
+import{t as e}from"./boxen3d-B4iU7JKl.js";export{e as boxen3d};

@@ -1,0 +1,1 @@
+import{r as e}from"./Teile-CGVqe5tb.js";export{e as STRICH};
