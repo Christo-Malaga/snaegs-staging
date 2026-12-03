@@ -24,8 +24,8 @@
     <script type="module" crossorigin src="/snaegs-staging/v3/assets/motive-konsum-D8FSqJul.js"></script>
     <script type="module" crossorigin src="/snaegs-staging/v3/assets/motive-tech-BdMMEW1Q.js"></script>
     <script type="module" crossorigin src="/snaegs-staging/v3/assets/motive-symbole-CpZpTA00.js"></script>
-    <script type="module" crossorigin src="/snaegs-staging/v3/assets/strich-yhph1vwg.js"></script>
-    <script type="module" crossorigin src="/snaegs-staging/v3/assets/seite-Cm_j6Ucp.js"></script>
+    <script type="module" crossorigin src="/snaegs-staging/v3/assets/strich-CnTHaC6r.js"></script>
+    <script type="module" crossorigin src="/snaegs-staging/v3/assets/seite-DwQ4ViuO.js"></script>
     <link rel="stylesheet" crossorigin href="/snaegs-staging/v3/assets/testerclub-Dzsj6VnE.css">
     <link rel="stylesheet" crossorigin href="/snaegs-staging/v3/assets/recht-DtnqDgS2.css">
   </head>
@@ -40,6 +40,8 @@
        beschreibt Games, Ranglisten und Brand Games (Antworten auf Markenfragen, Brand Stars, Markenverlosung; Marken bekommen
        nur zusammengefasste Auswertungen). RECHTSFRAGE: Rechtsgrundlage und Speicherdauer der Antworten auf Markenfragen und
        die Auswertung für Marken klären (Jack, Datenschutz), bevor das erste Brand Game startet.
+       03.12.2026 (Chris): Freunde werben gestrichen. Abschnitt 7 heißt „Punkte und Reward Box“; snaegs:herkunft trägt nur
+       noch utm-Werte (site/zustand.js), keinen Empfehlungscode; die Teilen-Funktion der Website gibt es nicht mehr.
        ANNAHMEN (gesetzt, wo Auftrag und Code nichts sagen):
        1. Anonymous Bucket und Journey-Tracking der Testerclub-Vorlage werden NICHT übernommen: Quick-Check-Antworten gehen
           erst mit dem Absenden der Voranmeldung an SNÄGS (deckt sich mit Vorstart.jsx:171).
@@ -49,7 +51,7 @@
        3. App: keine Werbe- oder Analyse-Werkzeuge von Dritten; Geräte- und Protokolldaten 14 Tage wie Server-Logs.
        4. Gesundheitsangaben: Wer für eine Kampagne, die sie braucht, nicht einwilligt, kann sich für diesen Test nicht
           bewerben (Schutz vor Unverträglichkeiten).
-       5. Prüfdaten gegen Missbrauch (Mehrfachkonten, Empfehlungen): 6 Monate, bei Verdacht bis zur Klärung.
+       5. Prüfdaten gegen Missbrauch (Mehrfachkonten): 6 Monate, bei Verdacht bis zur Klärung.
        6. Bewerbung und Auswahl für Produkttests wie Fragebogen-Rohdaten: 24 Monate, höchstens bis zur Kontolöschung;
           Rohdaten werden mit dem Konto gelöscht oder anonymisiert. Auswahlkriterium auch „frühere Fragebögen ausgefüllt“ (R1 F9).
        7. Fotos im Testfragebogen auf Einwilligung (lit. a), Freitexte auf Vertrag (lit. b).
@@ -73,7 +75,7 @@
       <div class="re-titel">
         <h1 class="plakat">Datenschutz</h1>
         <p class="re-titel__unter">Welche Daten wir von dir verarbeiten, wozu und wie lange.</p>
-        <p class="re-titel__stand">Stand: 2. Dezember 2026</p>
+        <p class="re-titel__stand">Stand: 3. Dezember 2026</p>
       </div>
 
       <!-- Handy: Inhaltsverzeichnis zum Aufklappen (legal-toc.js füllt und schließt nach dem Sprung) -->
@@ -176,7 +178,6 @@
             </div>
             <p>Schriften liefern wir selbst aus. Dein Browser lädt nichts von Google Fonts oder anderen fremden Servern.</p>
             <p>Instagram und TikTok verlinken wir nur. Erst wenn du einen Link antippst, verbindet sich dein Browser mit der Plattform. Ab dann gilt deren Datenschutzerklärung.</p>
-            <p>Teilst du eine Seite über die Teilen-Funktion deines Handys, wählst du selbst, wohin sie geht. Wir erfahren nicht, mit wem du teilst.</p>
           </section>
 
           <!-- 4 ─────────────────────────────────────────────────────────────────────────────────────────────── -->
@@ -232,9 +233,9 @@
                   </tr>
                   <tr>
                     <th scope="row">Herkunft</th>
-                    <td data-label="Welche Daten">Empfehlungscode aus dem Link, Kennung des Links oder der Kampagne, über die du gekommen bist (utm-Werte)</td>
-                    <td data-label="Wozu">eine Empfehlung dem richtigen Mitglied gutschreiben; sehen, über welche Wege Mitglieder zu uns finden</td>
-                    <td data-label="Rechtsgrundlage">Empfehlung: Vertrag (Art.&nbsp;6 Abs.&nbsp;1 lit.&nbsp;b DSGVO). Kennung: berechtigtes Interesse (Art.&nbsp;6 Abs.&nbsp;1 lit.&nbsp;f DSGVO)</td>
+                    <td data-label="Welche Daten">Kennung des Links oder der Kampagne, über die du gekommen bist (utm-Werte)</td>
+                    <td data-label="Wozu">sehen, über welche Wege Mitglieder zu uns finden</td>
+                    <td data-label="Rechtsgrundlage">Berechtigtes Interesse (Art.&nbsp;6 Abs.&nbsp;1 lit.&nbsp;f DSGVO)</td>
                     <td data-label="Wie lange">wie die Voranmeldung</td>
                     <td data-label="Wer bekommt sie">Hetzner Online GmbH (Deutschland) für unseren Server und die Datenbank, Brevo (Sendinblue GmbH, Deutschland) für den Versand der Bestätigungsmail (<a href="#voranmeldung-server">4.5</a>), IONOS SE (Deutschland) für unsere Postfächer, Hosting-Anbieter (EU); alle als Auftragsverarbeiter</td>
                   </tr>
@@ -392,10 +393,10 @@
 
           <!-- 7 ─────────────────────────────────────────────────────────────────────────────────────────────── -->
           <section class="re-abschnitt" aria-labelledby="punkte">
-            <h2 id="punkte">7. Punkte, Reward Box, Freunde werben</h2>
+            <h2 id="punkte">7. Punkte und Reward Box</h2>
             <div class="re-kurz">
               <p class="re-kurz__titel">Kurz gesagt</p>
-              <p>Ab Januar 2027 sammelst du Punkte mit täglichen Fragen, Aufgaben, Games und Empfehlungen und löst sie gegen eine Reward Box ein. Wenn du Freunde wirbst, teilst du deinen Link selbst; wir schicken niemandem eine Einladung.</p>
+              <p>Ab Januar 2027 sammelst du Punkte mit täglichen Fragen, Aufgaben und Games und löst sie gegen eine Reward Box ein.</p>
             </div>
 
             <div class="re-tabelle">
@@ -426,27 +427,9 @@
                     <td data-label="Wie lange">Sendungsdaten bis zur Abwicklung, danach nur nach gesetzlichen Aufbewahrungsfristen</td>
                     <td data-label="Wer bekommt sie">Logistikdienstleister (EU, Auftragsverarbeiter)</td>
                   </tr>
-                  <tr>
-                    <th scope="row">Freunde werben</th>
-                    <td data-label="Welche Daten">dein persönlicher Link oder Code, wer sich darüber angemeldet hat, Zeitpunkt, Gutschrift</td>
-                    <td data-label="Wozu">Punkte für die Empfehlung gutschreiben</td>
-                    <td data-label="Rechtsgrundlage">Vertrag (Art.&nbsp;6 Abs.&nbsp;1 lit.&nbsp;b DSGVO)</td>
-                    <td data-label="Wie lange">bis eines der beiden Konten gekündigt ist, danach 30 Tage</td>
-                    <td data-label="Wer bekommt sie">Hosting-Anbieter (EU, Auftragsverarbeiter)</td>
-                  </tr>
-                  <tr>
-                    <th scope="row">Prüfung von Empfehlungen</th>
-                    <td data-label="Welche Daten">gekürzte IP-Adresse, Lieferadresse, Hinweise auf mehrere Konten einer Person</td>
-                    <td data-label="Wozu">Empfehlungen an sich selbst und Mehrfachkonten erkennen</td>
-                    <td data-label="Rechtsgrundlage">Berechtigtes Interesse (Art.&nbsp;6 Abs.&nbsp;1 lit.&nbsp;f DSGVO)</td>
-                    <td data-label="Wie lange">6 Monate nach der Gutschrift, bei einem Verdacht bis zur Klärung</td>
-                    <td data-label="Wer bekommt sie">Hosting-Anbieter (EU, Auftragsverarbeiter)</td>
-                  </tr>
                 </tbody>
               </table>
             </div>
-            <p>Wir verschicken keine Einladungen an deine Freunde. Du teilst deinen Link selbst, etwa im Messenger. Ihre Daten bekommen wir erst, wenn sie sich selbst anmelden.</p>
-            <p>Das Mitglied, das dich geworben hat, sieht nur, dass die Empfehlung gutgeschrieben wurde. Dein Profil, deine Antworten und deine Adresse sieht es nicht.</p>
           </section>
 
           <!-- 8 ─────────────────────────────────────────────────────────────────────────────────────────────── -->
@@ -626,7 +609,7 @@
                 <thead><tr><th scope="col">Name</th><th scope="col">Zweck</th><th scope="col">Dauer</th></tr></thead>
                 <tbody>
                   <tr><th scope="row"><code>snaegs-vorregistrierung-v4</code>, <code>snaegs-vorregistrierung-v3</code></th><td data-label="Zweck">deine Antworten im Quick-Check, dein Vorname und wie weit du bist. So machst du weiter, wo du aufgehört hast, und die Website erkennt, dass du vorgemerkt bist.</td><td data-label="Dauer">dauerhaft (localStorage), bis du ihn löschst. Beim Ausstieg im Quick-Check löschen wir ihn sofort.</td></tr>
-                  <tr><th scope="row"><code>snaegs:herkunft</code></th><td data-label="Zweck">Empfehlungscode und Kennung des Links, über den du gekommen bist, damit beides mit der Voranmeldung ankommt</td><td data-label="Dauer">Sitzung (sessionStorage)</td></tr>
+                  <tr><th scope="row"><code>snaegs:herkunft</code></th><td data-label="Zweck">Kennung des Links oder der Kampagne, über die du gekommen bist, damit sie mit der Voranmeldung ankommt</td><td data-label="Dauer">Sitzung (sessionStorage)</td></tr>
                   <tr><th scope="row"><code>snaegs:klecks</code></th><td data-label="Zweck">Zustand von Klägs, unserem Maskottchen, damit er beim Seitenwechsel nicht neu anfängt</td><td data-label="Dauer">Sitzung (sessionStorage)</td></tr>
                   <tr><th scope="row"><code>snaegs:tuer</code></th><td data-label="Zweck">welchen Weg du gerade angetippt hast, für den Übergang zur nächsten Seite</td><td data-label="Dauer">bis die nächste Seite geladen ist (sessionStorage)</td></tr>
                   <tr><th scope="row"><code>snaegs:vorgemerkt</code></th><td data-label="Zweck">Klägs zeigt dir nach der Voranmeldung nur einmal je Besuch den nächsten Schritt</td><td data-label="Dauer">Sitzung (sessionStorage)</td></tr>
