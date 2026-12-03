@@ -7,10 +7,11 @@
     <link rel="icon" href="data:," />
     <title>Asset-Datenbank: Drawings</title>
     <link rel="preload" href="/snaegs-staging/vorschau/claude-brand-games-web/fonts/tiktok-sans-latin-var.woff2" as="font" type="font/woff2" crossorigin />
-    <script type="module" crossorigin src="/snaegs-staging/vorschau/claude-brand-games-web/assets/strich-Dja_mHD7.js"></script>
+    <script type="module" crossorigin src="/snaegs-staging/vorschau/claude-brand-games-web/assets/strich-C9QHZ-50.js"></script>
     <link rel="modulepreload" crossorigin href="/snaegs-staging/vorschau/claude-brand-games-web/assets/modulepreload-polyfill-Dezn_h7o.js">
     <link rel="modulepreload" crossorigin href="/snaegs-staging/vorschau/claude-brand-games-web/assets/papier-CDqFKXlH.js">
     <link rel="modulepreload" crossorigin href="/snaegs-staging/vorschau/claude-brand-games-web/assets/pinsel-BTmdkUMS.js">
+    <link rel="modulepreload" crossorigin href="/snaegs-staging/vorschau/claude-brand-games-web/assets/muenzhaufen-8AhSxuZN.js">
     <link rel="modulepreload" crossorigin href="/snaegs-staging/vorschau/claude-brand-games-web/assets/spur-D852U0Aw.js">
     <link rel="modulepreload" crossorigin href="/snaegs-staging/vorschau/claude-brand-games-web/assets/umgebung-KH9xfuQS.js">
     <link rel="modulepreload" crossorigin href="/snaegs-staging/vorschau/claude-brand-games-web/assets/rolldown-runtime-QTnfLwEv.js">
@@ -25,7 +26,10 @@
     <link rel="modulepreload" crossorigin href="/snaegs-staging/vorschau/claude-brand-games-web/assets/motive-tech-BdMMEW1Q.js">
     <link rel="modulepreload" crossorigin href="/snaegs-staging/vorschau/claude-brand-games-web/assets/motive-symbole-CpZpTA00.js">
     <link rel="modulepreload" crossorigin href="/snaegs-staging/vorschau/claude-brand-games-web/assets/strich-4rEW5AU8.js">
-    <link rel="stylesheet" crossorigin href="/snaegs-staging/vorschau/claude-brand-games-web/assets/strich-DN0HJOiT.css">
+    <link rel="modulepreload" crossorigin href="/snaegs-staging/vorschau/claude-brand-games-web/assets/muenz-streifen-BbIUCq_O.js">
+    <link rel="modulepreload" crossorigin href="/snaegs-staging/vorschau/claude-brand-games-web/assets/brand-star-DvUzCz5j.js">
+    <link rel="stylesheet" crossorigin href="/snaegs-staging/vorschau/claude-brand-games-web/assets/brand-star-CY8FH0JR.css">
+    <link rel="stylesheet" crossorigin href="/snaegs-staging/vorschau/claude-brand-games-web/assets/strich-DrG7Us79.css">
   </head>
   <body class="adb">
     <header class="adb-kopf">
@@ -99,6 +103,14 @@
           <p class="adb-markertext">Alles ist <span data-marker="gold">kostenlos, auch der Versand</span>, und du sagst der Marke <span data-marker="violett">ehrlich, wie es schmeckt</span>.</p>
           <div class="adb-notizbuehne" data-probe="notiz"></div>
         </div>
+      </section>
+
+      <!-- 03.12.2026 (Chris: Brand Stars „währungsecht“ wie die Münze, „Füge diese ebenfalls der Asset Library zu“): die gerenderten
+           Währungen, die die Seiten als Bilder zeigen (strich/renderings.js) -->
+      <section class="adb-3d" id="renderings" aria-labelledby="renderings-titel">
+        <h2 id="renderings-titel">3D-Renderings: Münze und Brand Stars</h2>
+        <p class="adb-regel__satz">Zwei Währungen, eine Machart: three.js im Zeichenstil (drei Stufen und Glanz, Tintenkontur, Prägung, Kante mit Dicke), offline gerendert und als Bilder gebacken. Die Seiten zeigen nur diese Bilder, nie WebGL. Brand Stars neu rendern oder eine Marke dazunehmen: <code>node werkzeug/brand-star-backen.mjs --marke schluessel=#rrggbb</code>, Labor <code>brand-star.html</code>.</p>
+        <div data-renderings></div>
       </section>
 
       <section class="adb-thema adb-thema--a" data-probe="thema-a">
