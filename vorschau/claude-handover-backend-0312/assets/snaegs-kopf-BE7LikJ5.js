@@ -1,0 +1,1 @@
+var e=`/snaegs-staging/vorschau/claude-handover-backend-0312/assets/snaegs-kopf-DpLZSmLl.svg`;export{e as t};
