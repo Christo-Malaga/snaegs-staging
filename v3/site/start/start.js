@@ -999,6 +999,14 @@ const dabei = $("#dabei");
 // Direkt über das Leitmotiv (fünf Takte, ein Stift), nicht über die Warteschlange: dort verdrängte ihn ein Hinweis der
 // Führung, bevor der erste Haken stand. Die Führung pausiert so lange.
 let dabeiGespielt = false;
+/** 03.12.2026 (schnelles Scrollen): Ziel nicht vorbei (Oberkante unter dem Seitenkopf) und schon im Bild. Der eigene Gang
+ *  endet, sobald sein nächstes Ziel nicht mehr so steht; vorher schrieb er „Ja!“ unter dem Kopf und saß dort bis 2 s. */
+const imBand = (el) => {
+  if (!el?.isConnected) return false;
+  const r = el.getBoundingClientRect();
+  const kopf = document.querySelector("[data-v2='kopf']")?.getBoundingClientRect();
+  return r.top >= (kopf?.height ? Math.max(0, kopf.bottom) : 0) - 4 && r.top <= innerHeight - 8;
+};
 async function dabeiAbhaken() {
   const api = await s.klecks;
   const K = api?.klecks;
@@ -1017,7 +1025,8 @@ async function dabeiAbhaken() {
     // KS 17.11.: der Kern beginnt mit dem Sprung zur Liste (vorher erst danach gemeldet, 0,9 s nach dem Eintritt)
     kern("Dabei: abhaken");
     if (!REDUZIERT && Math.hypot(K.x - nx, K.y - ny) > K.R) await huepfeHin(K, nx, ny, 26, 1000);
-    await markiere(K, "abhaken", null, { ziele: $$(".st-dabei__fakten .st-box"), gefuehl: "zufrieden", halten: 240, stimmung: "froh" });
+    const kaesten = $$(".st-dabei__fakten .st-box");
+    await markiere(K, "abhaken", null, { ziele: kaesten, gefuehl: "zufrieden", halten: 240, stimmung: "froh", gueltig: () => kaesten.every(imBand) });
     const heim = () => {
       const r = $(".st-dabei__aufruf", dabei).getBoundingClientRect();
       return [Math.min(innerWidth - K.R - 10, r.right - K.R * 1.2), r.top - K.R + 3];
@@ -1028,11 +1037,20 @@ async function dabeiAbhaken() {
     const jaPlatz = $("[data-st-ja]", dabei);
     if (jaPlatz && Math.random() < 0.5) {
       await warte(REDUZIERT ? 0 : 600 + Math.random() * 1400);
-      await markiere(K, "schreiben", jaPlatz, { text: "Ja!", wo: "in", schrift: "hand", gefuehl: "stolz" });
+      if (imBand(jaPlatz)) await markiere(K, "schreiben", jaPlatz, { text: "Ja!", wo: "in", schrift: "hand", gefuehl: "stolz", gueltig: () => imBand(jaPlatz) });
     }
     // weg von seinem Ja! (er verdeckt nie Text): auf den Platz am Knopf
     for (let t = 0; t < 1400 && (K.strich || K.formen || K.modus !== "sitzen"); t += 80) await warte(80);
-    const [hx, hy] = heim();
+    // 03.12.: Knopf schon vorbei (unter den Kopf gerollt) oder noch nicht im Bild: Gang zu Ende, die Führung übernimmt
+    if (!imBand($(".st-dabei__aufruf", dabei))) return;
+    let [hx, hy] = heim();
+    // 03.12.: am Handy liegt die Kante des Aufrufs dicht unter „150 Early-Bird-Punkte sichern“ (er saß 0,7 s darauf): dann
+    // zeigt er von seinem Platz der Führung aus (frei von Schrift), ohne Platz endet der Gang
+    if (api.fuehrung?.aufSchrift?.(hx, hy)) {
+      const p = api.fuehrung?.platzJetzt;
+      if (!p) return;
+      [hx, hy] = p;
+    }
     K.hopp(hx, hy, 28);
     await warte(560);
     // Hände: er zeigt auf den Knopf (ein Ziel, kein Wählen zwischen Antworten)
