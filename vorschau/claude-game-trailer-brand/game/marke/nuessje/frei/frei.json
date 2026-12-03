@@ -14,6 +14,18 @@
   ],
   "dateien": [
     {
+      "datei": "bildschirm-spiel-360.webp",
+      "pfad": "game/marke/nuessje/frei/bildschirm-spiel-360.webp",
+      "ansicht": "bildschirm",
+      "zustand": "spiel",
+      "marke": "nuessje",
+      "breite": 360,
+      "hoehe": 780,
+      "bytes": 39060,
+      "qualitaet": 77,
+      "alt": "Bildschirm ohne Gerät mit dem nüssje Brand Game mitten im Spiel: nüssje-Logo im Kopf, VS in nüssje-Rot, oben das Brett des Gegners, unten das eigene Brett mit Steinen in Erdbeere, Creme, Cheesecake und Erdnuss, Schild „Kombo ×3“, überzogene Erdnüsse, Cheesecake-Stücke und die Dose fliegen aus den gelösten Steinen, Klägs jubelt am Brett"
+    },
+    {
       "datei": "bildschirm-spiel.webp",
       "pfad": "game/marke/nuessje/frei/bildschirm-spiel.webp",
       "ansicht": "bildschirm",
@@ -24,6 +36,18 @@
       "bytes": 138482,
       "qualitaet": 85,
       "alt": "Bildschirm ohne Gerät mit dem nüssje Brand Game mitten im Spiel: nüssje-Logo im Kopf, VS in nüssje-Rot, oben das Brett des Gegners, unten das eigene Brett mit Steinen in Erdbeere, Creme, Cheesecake und Erdnuss, Schild „Kombo ×3“, überzogene Erdnüsse, Cheesecake-Stücke und die Dose fliegen aus den gelösten Steinen, Klägs jubelt am Brett"
+    },
+    {
+      "datei": "bildschirm-spiel-snaegs-360.webp",
+      "pfad": "game/marke/nuessje/frei/bildschirm-spiel-snaegs-360.webp",
+      "ansicht": "bildschirm",
+      "zustand": "spiel-snaegs",
+      "marke": "snaegs",
+      "breite": 360,
+      "hoehe": 780,
+      "bytes": 39644,
+      "qualitaet": 81,
+      "alt": "Bildschirm ohne Gerät mit dem SNÄGS Game im selben Spielmoment: VS, oben das Brett des Gegners, unten das eigene Brett mit Steinen in Gold, Violett, Cyan und Erdbeere, Schild „Kombo ×3“, Würfel springen aus den gelösten Steinen, Klägs jubelt am Brett"
     },
     {
       "datei": "bildschirm-spiel-snaegs.webp",
@@ -38,6 +62,18 @@
       "alt": "Bildschirm ohne Gerät mit dem SNÄGS Game im selben Spielmoment: VS, oben das Brett des Gegners, unten das eigene Brett mit Steinen in Gold, Violett, Cyan und Erdbeere, Schild „Kombo ×3“, Würfel springen aus den gelösten Steinen, Klägs jubelt am Brett"
     },
     {
+      "datei": "bildschirm-fragen-360.webp",
+      "pfad": "game/marke/nuessje/frei/bildschirm-fragen-360.webp",
+      "ansicht": "bildschirm",
+      "zustand": "fragen",
+      "marke": "nuessje",
+      "breite": 360,
+      "hoehe": 780,
+      "bytes": 21590,
+      "qualitaet": 85,
+      "alt": "Bildschirm ohne Gerät mit dem nüssje Brand Game vor dem Spiel: „3 kurze Markenfragen“, Frage „Wo stehst du mit nüssje?“, gewählt ist „Schon probiert“"
+    },
+    {
       "datei": "bildschirm-fragen.webp",
       "pfad": "game/marke/nuessje/frei/bildschirm-fragen.webp",
       "ansicht": "bildschirm",
@@ -50,6 +86,18 @@
       "alt": "Bildschirm ohne Gerät mit dem nüssje Brand Game vor dem Spiel: „3 kurze Markenfragen“, Frage „Wo stehst du mit nüssje?“, gewählt ist „Schon probiert“"
     },
     {
+      "datei": "bildschirm-stern-360.webp",
+      "pfad": "game/marke/nuessje/frei/bildschirm-stern-360.webp",
+      "ansicht": "bildschirm",
+      "zustand": "stern",
+      "marke": "nuessje",
+      "breite": 360,
+      "hoehe": 780,
+      "bytes": 24662,
+      "qualitaet": 85,
+      "alt": "Bildschirm ohne Gerät mit dem nüssje Brand Game nach dem Spiel: „+1 Brand Star“, sechs von zehn Sternen in nüssje-Rot gefüllt, darunter die Dose nüssje Strawberry Cheesecake"
+    },
+    {
       "datei": "bildschirm-stern.webp",
       "pfad": "game/marke/nuessje/frei/bildschirm-stern.webp",
       "ansicht": "bildschirm",
@@ -57,9 +105,21 @@
       "marke": "nuessje",
       "breite": 780,
       "hoehe": 1690,
-      "bytes": 52334,
+      "bytes": 60610,
       "qualitaet": 85,
       "alt": "Bildschirm ohne Gerät mit dem nüssje Brand Game nach dem Spiel: „+1 Brand Star“, sechs von zehn Sternen in nüssje-Rot gefüllt, darunter die Dose nüssje Strawberry Cheesecake"
+    },
+    {
+      "datei": "bildschirm-verlosung-360.webp",
+      "pfad": "game/marke/nuessje/frei/bildschirm-verlosung-360.webp",
+      "ansicht": "bildschirm",
+      "zustand": "verlosung",
+      "marke": "nuessje",
+      "breite": 360,
+      "hoehe": 780,
+      "bytes": 29806,
+      "qualitaet": 85,
+      "alt": "Bildschirm ohne Gerät mit dem nüssje Brand Game: „Geschafft! Du bist dabei.“, alle zehn Sterne in nüssje-Rot, „Du hast dich für die Markenverlosung qualifiziert.“, darunter die Dose nüssje Strawberry Cheesecake als Markengewinn"
     },
     {
       "datei": "bildschirm-verlosung.webp",
@@ -69,7 +129,7 @@
       "marke": "nuessje",
       "breite": 780,
       "hoehe": 1690,
-      "bytes": 60344,
+      "bytes": 71566,
       "qualitaet": 85,
       "alt": "Bildschirm ohne Gerät mit dem nüssje Brand Game: „Geschafft! Du bist dabei.“, alle zehn Sterne in nüssje-Rot, „Du hast dich für die Markenverlosung qualifiziert.“, darunter die Dose nüssje Strawberry Cheesecake als Markengewinn"
     },
@@ -81,7 +141,7 @@
       "marke": "nuessje",
       "breite": 351,
       "hoehe": 720,
-      "bytes": 50534,
+      "bytes": 50458,
       "qualitaet": 85,
       "alt": "Handy mit dem nüssje Brand Game mitten im Spiel: nüssje-Logo im Kopf, VS in nüssje-Rot, oben das Brett des Gegners, unten das eigene Brett mit Steinen in Erdbeere, Creme, Cheesecake und Erdnuss, Schild „Kombo ×3“, überzogene Erdnüsse, Cheesecake-Stücke und die Dose fliegen aus den gelösten Steinen, Klägs jubelt am Brett"
     },
@@ -93,7 +153,7 @@
       "marke": "nuessje",
       "breite": 682,
       "hoehe": 1400,
-      "bytes": 118042,
+      "bytes": 117802,
       "qualitaet": 85,
       "alt": "Handy mit dem nüssje Brand Game mitten im Spiel: nüssje-Logo im Kopf, VS in nüssje-Rot, oben das Brett des Gegners, unten das eigene Brett mit Steinen in Erdbeere, Creme, Cheesecake und Erdnuss, Schild „Kombo ×3“, überzogene Erdnüsse, Cheesecake-Stücke und die Dose fliegen aus den gelösten Steinen, Klägs jubelt am Brett"
     },
@@ -153,7 +213,7 @@
       "marke": "nuessje",
       "breite": 351,
       "hoehe": 720,
-      "bytes": 26478,
+      "bytes": 28956,
       "qualitaet": 85,
       "alt": "Handy mit dem nüssje Brand Game nach dem Spiel: „+1 Brand Star“, sechs von zehn Sternen in nüssje-Rot gefüllt, darunter die Dose nüssje Strawberry Cheesecake"
     },
@@ -165,7 +225,7 @@
       "marke": "nuessje",
       "breite": 682,
       "hoehe": 1400,
-      "bytes": 54580,
+      "bytes": 60226,
       "qualitaet": 85,
       "alt": "Handy mit dem nüssje Brand Game nach dem Spiel: „+1 Brand Star“, sechs von zehn Sternen in nüssje-Rot gefüllt, darunter die Dose nüssje Strawberry Cheesecake"
     },
@@ -177,7 +237,7 @@
       "marke": "nuessje",
       "breite": 351,
       "hoehe": 720,
-      "bytes": 30110,
+      "bytes": 33424,
       "qualitaet": 85,
       "alt": "Handy mit dem nüssje Brand Game: „Geschafft! Du bist dabei.“, alle zehn Sterne in nüssje-Rot, „Du hast dich für die Markenverlosung qualifiziert.“, darunter die Dose nüssje Strawberry Cheesecake als Markengewinn"
     },
@@ -189,7 +249,7 @@
       "marke": "nuessje",
       "breite": 682,
       "hoehe": 1400,
-      "bytes": 62220,
+      "bytes": 70430,
       "qualitaet": 85,
       "alt": "Handy mit dem nüssje Brand Game: „Geschafft! Du bist dabei.“, alle zehn Sterne in nüssje-Rot, „Du hast dich für die Markenverlosung qualifiziert.“, darunter die Dose nüssje Strawberry Cheesecake als Markengewinn"
     }
