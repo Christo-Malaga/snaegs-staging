@@ -44,10 +44,6 @@
               "x": "die Chance auf eine von 10 Reward Boxen im Wert von je 100 €"
             },
             {
-              "t": "li",
-              "x": "bis zu 125 Punkte extra, wenn du Freunde einlädst"
-            },
-            {
               "t": "p",
               "x": "Den Versand der Reward Boxen übernehmen wir."
             }
@@ -293,59 +289,13 @@
     },
     {
       "n": 4,
-      "title": "Freunde & Profil",
-      "slug": "freunde-profil",
-      "subtitle": "Bis zu 150 Punkte extra, je einmal.",
+      "title": "Profil",
+      "slug": "profil",
+      "subtitle": "Einmal 25 Punkte für dein Interessenprofil.",
       "icon": "",
-      "motiv": "umschlag",
+      "motiv": "profilkarte",
       "intro": [],
       "sections": [
-        {
-          "heading": "Freunde einladen",
-          "slug": "freunde",
-          "body": [
-            {
-              "t": "p",
-              "x": "Teil deinen persönlichen Link, zum Beispiel per WhatsApp oder Instagram. Für jeden Freund, der dabeibleibt, bekommst du 25 Punkte."
-            },
-            {
-              "t": "p",
-              "x": "Belohnt werden bis zu fünf Freunde, also bis zu 125 Punkte. Mehr Freunde einladen darfst du gern."
-            }
-          ],
-          "lernen": "zahlen"
-        },
-        {
-          "heading": "Wann ein Freund zählt",
-          "slug": "bedingungen",
-          "body": [
-            {
-              "t": "p",
-              "x": "Dabei bleibt, wer"
-            },
-            {
-              "t": "li",
-              "x": "sich über deinen Link registriert,"
-            },
-            {
-              "t": "li",
-              "x": "seine E-Mail-Adresse bestätigt,"
-            },
-            {
-              "t": "li",
-              "x": "die App lädt und sich anmeldet"
-            },
-            {
-              "t": "li",
-              "x": "und danach regelmäßig aktiv dabei ist."
-            },
-            {
-              "t": "p",
-              "x": "Dann schreiben wir dir die 25 Punkte gut. Dich selbst einladen geht nicht."
-            }
-          ],
-          "lernen": "zahlen"
-        },
         {
           "heading": "Profil komplett",
           "slug": "profil",
@@ -360,7 +310,7 @@
             },
             {
               "t": "p",
-              "x": "Punkte für Freunde und Profil zählen nicht zum Tageslimit."
+              "x": "Die Profilpunkte zählen nicht zum Tageslimit."
             }
           ]
         }
@@ -424,7 +374,7 @@
             },
             {
               "t": "p",
-              "x": "Wenn du sowohl den SNÄGS Testerclub als auch die Game Arena nutzt, sammelst du schneller Punkte. Early-Bird-Punkte, Freundeempfehlungen und Profilboni können den Weg zusätzlich verkürzen."
+              "x": "Wenn du sowohl den SNÄGS Testerclub als auch die Game Arena nutzt, sammelst du schneller Punkte. Early-Bird-Punkte und Profilpunkte können den Weg zusätzlich verkürzen."
             }
           ],
           "lernen": "zahlen"
@@ -551,12 +501,12 @@
           ]
         },
         {
-          "heading": "Zählen Founder-Punkte und Empfehlungsboni?",
+          "heading": "Zählen Founder- und Early-Bird-Punkte?",
           "slug": "sonderpunkte",
           "body": [
             {
               "t": "p",
-              "x": "Nein. Einmalige Sonderpunkte wie Founder-Boni, Early-Bird-Punkte oder Empfehlungsboni zählen nicht für die Qualifikation zur Wochenverlosung. Berücksichtigt werden ausschließlich die dafür vorgesehenen regulären Aktivitäten."
+              "x": "Nein. Einmalige Sonderpunkte wie Founder-Boni oder Early-Bird-Punkte zählen nicht für die Qualifikation zur Wochenverlosung. Berücksichtigt werden ausschließlich die dafür vorgesehenen regulären Aktivitäten."
             }
           ]
         },
@@ -1208,10 +1158,6 @@
             {
               "t": "li",
               "x": "Werbung anschauen"
-            },
-            {
-              "t": "li",
-              "x": "dich selbst einladen"
             }
           ]
         },

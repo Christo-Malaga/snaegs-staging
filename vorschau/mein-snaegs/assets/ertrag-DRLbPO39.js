@@ -1,1 +1,0 @@
-import{i as e}from"./ertrag-D_NNDl6k.js";export{e as ertragVon};

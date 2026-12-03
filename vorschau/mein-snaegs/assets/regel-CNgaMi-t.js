@@ -1,4 +1,0 @@
-import{s as e}from"./tracking-LYRem-o9.js";import{o as t}from"./texte-D3egHT9n2.js";var n=`<svg class="ms-regel__pfeil" viewBox="0 0 16 16" aria-hidden="true" focusable="false"><path d="M4.2 6.2c1.3 1.3 2.5 2.5 3.8 3.8 1.3-1.3 2.5-2.5 3.8-3.8" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></svg>`;function r(e,r=[],{knopf:i=t.regelKnopf}={}){return`<details class="ms-regel" data-regel="${e}">
-      <summary class="ms-regel__knopf" data-ms-frage="${e===`gelb`||e===`rot`?`tests`:`rewards`}.${e}.regel">${i}${n}</summary>
-      <div class="ms-regel__blase" role="note">${r.map(e=>`<p>${e}</p>`).join(``)}</div>
-    </details>`}function i(t,{ort:n=`rewards`}={}){for(let r of t?.querySelectorAll?.(`details.ms-regel`)??[])r.dataset.gebunden||(r.dataset.gebunden=`1`,r.addEventListener(`toggle`,()=>{r.open&&e(`rule_tapped`,{topic:r.dataset.regel,place:n})}))}export{i as n,r as t};
