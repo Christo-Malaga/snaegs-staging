@@ -1,1 +1,0 @@
-import{r as e}from"./Teile-CXDnem6s.js";export{e as STRICH};
