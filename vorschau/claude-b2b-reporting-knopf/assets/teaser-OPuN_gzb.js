@@ -1,0 +1,1 @@
+import{t as e}from"./teaser-DTE-UnGA.js";export{e as mountTeaser};
