@@ -1,0 +1,1 @@
+var e=`/snaegs-staging/vorschau/mein-snaegs/assets/winner-box-CH0oLq9p.webp`;export{e as t};
