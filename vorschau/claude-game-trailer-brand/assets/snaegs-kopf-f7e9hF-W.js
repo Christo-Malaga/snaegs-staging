@@ -1,1 +1,0 @@
-var e=`/snaegs-staging/vorschau/claude-game-trailer-brand/assets/snaegs-kopf-DpLZSmLl.svg`;export{e as t};

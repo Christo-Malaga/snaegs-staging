@@ -1,1 +1,0 @@
-import{n as e,t}from"./motive-gaming-DFy5_wvC.js";export{t as KATALOG,e as MOTIVE};

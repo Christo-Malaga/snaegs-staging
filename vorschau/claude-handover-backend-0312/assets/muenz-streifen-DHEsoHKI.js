@@ -1,1 +1,0 @@
-var e=`/snaegs-staging/vorschau/claude-handover-backend-0312/assets/muenz-streifen-BIkpCqlq.webp`;export{e as t};

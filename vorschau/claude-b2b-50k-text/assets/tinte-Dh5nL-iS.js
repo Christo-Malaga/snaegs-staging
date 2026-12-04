@@ -1,1 +1,0 @@
-import{d as e}from"./tinte-C_euSmfH.js";export{e as tinteSofort};

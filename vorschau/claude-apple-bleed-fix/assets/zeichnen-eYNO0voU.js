@@ -1,1 +1,0 @@
-import{r as e}from"./zeichnen-BE8hPLHP.js";export{e as zeichner};

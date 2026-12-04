@@ -1,1 +1,0 @@
-import{r as e}from"./zeichnen-DhSbb5_-.js";export{e as zeichner};

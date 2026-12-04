@@ -1,1 +1,0 @@
-import{n as e,t}from"./motive-seiten-IqRFztpt.js";export{t as KATALOG,e as MOTIVE};

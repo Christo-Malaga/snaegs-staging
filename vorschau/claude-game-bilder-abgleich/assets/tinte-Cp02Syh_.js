@@ -1,1 +1,0 @@
-import{d as e}from"./tinte-DIOgl1A4.js";export{e as tinteSofort};

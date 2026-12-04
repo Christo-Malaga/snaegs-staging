@@ -1,1 +1,0 @@
-import{r as e}from"./zeichnen-DFX2ojcx.js";export{e as zeichner};

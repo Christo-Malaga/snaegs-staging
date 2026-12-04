@@ -1,1 +1,0 @@
-import{t as e}from"./teaser-DWNa4tjT.js";export{e as mountTeaser};

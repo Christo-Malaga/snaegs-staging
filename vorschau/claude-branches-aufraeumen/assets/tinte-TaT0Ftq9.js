@@ -1,1 +1,0 @@
-import{d as e}from"./tinte-70guOK3D.js";export{e as tinteSofort};

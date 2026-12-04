@@ -1,1 +1,0 @@
-import{d as e}from"./tinte-Dv6H5d_8.js";export{e as tinteSofort};

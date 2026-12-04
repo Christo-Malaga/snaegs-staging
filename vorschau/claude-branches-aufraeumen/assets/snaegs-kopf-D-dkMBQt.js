@@ -1,1 +1,0 @@
-var e=`/snaegs-staging/vorschau/claude-branches-aufraeumen/assets/snaegs-kopf-DpLZSmLl.svg`;export{e as t};

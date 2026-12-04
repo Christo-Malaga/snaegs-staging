@@ -1,1 +1,0 @@
-import{d as e}from"./tinte-Dv6PLOy7.js";export{e as tinteSofort};

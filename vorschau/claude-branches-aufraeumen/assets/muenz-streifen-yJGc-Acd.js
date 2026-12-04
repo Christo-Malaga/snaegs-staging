@@ -1,1 +1,0 @@
-var e=`/snaegs-staging/vorschau/claude-branches-aufraeumen/assets/muenz-streifen-BIkpCqlq.webp`;export{e as t};

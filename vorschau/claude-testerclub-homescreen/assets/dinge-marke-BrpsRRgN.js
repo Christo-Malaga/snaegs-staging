@@ -1,1 +1,0 @@
-import{n as e}from"./dinge-marke-COk_wGAR.js";export{e as WORTMARKE};
