@@ -1,0 +1,1 @@
+import{d as e}from"./tinte-DE-kHRDv.js";export{e as tinteSofort};
