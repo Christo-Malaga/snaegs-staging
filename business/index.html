@@ -12,7 +12,7 @@
          nicht bei Sprungmarke (#…); ?auftakt erzwingt ihn (Prüfung). Ablauf in business/teile/auftakt.js. -->
     <script>try{var h=document.documentElement,q=/[?&]auftakt(=|&|$)/.test(location.search);if(q||(!matchMedia("(prefers-reduced-motion: reduce)").matches&&!sessionStorage.getItem("snaegs:b2b-auftakt")&&!location.hash))h.classList.add("b2b-auftakt","b2b-auftakt-klaegs"),setTimeout(function(){window.__auftaktLaeuft||h.classList.remove("b2b-auftakt","b2b-auftakt-klaegs")},3000)}catch(e){}</script>
     <script src="/snaegs-staging/site/v2/wege/vorab.js"></script>
-    <script type="module" crossorigin src="/snaegs-staging/assets/business-BJpI6xbJ.js"></script>
+    <script type="module" crossorigin src="/snaegs-staging/assets/business-Cgw5BHTy.js"></script>
     <link rel="modulepreload" crossorigin href="/snaegs-staging/assets/rolldown-runtime-CNC7AqOf.js">
     <link rel="modulepreload" crossorigin href="/snaegs-staging/assets/modulepreload-polyfill-Dezn_h7o.js">
     <link rel="modulepreload" crossorigin href="/snaegs-staging/assets/preload-helper-CRuVTQ4c.js">
@@ -47,7 +47,7 @@
     <link rel="stylesheet" crossorigin href="/snaegs-staging/assets/business-CBshVZ1u.css">
     <link rel="stylesheet" crossorigin href="/snaegs-staging/assets/cta-boost-CoXwvk3J.css">
     <link rel="stylesheet" crossorigin href="/snaegs-staging/assets/kontakt-FICgLqZv.css">
-    <link rel="stylesheet" crossorigin href="/snaegs-staging/assets/business-HljSgzpP.css">
+    <link rel="stylesheet" crossorigin href="/snaegs-staging/assets/business-Cl6aMCEH.css">
     <link rel="stylesheet" crossorigin href="/snaegs-staging/assets/testerclub-C6rkhVSA.css">
     <link rel="stylesheet" crossorigin href="/snaegs-staging/assets/wege-Biq-cBtr.css">
     <link rel="stylesheet" crossorigin href="/snaegs-staging/assets/seiten-C-UbtW6F.css">
@@ -181,8 +181,17 @@
           </div>
           <figure class="b2b-kl__bild">
             <img class="b2b-kl__box" src="/snaegs-staging/business/held9/box-10.webp" alt="Reward Box von SNÄGS mit nüssje-Produkten" width="1108" height="1204" loading="lazy" decoding="async" />
-            <button type="button" class="b2b-kl__auswertung" data-kl-vorschau data-b2b-blatt="auswertung" aria-label="Beispiel aus dem Premium-Reporting bezahlter Produkttests im Vollbild ansehen"></button>
-            <figcaption class="b2b-kl__unter"><span class="b2b-premium">Premium</span> Reporting bezahlter Produkttests, hier mit Beispieldaten im Vollbild. Produktpartner erhalten ein Pro-Reporting.</figcaption>
+            <!-- 04.12.2026 (Christian, über Chris: „Wir müssen bei dieser Grafik unbedingt noch deutlicher kenntlich machen, dass sie
+                 anklickbar ist und sich dadurch das vollständige Beispiel-Reporting öffnet … einen auffälligen Button mit dem Wording
+                 ‚Jetzt vollständiges Beispiel-Reporting ansehen‘ … dass sich hinter dieser Grafik noch wesentlich mehr verbirgt“):
+                 Knopf direkt auf der Unterkante der Grafik, Violett wie das Etikett „Premium“ (Schwarz bleibt dem Haupt-CTA),
+                 Wortlaut einzeilig gekürzt („Jetzt“ entfällt, am Handy ohne „Beispiel-“); dahinter zwei Blätter als Stapel = mehr
+                 Seiten. Die Grafik selbst bleibt per Maus und Tipp ein Einstieg, für Tastatur und Screenreader zählt der Knopf. -->
+            <div class="b2b-kl__stapel">
+              <button type="button" class="b2b-kl__auswertung" data-kl-vorschau data-b2b-blatt="auswertung" tabindex="-1" aria-label="Vollständiges Beispiel-Reporting im Vollbild ansehen"></button>
+              <button type="button" class="b2b-kl__mehr" data-b2b-blatt="auswertung" aria-haspopup="dialog"><span class="b2b-kl__mehr-lang">Vollständiges Beispiel-Reporting ansehen</span><span class="b2b-kl__mehr-kurz">Vollständiges Reporting ansehen</span><span class="b2b-kl__mehr-zeichen" aria-hidden="true"><span class="b2b-kl__mehr-icon" data-motiv="vollbild" data-faktor="1"></span></span></button>
+            </div>
+            <figcaption class="b2b-kl__unter"><span class="b2b-premium">Premium</span> Reporting bezahlter Produkttests, hier mit Beispieldaten. Produktpartner erhalten ein Pro-Reporting.</figcaption>
           </figure>
         </div>
         <!-- Übergang (Chris 10.11.: „Besser Details und weitere Möglichkeiten … hier siehst du jetzt, wie dieser Pilot läuft
