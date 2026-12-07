@@ -1,0 +1,1 @@
+import{n as e,t}from"./motive-wiki-D3hWoEvS.js";export{t as KATALOG,e as MOTIVE};

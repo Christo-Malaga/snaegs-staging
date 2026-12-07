@@ -1,0 +1,1 @@
+var e=(e,t)=>`${e}:${t}`,t=(e,t)=>`pack:${e}:${t}`;export{t as n,e as t};

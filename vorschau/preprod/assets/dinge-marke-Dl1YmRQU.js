@@ -1,0 +1,1 @@
+import{n as e}from"./dinge-marke-j8EMN19a.js";export{e as WORTMARKE};

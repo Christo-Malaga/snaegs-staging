@@ -1,1 +1,0 @@
-import"./teile-Djl7F_u3.js";import"./zeit-DRP_CRxR.js";import"./schaufenster-3L_L1D2C.js";import"./texte-C5jrx3eh.js";import"./vb-handy-BUA6VFxW.js";function e(e){let t=e?.produkt??{};return t.packshot?{bild:t.packshot}:{motiv:t.motiv??`produktdose`}}export{e as t};
