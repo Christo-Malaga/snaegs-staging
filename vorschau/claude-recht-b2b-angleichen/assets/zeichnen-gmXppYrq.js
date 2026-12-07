@@ -1,1 +1,0 @@
-import{r as e}from"./zeichnen-DI1a6zTx.js";export{e as zeichner};
