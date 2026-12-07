@@ -1,1 +1,0 @@
-var e=`/snaegs-staging/vorschau/claude-klaegs-scroll-sitz/assets/muenz-streifen-BIkpCqlq.webp`;export{e as t};
