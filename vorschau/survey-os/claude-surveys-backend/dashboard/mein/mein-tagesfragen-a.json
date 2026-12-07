@@ -244,7 +244,7 @@
   ],
   "templates": {
     "duell": "1.2.1",
-    "fang": "1.6.0",
+    "fang": "1.7.0",
     "kette": "1.0.1",
     "rad": "1.7.0",
     "runde": "1.2.0"
@@ -318,7 +318,7 @@
         "Die Marke",
         "Zufall"
       ],
-      "anweisung": "Zieh die Nadel auf deine Antwort. Oder tipp an.",
+      "anweisung": "Tipp auf deine Antwort.",
       "sinn": "neugier",
       "kategorie": "produkt",
       "lupe": true,
@@ -594,7 +594,7 @@
         "Beide",
         "Keine"
       ],
-      "anweisung": "Zieh die Nadel auf deine Antwort. Oder tipp an.",
+      "anweisung": "Tipp auf deine Antwort.",
       "sinn": "neugier",
       "kategorie": "produkt",
       "thema": "Kieselfein Handcreme",

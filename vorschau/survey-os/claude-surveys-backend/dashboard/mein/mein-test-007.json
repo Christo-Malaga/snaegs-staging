@@ -499,7 +499,7 @@
     }
   ],
   "templates": {
-    "fang": "1.6.0",
+    "fang": "1.7.0",
     "kette": "1.0.1",
     "ladung": "1.9.1",
     "rad": "1.7.0",
@@ -812,7 +812,7 @@
         "Mit Freunden",
         "Unterwegs"
       ],
-      "anweisung": "Zieh die Nadel auf deine Antwort. Oder tipp an.",
+      "anweisung": "Tipp auf deine Antwort.",
       "sinn": "neugier",
       "kategorie": "produkt",
       "thema": "nüssje Strawberry Cheesecake",
@@ -995,7 +995,7 @@
         "Abends",
         "Unterwegs"
       ],
-      "anweisung": "Zieh die Nadel auf deine Antwort. Oder tipp an.",
+      "anweisung": "Tipp auf deine Antwort.",
       "sinn": "neugier",
       "kategorie": "produkt",
       "thema": "Mondbeere Sprudel Zero",
@@ -1178,7 +1178,7 @@
         "Unterwegs",
         "Nach dem Duschen"
       ],
-      "anweisung": "Zieh die Nadel auf deine Antwort. Oder tipp an.",
+      "anweisung": "Tipp auf deine Antwort.",
       "sinn": "neugier",
       "kategorie": "produkt",
       "thema": "Kieselfein Pfotenbalsam",
@@ -1361,7 +1361,7 @@
         "Mit Freunden",
         "Unterwegs"
       ],
-      "anweisung": "Zieh die Nadel auf deine Antwort. Oder tipp an.",
+      "anweisung": "Tipp auf deine Antwort.",
       "sinn": "neugier",
       "kategorie": "produkt",
       "thema": "nüssje Salted Caramel",
@@ -1544,7 +1544,7 @@
         "Abends",
         "Unterwegs"
       ],
-      "anweisung": "Zieh die Nadel auf deine Antwort. Oder tipp an.",
+      "anweisung": "Tipp auf deine Antwort.",
       "sinn": "neugier",
       "kategorie": "produkt",
       "thema": "Mondbeere Cold Brew Hafer",
@@ -1727,7 +1727,7 @@
         "Unterwegs",
         "Nach dem Duschen"
       ],
-      "anweisung": "Zieh die Nadel auf deine Antwort. Oder tipp an.",
+      "anweisung": "Tipp auf deine Antwort.",
       "sinn": "neugier",
       "kategorie": "produkt",
       "thema": "Kieselfein Probe-Serum",
@@ -1910,7 +1910,7 @@
         "Mit Freunden",
         "Unterwegs"
       ],
-      "anweisung": "Zieh die Nadel auf deine Antwort. Oder tipp an.",
+      "anweisung": "Tipp auf deine Antwort.",
       "sinn": "neugier",
       "kategorie": "produkt",
       "thema": "nüssje Chili Lime",
@@ -2093,7 +2093,7 @@
         "Unterwegs",
         "Nach dem Duschen"
       ],
-      "anweisung": "Zieh die Nadel auf deine Antwort. Oder tipp an.",
+      "anweisung": "Tipp auf deine Antwort.",
       "sinn": "neugier",
       "kategorie": "produkt",
       "thema": "Kieselfein Handcreme",
@@ -2276,7 +2276,7 @@
         "Abends",
         "Unterwegs"
       ],
-      "anweisung": "Zieh die Nadel auf deine Antwort. Oder tipp an.",
+      "anweisung": "Tipp auf deine Antwort.",
       "sinn": "neugier",
       "kategorie": "produkt",
       "thema": "Mondbeere Matcha Latte",
@@ -2459,7 +2459,7 @@
         "Unterwegs",
         "Nach dem Duschen"
       ],
-      "anweisung": "Zieh die Nadel auf deine Antwort. Oder tipp an.",
+      "anweisung": "Tipp auf deine Antwort.",
       "sinn": "neugier",
       "kategorie": "produkt",
       "thema": "Kieselfein Tuchmaske",

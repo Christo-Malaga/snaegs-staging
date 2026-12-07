@@ -23,7 +23,7 @@
   "marken": [],
   "templates": {
     "duell": "1.2.1",
-    "fang": "1.6.0",
+    "fang": "1.7.0",
     "kette": "1.0.1",
     "rad": "1.7.0"
   },
@@ -98,7 +98,7 @@
         "Energy",
         "Keine Angabe"
       ],
-      "anweisung": "Zieh die Nadel auf deine Antwort. Oder tipp an.",
+      "anweisung": "Tipp auf deine Antwort.",
       "sinn": "du",
       "kategorie": "psychografisch",
       "thema": "Getränke",
@@ -289,7 +289,7 @@
         "Jemand kocht für mich",
         "Keine Angabe"
       ],
-      "anweisung": "Zieh die Nadel auf deine Antwort. Oder tipp an.",
+      "anweisung": "Tipp auf deine Antwort.",
       "sinn": "du",
       "kategorie": "psychografisch",
       "thema": "Kochen",
@@ -467,7 +467,7 @@
         "Online",
         "Keine Angabe"
       ],
-      "anweisung": "Zieh die Nadel auf deine Antwort. Oder tipp an.",
+      "anweisung": "Tipp auf deine Antwort.",
       "sinn": "du",
       "kategorie": "psychografisch",
       "thema": "Einkaufsort",
@@ -560,7 +560,7 @@
         "Schlager",
         "Keine Angabe"
       ],
-      "anweisung": "Zieh die Nadel auf deine Antwort. Oder tipp an.",
+      "anweisung": "Tipp auf deine Antwort.",
       "sinn": "du",
       "kategorie": "psychografisch",
       "thema": "Musik",

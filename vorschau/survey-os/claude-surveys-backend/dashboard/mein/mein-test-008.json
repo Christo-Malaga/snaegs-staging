@@ -500,7 +500,7 @@
   ],
   "templates": {
     "duell": "1.2.1",
-    "fang": "1.6.0",
+    "fang": "1.7.0",
     "rad": "1.7.0",
     "runde": "1.2.0"
   },
@@ -807,7 +807,7 @@
         "Eher nicht",
         "Keine Angabe"
       ],
-      "anweisung": "Zieh die Nadel auf deine Antwort. Oder tipp an.",
+      "anweisung": "Tipp auf deine Antwort.",
       "sinn": "neugier",
       "kategorie": "produkt",
       "thema": "nüssje Strawberry Cheesecake",
@@ -989,7 +989,7 @@
         "Eher nicht",
         "Keine Angabe"
       ],
-      "anweisung": "Zieh die Nadel auf deine Antwort. Oder tipp an.",
+      "anweisung": "Tipp auf deine Antwort.",
       "sinn": "neugier",
       "kategorie": "produkt",
       "thema": "Mondbeere Sprudel Zero",
@@ -1171,7 +1171,7 @@
         "Eher nicht",
         "Keine Angabe"
       ],
-      "anweisung": "Zieh die Nadel auf deine Antwort. Oder tipp an.",
+      "anweisung": "Tipp auf deine Antwort.",
       "sinn": "neugier",
       "kategorie": "produkt",
       "thema": "Kieselfein Pfotenbalsam",
@@ -1353,7 +1353,7 @@
         "Eher nicht",
         "Keine Angabe"
       ],
-      "anweisung": "Zieh die Nadel auf deine Antwort. Oder tipp an.",
+      "anweisung": "Tipp auf deine Antwort.",
       "sinn": "neugier",
       "kategorie": "produkt",
       "thema": "nüssje Salted Caramel",
@@ -1535,7 +1535,7 @@
         "Eher nicht",
         "Keine Angabe"
       ],
-      "anweisung": "Zieh die Nadel auf deine Antwort. Oder tipp an.",
+      "anweisung": "Tipp auf deine Antwort.",
       "sinn": "neugier",
       "kategorie": "produkt",
       "thema": "Mondbeere Cold Brew Hafer",
@@ -1717,7 +1717,7 @@
         "Eher nicht",
         "Keine Angabe"
       ],
-      "anweisung": "Zieh die Nadel auf deine Antwort. Oder tipp an.",
+      "anweisung": "Tipp auf deine Antwort.",
       "sinn": "neugier",
       "kategorie": "produkt",
       "thema": "Kieselfein Probe-Serum",
@@ -1899,7 +1899,7 @@
         "Eher nicht",
         "Keine Angabe"
       ],
-      "anweisung": "Zieh die Nadel auf deine Antwort. Oder tipp an.",
+      "anweisung": "Tipp auf deine Antwort.",
       "sinn": "neugier",
       "kategorie": "produkt",
       "thema": "nüssje Chili Lime",
@@ -2081,7 +2081,7 @@
         "Eher nicht",
         "Keine Angabe"
       ],
-      "anweisung": "Zieh die Nadel auf deine Antwort. Oder tipp an.",
+      "anweisung": "Tipp auf deine Antwort.",
       "sinn": "neugier",
       "kategorie": "produkt",
       "thema": "Kieselfein Handcreme",
@@ -2263,7 +2263,7 @@
         "Eher nicht",
         "Keine Angabe"
       ],
-      "anweisung": "Zieh die Nadel auf deine Antwort. Oder tipp an.",
+      "anweisung": "Tipp auf deine Antwort.",
       "sinn": "neugier",
       "kategorie": "produkt",
       "thema": "Mondbeere Matcha Latte",
@@ -2445,7 +2445,7 @@
         "Eher nicht",
         "Keine Angabe"
       ],
-      "anweisung": "Zieh die Nadel auf deine Antwort. Oder tipp an.",
+      "anweisung": "Tipp auf deine Antwort.",
       "sinn": "neugier",
       "kategorie": "produkt",
       "thema": "Kieselfein Tuchmaske",

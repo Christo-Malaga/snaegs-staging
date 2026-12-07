@@ -1,10 +1,10 @@
 {
- "erzeugt": "2026-12-07T13:05:02.048Z",
+ "erzeugt": "2026-12-07T13:12:26.536Z",
  "stand": {
   "branch": "claude/surveys-backend",
-  "commit": "678e4fe",
-  "datum": "07.12.2026 13:04",
-  "betreff": "Karte 0.3.0, Kurve 0.1.1, G42 Aktualität"
+  "commit": "72c52d5",
+  "datum": "07.12.2026 13:12",
+  "betreff": "Nadel: Tippen statt Ziehen; Weiter klebt unten (m04)"
  },
  "uebergabe": "Übergabe (Stand 07.12.2026, spät: Abschluss-Block G38 neu, fünf Blöcke mit Stop-Hook; Branch claude/surveys-backend, nicht in main)",
  "surveys": [
@@ -332,7 +332,7 @@
    "fragen": 12,
    "templates": [
     "duell 1.2.1",
-    "fang 1.6.0",
+    "fang 1.7.0",
     "kette 1.0.1",
     "rad 1.7.0"
    ],
@@ -391,7 +391,7 @@
    "fragen": 11,
    "templates": [
     "duell 1.2.1",
-    "fang 1.6.0",
+    "fang 1.7.0",
     "kette 1.0.1",
     "rad 1.7.0",
     "runde 1.2.0"
@@ -413,7 +413,7 @@
    "fragen": 7,
    "templates": [
     "duell 1.2.1",
-    "fang 1.6.0",
+    "fang 1.7.0",
     "kette 1.0.1",
     "rad 1.7.0",
     "runde 1.2.0"
@@ -434,7 +434,7 @@
    "art": "etappe",
    "fragen": 30,
    "templates": [
-    "fang 1.6.0",
+    "fang 1.7.0",
     "kette 1.0.1",
     "runde 1.2.0"
    ],
@@ -452,7 +452,7 @@
    "art": "etappe",
    "fragen": 50,
    "templates": [
-    "fang 1.6.0",
+    "fang 1.7.0",
     "kette 1.0.1",
     "ladung 1.9.1",
     "rad 1.7.0",
@@ -473,7 +473,7 @@
    "fragen": 50,
    "templates": [
     "duell 1.2.1",
-    "fang 1.6.0",
+    "fang 1.7.0",
     "rad 1.7.0",
     "runde 1.2.0"
    ],
@@ -510,7 +510,7 @@
   {
    "id": "fang",
    "titel": "Nadel",
-   "version": "1.6.0",
+   "version": "1.7.0",
    "frageart": "Mechanik · choice",
    "status": "frei für den Generator"
   },
@@ -1259,8 +1259,8 @@
   "feedback": {
    "gesamt": 69,
    "offen": 0,
-   "inArbeit": 17,
-   "verarbeitet": 52,
+   "inArbeit": 15,
+   "verarbeitet": 54,
    "liste": [
     {
      "datei": "2026-11-19-auftrag-survey-content-os.md",
@@ -1720,8 +1720,8 @@
     {
      "datei": "2026-12-07-nadel-instruktion.md",
      "titel": "Feedback Chris 07.12.2026 spät: Falsche Instruktion bei der Nadel (Kaufabsicht)",
-     "status": "in Arbeit",
-     "zustand": "in Arbeit",
+     "status": "verarbeitet",
+     "zustand": "verarbeitet",
      "tage": 0
     },
     {
@@ -1741,8 +1741,8 @@
     {
      "datei": "2026-12-07-zuordnen-bestaetigung.md",
      "titel": "Feedback Chris 07.12.2026 spät: Keine Bestätigung beim Zuordnen",
-     "status": "in Arbeit",
-     "zustand": "in Arbeit",
+     "status": "verarbeitet",
+     "zustand": "verarbeitet",
      "tage": 0
     }
    ]
@@ -1757,7 +1757,7 @@
    "prinzipien": 23,
    "fassung": "0",
    "entscheidungen": 43,
-   "aenderungen": 406
+   "aenderungen": 408
   }
  },
  "tickets": [
@@ -3229,9 +3229,9 @@
    "id": "F-1207-nadel-instruktio",
    "typ": "Feedback",
    "titel": "Feedback Chris 07.12.2026 spät: Falsche Instruktion bei der Nadel (Kaufabsicht)",
-   "text": "Wörtlich: > falsche instruktion!!! hier soll ich \"etwas wischen\"? herunterziehen?? Checke den tutorial ansatz und hitergrund; wirkt falsch! (Bild: Mondbeere Cold Brew Hafer, „Zieh die Nadel auf deine Antwort. Oder tipp an.“) Folge: Offen: Anweisung und Zeigehilfe der Nadel prüfen und an die Geste anpassen.",
-   "zustand": "offen",
-   "status": "in Arbeit",
+   "text": "Wörtlich: > falsche instruktion!!! hier soll ich \"etwas wischen\"? herunterziehen?? Checke den tutorial ansatz und hitergrund; wirkt falsch! (Bild: Mondbeere Cold Brew Hafer, „Zieh die Nadel auf deine Antwort. Oder tipp an.“) Folge: fang 1.7.0: Anweisung „Tipp auf deine Antwort.“ (vorher „Zieh die Nadel …“: die Zeigehilfe las „Zieh“ und zeigte einen Zug von der Nadel nach unten). Zeigehilfe zeigt jetzt Tippen auf erste und letzte Antwort; Ziehen geht weiter, wird nicht gelehrt. Generator und Eingang (Alter) nachgezogen.",
+   "zustand": "geschlossen",
+   "status": "verarbeitet",
    "seit": "2026-12-07",
    "alterTage": 0,
    "quelle": "gehirn/mittel/feedback/2026-12-07-nadel-instruktion.md",
@@ -3265,9 +3265,9 @@
    "id": "F-1207-zuordnen-bestaet",
    "typ": "Feedback",
    "titel": "Feedback Chris 07.12.2026 spät: Keine Bestätigung beim Zuordnen",
-   "text": "Wörtlich: > KEINE BESTÄTIGUNG??? BUG!!! SEHR WICHTIG · SCrollproblem? (Bild: m04, alle Marken auf dem Blatt, „Dann reiß es ab.“, kein Knopf) Folge: Bild zeigt den alten Stand (Abreißen). Im aktuellen Stand gibt es den schwarzen Knopf (Abschluss 1.0.0); offen: liegt er bei 390 × 844 im Bild oder unter dem Rand.",
-   "zustand": "offen",
-   "status": "in Arbeit",
+   "text": "Wörtlich: > KEINE BESTÄTIGUNG??? BUG!!! SEHR WICHTIG · SCrollproblem? (Bild: m04, alle Marken auf dem Blatt, „Dann reiß es ab.“, kein Knopf) Folge: Befund: Mit vollem Blatt lag der Knopf bei 390 × 844 unter dem Rand (Titel sieben Zeilen). Abschluss 1.0.1: Knopf klebt unten (sticky), Antwortfläche rollt; leeres Blatt kompakter (zuordnen.css). Geprüft: acht Marken auf dem Blatt, Weiter bei y 768 bis 824 im Bild.",
+   "zustand": "geschlossen",
+   "status": "verarbeitet",
    "seit": "2026-12-07",
    "alterTage": 0,
    "quelle": "gehirn/mittel/feedback/2026-12-07-zuordnen-bestaetigung.md",
@@ -4122,7 +4122,7 @@
    "status": "offen bei Chris",
    "seit": null,
    "alterTage": null,
-   "quelle": "gehirn/kurz/uebergabe.md:46",
+   "quelle": "gehirn/kurz/uebergabe.md:45",
    "naechster": "Chris entscheidet"
   }
  ],
@@ -4996,7 +4996,7 @@
    "datei": "2026-12-07-zuordnen-bestaetigung.md",
    "datum": "07.12.2026",
    "titel": "Feedback Chris 07.12.2026 spät: Keine Bestätigung beim Zuordnen",
-   "status": "in Arbeit"
+   "status": "verarbeitet"
   },
   {
    "datei": "2026-12-07-testerkarten-statt-coins.md",
@@ -5014,7 +5014,7 @@
    "datei": "2026-12-07-nadel-instruktion.md",
    "datum": "07.12.2026",
    "titel": "Feedback Chris 07.12.2026 spät: Falsche Instruktion bei der Nadel (Kaufabsicht)",
-   "status": "in Arbeit"
+   "status": "verarbeitet"
   },
   {
    "datei": "2026-12-07-minigames.md",

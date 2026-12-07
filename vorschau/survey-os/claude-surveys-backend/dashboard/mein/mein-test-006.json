@@ -499,7 +499,7 @@
     }
   ],
   "templates": {
-    "fang": "1.6.0",
+    "fang": "1.7.0",
     "kette": "1.0.1",
     "runde": "1.2.0"
   },
@@ -707,7 +707,7 @@
         "Am Wochenende",
         "Keine Angabe"
       ],
-      "anweisung": "Zieh die Nadel auf deine Antwort. Oder tipp an.",
+      "anweisung": "Tipp auf deine Antwort.",
       "sinn": "neugier",
       "kategorie": "produkt",
       "thema": "nüssje Strawberry Cheesecake",
@@ -815,7 +815,7 @@
         "Am Wochenende",
         "Keine Angabe"
       ],
-      "anweisung": "Zieh die Nadel auf deine Antwort. Oder tipp an.",
+      "anweisung": "Tipp auf deine Antwort.",
       "sinn": "neugier",
       "kategorie": "produkt",
       "thema": "Mondbeere Sprudel Zero",
@@ -923,7 +923,7 @@
         "Am Wochenende",
         "Keine Angabe"
       ],
-      "anweisung": "Zieh die Nadel auf deine Antwort. Oder tipp an.",
+      "anweisung": "Tipp auf deine Antwort.",
       "sinn": "neugier",
       "kategorie": "produkt",
       "thema": "Kieselfein Pfotenbalsam",
@@ -1031,7 +1031,7 @@
         "Am Wochenende",
         "Keine Angabe"
       ],
-      "anweisung": "Zieh die Nadel auf deine Antwort. Oder tipp an.",
+      "anweisung": "Tipp auf deine Antwort.",
       "sinn": "neugier",
       "kategorie": "produkt",
       "thema": "nüssje Salted Caramel",
@@ -1139,7 +1139,7 @@
         "Am Wochenende",
         "Keine Angabe"
       ],
-      "anweisung": "Zieh die Nadel auf deine Antwort. Oder tipp an.",
+      "anweisung": "Tipp auf deine Antwort.",
       "sinn": "neugier",
       "kategorie": "produkt",
       "thema": "Mondbeere Cold Brew Hafer",
@@ -1247,7 +1247,7 @@
         "Am Wochenende",
         "Keine Angabe"
       ],
-      "anweisung": "Zieh die Nadel auf deine Antwort. Oder tipp an.",
+      "anweisung": "Tipp auf deine Antwort.",
       "sinn": "neugier",
       "kategorie": "produkt",
       "thema": "Kieselfein Probe-Serum",
@@ -1355,7 +1355,7 @@
         "Am Wochenende",
         "Keine Angabe"
       ],
-      "anweisung": "Zieh die Nadel auf deine Antwort. Oder tipp an.",
+      "anweisung": "Tipp auf deine Antwort.",
       "sinn": "neugier",
       "kategorie": "produkt",
       "thema": "nüssje Chili Lime",
@@ -1463,7 +1463,7 @@
         "Am Wochenende",
         "Keine Angabe"
       ],
-      "anweisung": "Zieh die Nadel auf deine Antwort. Oder tipp an.",
+      "anweisung": "Tipp auf deine Antwort.",
       "sinn": "neugier",
       "kategorie": "produkt",
       "thema": "Kieselfein Handcreme",
@@ -1571,7 +1571,7 @@
         "Am Wochenende",
         "Keine Angabe"
       ],
-      "anweisung": "Zieh die Nadel auf deine Antwort. Oder tipp an.",
+      "anweisung": "Tipp auf deine Antwort.",
       "sinn": "neugier",
       "kategorie": "produkt",
       "thema": "Mondbeere Matcha Latte",
@@ -1679,7 +1679,7 @@
         "Am Wochenende",
         "Keine Angabe"
       ],
-      "anweisung": "Zieh die Nadel auf deine Antwort. Oder tipp an.",
+      "anweisung": "Tipp auf deine Antwort.",
       "sinn": "neugier",
       "kategorie": "produkt",
       "thema": "Kieselfein Tuchmaske",
