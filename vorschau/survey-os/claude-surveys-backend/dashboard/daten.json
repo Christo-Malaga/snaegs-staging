@@ -1,10 +1,10 @@
 {
- "erzeugt": "2026-12-07T10:02:45.811Z",
+ "erzeugt": "2026-12-07T10:51:59.016Z",
  "stand": {
   "branch": "claude/surveys-backend",
-  "commit": "83e4e8c",
-  "datum": "07.12.2026 10:02",
-  "betreff": "Vorschau: --trotz-rot nur auf Chris' Wort (07.12.)"
+  "commit": "98ed711",
+  "datum": "07.12.2026 10:51",
+  "betreff": "Zeigehilfe vor jeder Frage, Vibration überall, Testerkarten statt Münzen im Produkttest"
  },
  "uebergabe": "Übergabe (Stand 05.12.2026, 13:40 UTC: Runde 9b läuft; Branch claude/surveys-backend c434509, nicht in main)",
  "surveys": [
@@ -1257,9 +1257,9 @@
   "naechster": "Lücke schließen, auf die ein Fragebogen wartet: anker-gattung-zucker (regie-fuellstand-fragebogen:f5)",
   "haengt": [],
   "feedback": {
-   "gesamt": 55,
+   "gesamt": 57,
    "offen": 0,
-   "inArbeit": 15,
+   "inArbeit": 17,
    "verarbeitet": 40,
    "liste": [
     {
@@ -1646,6 +1646,20 @@
      "status": "in Arbeit",
      "zustand": "in Arbeit",
      "tage": 2
+    },
+    {
+     "datei": "2026-12-07-bedienung-haptik.md",
+     "titel": "Feedback 07.12.2026: Bedienung zeigen, Vibration überall",
+     "status": "in Arbeit",
+     "zustand": "in Arbeit",
+     "tage": 0
+    },
+    {
+     "datei": "2026-12-07-testerkarten-statt-coins.md",
+     "titel": "Feedback 07.12.2026: Im Produkttest Testerkarten statt Coins",
+     "status": "in Arbeit",
+     "zustand": "in Arbeit",
+     "tage": 0
     }
    ]
   },
@@ -1659,7 +1673,7 @@
    "prinzipien": 23,
    "fassung": "0",
    "entscheidungen": 42,
-   "aenderungen": 395
+   "aenderungen": 397
   }
  },
  "tickets": [
@@ -3005,6 +3019,30 @@
    "seit": "2026-12-05",
    "alterTage": 2,
    "quelle": "gehirn/mittel/feedback/2026-12-05-feintuning-kosten.md",
+   "naechster": ""
+  },
+  {
+   "id": "F-1207-bedienung-haptik",
+   "typ": "Feedback",
+   "titel": "Feedback 07.12.2026: Bedienung zeigen, Vibration überall",
+   "text": "Chris, 07.12.2026, nach der Vorschau 83e4e8c, wörtlich: > Was gut ist: Kreative gestaltung der Fragenoptik. > > Was absolut SCHEISSE IST: > 1. KEINE SCHEISS SAU WEISS WIE MAN DAMIT UMGEHT!!! > 2. KEINE virbationshaptik!!!!!!!!!! MUSS ÜBERALL DRIN SEIN!!!!! > > Zu punkt 1: Wir versuchen das erstmal einfach und smart zu lösen. KLÄGS wird vor jeder Frage einmal KURZ die Haptik zeigen. > DIREKT - minimal lazy (so dass wir keine lazy load effekte haben, durch seite laden beim user) -> ALSO SOBALD es sichtbar ist für > den USer. KÄGS INTERAGIERT und ein TUUTORIAL ARTIGER OVERLAY zeigt dazu an in …",
+   "zustand": "offen",
+   "status": "in Arbeit",
+   "seit": "2026-12-07",
+   "alterTage": 0,
+   "quelle": "gehirn/mittel/feedback/2026-12-07-bedienung-haptik.md",
+   "naechster": ""
+  },
+  {
+   "id": "F-1207-testerkarten-sta",
+   "typ": "Feedback",
+   "titel": "Feedback 07.12.2026: Im Produkttest Testerkarten statt Coins",
+   "text": "Chris, 07.12.2026, mit Bildschirmfoto (Kopf eines Produkttests: Münzstapel im Kopf, „1 von 4“, „Noch sieben bis zur Testerkarte“), wörtlich: > Wichtige Übergeordnete FE änderung: > > Die SURVEYS IM PRODUKTTEST!!! Geben keine Punkte (Snägs Coins). Sondern TESTERKARTEN. DAS ist unsere Währung. HIERFÜR sind > ja Reward Animations und Progress motivation (domain und endorphin effekte nach Fragen) gedacht. > > Versuche diesen \"COIN FLIPPT IN DEN HEADER\" für dei Produkttest äquivalent zu lösen. Testerkarten zeigen; Zwischensteps mti > spekkatulären reward animation (Karte geholt), etc. > > …",
+   "zustand": "offen",
+   "status": "in Arbeit",
+   "seit": "2026-12-07",
+   "alterTage": 0,
+   "quelle": "gehirn/mittel/feedback/2026-12-07-testerkarten-statt-coins.md",
    "naechster": ""
   },
   {
@@ -4673,6 +4711,18 @@
   }
  ],
  "feedback": [
+  {
+   "datei": "2026-12-07-testerkarten-statt-coins.md",
+   "datum": "07.12.2026",
+   "titel": "Feedback 07.12.2026: Im Produkttest Testerkarten statt Coins",
+   "status": "in Arbeit"
+  },
+  {
+   "datei": "2026-12-07-bedienung-haptik.md",
+   "datum": "07.12.2026",
+   "titel": "Feedback 07.12.2026: Bedienung zeigen, Vibration überall",
+   "status": "in Arbeit"
+  },
   {
    "datei": "2026-12-05-feintuning-kosten.md",
    "datum": "05.12.2026",
