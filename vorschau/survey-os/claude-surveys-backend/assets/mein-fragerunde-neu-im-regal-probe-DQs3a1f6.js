@@ -1,1 +1,0 @@
-import{a as e,d as t,f as n,h as r,i,l as a,m as o,n as s,o as c,p as l,r as u,s as d,t as f,u as p}from"./mein-fragerunde-neu-im-regal-probe-Ccdlxt1q.js";export{f as auftrag,d as default,s as erzeugt,u as fragen,i as id,e as marken,c as mein,a as produkte,p as saetze,t as schema,n as status,l as templates,o as titel,r as traeger};

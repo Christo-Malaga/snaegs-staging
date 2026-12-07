@@ -1,13 +1,14 @@
 {
-  "schema": "1.36.0",
+  "schema": "1.38.0",
   "id": "mein-profil",
   "titel": "Dein Profil (Mein SNÄGS)",
   "traeger": "mein",
   "status": "entwurf",
   "erzeugt": {
-    "von": "generator 0.40.0",
+    "von": "generator 0.42.0",
     "aus": "eingang/mein-profil/fragebogen.json",
-    "eingang": "2026-11-27"
+    "eingang": "2026-11-27",
+    "feldjahr": 2026
   },
   "auftrag": {
     "kunde": "SNÄGS",

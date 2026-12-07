@@ -1,13 +1,14 @@
 {
-  "schema": "1.36.0",
+  "schema": "1.38.0",
   "id": "mein-brandgame-allgemein",
   "titel": "Markenfragen vor dem Brand Game, allgemein (Mein SNÄGS, games/fragen.js allgemein)",
   "traeger": "mein",
   "status": "entwurf",
   "erzeugt": {
-    "von": "generator 0.40.0",
+    "von": "generator 0.42.0",
     "aus": "eingang/mein-brandgame-allgemein/fragebogen.json",
-    "eingang": "2026-12-04"
+    "eingang": "2026-12-04",
+    "feldjahr": 2026
   },
   "auftrag": {
     "kunde": "SNÄGS",
@@ -197,13 +198,14 @@
         "wort": "Mondbeere",
         "bezug": "marke",
         "motiv": null,
-        "farbe": "cyan",
+        "farbe": "logo",
         "quelle": "marke",
         "asset": {
           "art": "logo",
           "produkt": "mondbeere-sprudel-zero"
         },
-        "grund": "Die Frage gilt der Marke im Titel („Mondbeere“); ihr Logo aus den Produktdaten steht zwischen Titel und Antworten (E32, G31: Marke = Logo)."
+        "grund": "Die Frage gilt der Marke im Titel („Mondbeere“); ihr Logo aus den Produktdaten steht zwischen Titel und Antworten (E32, G31: Marke = Logo).",
+        "hex": "#2d1b45"
       }
     },
     {
@@ -231,13 +233,14 @@
         "wort": "Mondbeere",
         "bezug": "marke",
         "motiv": null,
-        "farbe": "cyan",
+        "farbe": "logo",
         "quelle": "marke",
         "asset": {
           "art": "logo",
           "produkt": "mondbeere-sprudel-zero"
         },
-        "grund": "Die Frage gilt der Marke im Titel („Mondbeere“); ihr Logo aus den Produktdaten steht zwischen Titel und Antworten (E32, G31: Marke = Logo)."
+        "grund": "Die Frage gilt der Marke im Titel („Mondbeere“); ihr Logo aus den Produktdaten steht zwischen Titel und Antworten (E32, G31: Marke = Logo).",
+        "hex": "#2d1b45"
       }
     },
     {
@@ -264,13 +267,14 @@
         "wort": "Kieselfein",
         "bezug": "marke",
         "motiv": null,
-        "farbe": "cyan",
+        "farbe": "logo",
         "quelle": "marke",
         "asset": {
           "art": "logo",
           "produkt": "kieselfein-handcreme"
         },
-        "grund": "Die Frage gilt der Marke im Titel („Kieselfein“); ihr Logo aus den Produktdaten steht zwischen Titel und Antworten (E32, G31: Marke = Logo)."
+        "grund": "Die Frage gilt der Marke im Titel („Kieselfein“); ihr Logo aus den Produktdaten steht zwischen Titel und Antworten (E32, G31: Marke = Logo).",
+        "hex": "#2f3d3a"
       }
     },
     {
@@ -298,13 +302,14 @@
         "wort": "Kieselfein",
         "bezug": "marke",
         "motiv": null,
-        "farbe": "cyan",
+        "farbe": "logo",
         "quelle": "marke",
         "asset": {
           "art": "logo",
           "produkt": "kieselfein-handcreme"
         },
-        "grund": "Die Frage gilt der Marke im Titel („Kieselfein“); ihr Logo aus den Produktdaten steht zwischen Titel und Antworten (E32, G31: Marke = Logo)."
+        "grund": "Die Frage gilt der Marke im Titel („Kieselfein“); ihr Logo aus den Produktdaten steht zwischen Titel und Antworten (E32, G31: Marke = Logo).",
+        "hex": "#2f3d3a"
       }
     }
   ],

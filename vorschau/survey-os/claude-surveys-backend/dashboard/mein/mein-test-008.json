@@ -1,13 +1,14 @@
 {
-  "schema": "1.36.0",
+  "schema": "1.38.0",
   "id": "mein-test-008",
   "titel": "Test-Etappe Meinung (Mein SNÄGS, bsp-sur-008)",
   "traeger": "mein",
   "status": "entwurf",
   "erzeugt": {
-    "von": "generator 0.40.0",
+    "von": "generator 0.42.0",
     "aus": "eingang/mein-test-008/fragebogen.json",
-    "eingang": "2026-12-04"
+    "eingang": "2026-12-04",
+    "feldjahr": 2026
   },
   "auftrag": {
     "kunde": "SNÄGS",

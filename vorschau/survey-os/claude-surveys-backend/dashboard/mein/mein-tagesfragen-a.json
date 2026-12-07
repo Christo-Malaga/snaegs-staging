@@ -1,13 +1,14 @@
 {
-  "schema": "1.36.0",
+  "schema": "1.38.0",
   "id": "mein-tagesfragen-a",
   "titel": "Tagesfragen, Satz A (Mein SNÄGS)",
   "traeger": "mein",
   "status": "entwurf",
   "erzeugt": {
-    "von": "generator 0.40.0",
+    "von": "generator 0.42.0",
     "aus": "eingang/mein-tagesfragen-a/fragebogen.json",
-    "eingang": "2026-12-04"
+    "eingang": "2026-12-04",
+    "feldjahr": 2026
   },
   "auftrag": {
     "kunde": "SNÄGS",

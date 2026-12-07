@@ -1,13 +1,14 @@
 {
-  "schema": "1.36.0",
+  "schema": "1.38.0",
   "id": "mein-tagesfragen-b",
   "titel": "Tagesfragen zu nüssje, Satz B (Mein SNÄGS)",
   "traeger": "mein",
   "status": "entwurf",
   "erzeugt": {
-    "von": "generator 0.40.0",
+    "von": "generator 0.42.0",
     "aus": "eingang/mein-tagesfragen-b/fragebogen.json",
-    "eingang": "2026-12-04"
+    "eingang": "2026-12-04",
+    "feldjahr": 2026
   },
   "auftrag": {
     "kunde": "SNÄGS",
@@ -238,13 +239,14 @@
         "wort": "nüssje",
         "bezug": "marke",
         "motiv": null,
-        "farbe": "cyan",
+        "farbe": "logo",
         "quelle": "fragebogen",
         "asset": {
           "art": "logo",
           "produkt": "nuessje-salted-caramel"
         },
-        "grund": "Die Frage gilt der Marke im Titel („nüssje“); ihr Logo aus den Produktdaten steht zwischen Titel und Antworten (E32, G31: Marke = Logo)."
+        "grund": "Die Frage gilt der Marke im Titel („nüssje“); ihr Logo aus den Produktdaten steht zwischen Titel und Antworten (E32, G31: Marke = Logo).",
+        "hex": "#d80a17"
       }
     },
     {
@@ -312,13 +314,14 @@
         "wort": "nüssje",
         "bezug": "marke",
         "motiv": null,
-        "farbe": "cyan",
+        "farbe": "logo",
         "quelle": "fragebogen",
         "asset": {
           "art": "logo",
           "produkt": "nuessje-salted-caramel"
         },
-        "grund": "Die Frage gilt der Marke im Titel („nüssje“); ihr Logo aus den Produktdaten steht zwischen Titel und Antworten (E32, G31: Marke = Logo)."
+        "grund": "Die Frage gilt der Marke im Titel („nüssje“); ihr Logo aus den Produktdaten steht zwischen Titel und Antworten (E32, G31: Marke = Logo).",
+        "hex": "#d80a17"
       }
     },
     {
@@ -378,13 +381,14 @@
         "wort": "nüssje",
         "bezug": "marke",
         "motiv": null,
-        "farbe": "cyan",
+        "farbe": "logo",
         "quelle": "fragebogen",
         "asset": {
           "art": "logo",
           "produkt": "nuessje-chili-lime"
         },
-        "grund": "Die Frage gilt der Marke im Titel („nüssje“); ihr Logo aus den Produktdaten steht zwischen Titel und Antworten (E32, G31: Marke = Logo)."
+        "grund": "Die Frage gilt der Marke im Titel („nüssje“); ihr Logo aus den Produktdaten steht zwischen Titel und Antworten (E32, G31: Marke = Logo).",
+        "hex": "#d80a17"
       }
     },
     {
@@ -413,13 +417,14 @@
         "wort": "nüssje",
         "bezug": "marke",
         "motiv": null,
-        "farbe": "cyan",
+        "farbe": "logo",
         "quelle": "fragebogen",
         "asset": {
           "art": "logo",
           "produkt": "nuessje-chili-lime"
         },
-        "grund": "Die Frage gilt der Marke im Titel („nüssje“); ihr Logo aus den Produktdaten steht zwischen Titel und Antworten (E32, G31: Marke = Logo)."
+        "grund": "Die Frage gilt der Marke im Titel („nüssje“); ihr Logo aus den Produktdaten steht zwischen Titel und Antworten (E32, G31: Marke = Logo).",
+        "hex": "#d80a17"
       }
     }
   ],

@@ -1,13 +1,14 @@
 {
-  "schema": "1.36.0",
+  "schema": "1.38.0",
   "id": "mein-brandgame-spruedje",
   "titel": "Markenfragen vor dem sprüdje Brand Game (Mein SNÄGS, games/fragen.js)",
   "traeger": "mein",
   "status": "entwurf",
   "erzeugt": {
-    "von": "generator 0.40.0",
+    "von": "generator 0.42.0",
     "aus": "eingang/mein-brandgame-spruedje/fragebogen.json",
-    "eingang": "2026-12-04"
+    "eingang": "2026-12-04",
+    "feldjahr": 2026
   },
   "auftrag": {
     "kunde": "SNÄGS",
@@ -123,13 +124,14 @@
         "wort": "sprüdje",
         "bezug": "marke",
         "motiv": null,
-        "farbe": "cyan",
+        "farbe": "logo",
         "quelle": "marke",
         "asset": {
           "art": "logo",
           "produkt": "spruedje-zitrone-minze"
         },
-        "grund": "Die Frage gilt der Marke im Titel („sprüdje“); ihr Logo aus den Produktdaten steht zwischen Titel und Antworten (E32, G31: Marke = Logo)."
+        "grund": "Die Frage gilt der Marke im Titel („sprüdje“); ihr Logo aus den Produktdaten steht zwischen Titel und Antworten (E32, G31: Marke = Logo).",
+        "hex": "#0a8a8f"
       }
     },
     {
