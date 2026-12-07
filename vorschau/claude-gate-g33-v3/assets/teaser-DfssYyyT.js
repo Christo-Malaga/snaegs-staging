@@ -1,0 +1,1 @@
+import{t as e}from"./teaser-gNiqsLD9.js";export{e as mountTeaser};
