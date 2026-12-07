@@ -1,0 +1,1 @@
+import{n as e,t}from"./regal-CZ2muDDU.js";export{t as default,e as zeigeRegal};
