@@ -1,0 +1,1 @@
+var e,t=new Promise(t=>e=t),n=null;function r(t){n=t,e(n)}var i=e=>(...r)=>n?Promise.resolve(n[e]?.(...r)):t.then(t=>t[e]?.(...r)),a=i(`handlung`),o=i(`detailsAuf`),s=(...e)=>n?n.detailsMalen?.(...e):t.then(t=>t.detailsMalen?.(...e));export{a as i,s as n,r,o as t};

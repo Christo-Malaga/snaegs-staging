@@ -1,0 +1,1 @@
+var e=`/snaegs-staging/vorschau/preprod/assets/box-testerclub-handy-B-lLlID4.webp`;export{e as t};

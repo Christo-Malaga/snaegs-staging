@@ -1,0 +1,1 @@
+var e=`/snaegs-staging/vorschau/preprod/assets/arena-spielhandy-B0bd9y21.webp`;export{e as t};

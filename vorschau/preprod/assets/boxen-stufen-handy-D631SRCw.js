@@ -1,0 +1,1 @@
+var e=`/snaegs-staging/vorschau/preprod/assets/boxen-stufen-handy-PZlJI1rc.webp`;export{e as t};

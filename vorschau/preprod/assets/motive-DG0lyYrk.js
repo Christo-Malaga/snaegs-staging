@@ -1,0 +1,1 @@
+import{t as e}from"./motive-CssBVY70.js";export{e as KATALOG};

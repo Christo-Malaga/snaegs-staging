@@ -1,0 +1,1 @@
+var e=null;function t(t){t?.api&&(e=t)}function n(){if(e)return e;let t=typeof window<`u`?window.__mein:null;return t?.api?{api:t.api,regeln:t.regeln??{},navigiere:t.navigiere,konto:{buche:t.buche},motiv:()=>{},klaegs:{}}:null}export{t as n,n as t};
