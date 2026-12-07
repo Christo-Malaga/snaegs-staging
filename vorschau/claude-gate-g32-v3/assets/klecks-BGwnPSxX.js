@@ -1,0 +1,1 @@
+import{t as e}from"./klecks-B-2_kcvw.js";export{e as Klecks};
