@@ -1,0 +1,1 @@
+import{c as e}from"./zeit-DpwtZl4T.js";var t={rot:`Rote Karte`,inaktiv:`Warteliste`};function n(n){return!n||!String(n.grund??``).startsWith(`sperre-`)||n.grund===`sperre-nummer`?null:[n.grund===`sperre-inaktiv`?t.inaktiv:t.rot,n.wieder?e(n.wieder,{zustand:2}):``].filter(Boolean).join(` · `)}export{n,t};

@@ -1,0 +1,1 @@
+import{n as e,t}from"./motive-brand-BDTFk377.js";export{t as KATALOG,e as MOTIVE};

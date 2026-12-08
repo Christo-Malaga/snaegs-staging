@@ -1,0 +1,1 @@
+import{r as e}from"./Teile-C9E5-JIX.js";export{e as STRICH};

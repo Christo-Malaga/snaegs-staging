@@ -1,1 +1,0 @@
-import{n as e,t}from"./regal-DWHhpV_2.js";export{t as default,e as zeigeRegal};

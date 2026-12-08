@@ -1,0 +1,1 @@
+import{t as e}from"./motive-Dreg2IZb.js";export{e as KATALOG};

@@ -1,1 +1,0 @@
-import{t as e}from"./motive-HK8Xg50P.js";export{e as KATALOG};
