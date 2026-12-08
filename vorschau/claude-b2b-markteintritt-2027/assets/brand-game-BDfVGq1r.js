@@ -6,7 +6,6 @@ import{t as e}from"./preload-helper-BG9yTC1n.js";var t={sampling:{label:`Kostenl
     <div class="bgs-korr__marke">
       <img class="bgs-korr__logo" src="${H(r.src)}" width="${r.w}" height="${r.h}" alt="${J(r.alt)}" loading="lazy" decoding="async" />
       <img class="bgs-korr__dose" src="${H(i.src)}" width="${i.w}" height="${i.h}" alt="${J(i.alt)}" loading="lazy" decoding="async" />
-      <!-- 08.12.2026 (Chris: „Farben Color Code -> DUMM. RAUS!!“): keine Liste der Markenfarben mehr; die Farben stecken im Game -->
     </div>
     <span class="bgs-pfeil bgs-korr__pfeil" data-bgs-pfeil aria-hidden="true"></span>
     <div class="bgs-korr__game">
