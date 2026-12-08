@@ -1,0 +1,1 @@
+import{n as e}from"./dinge-marke-Ksp3aGO3.js";export{e as WORTMARKE};
