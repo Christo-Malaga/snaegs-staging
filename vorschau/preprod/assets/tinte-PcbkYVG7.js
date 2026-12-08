@@ -1,1 +1,0 @@
-import{a as e}from"./tinte-C8LoyvGo.js";export{e as tinteSofort};

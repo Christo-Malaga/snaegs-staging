@@ -1,1 +1,0 @@
-import{r as e}from"./physik-BUcE2rqI.js";export{e as federStoss};
