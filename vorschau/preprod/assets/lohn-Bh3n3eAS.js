@@ -1,1 +1,0 @@
-import{a as e}from"./lohn-DILbPlK_.js";export{e as lohnEinmal};

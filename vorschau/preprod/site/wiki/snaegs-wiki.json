@@ -1,6 +1,6 @@
 {
   "title": "SNÄGS Wiki",
-  "tagline": "Punkte, Boxen und Ligen zum Nachschlagen.",
+  "tagline": "Punkte, Boxen und Wochenchallenge zum Nachschlagen.",
   "categories": [
     {
       "n": 1,
@@ -121,7 +121,7 @@
           ]
         },
         {
-          "heading": "Punkte, Winner Boxen und XP",
+          "heading": "Punkte, Winner Boxen und Brand Stars",
           "slug": "drei-systeme",
           "body": [
             {
@@ -138,7 +138,7 @@
             },
             {
               "t": "li",
-              "x": "XP zeigen deinen Fortschritt in Ligen und beim Avatar. Gegen Boxen tauschen kannst du sie nie."
+              "x": "Brand Stars sammelst du in Brand Games. Sie sind keine Punkte und lassen sich nicht gegen Boxen tauschen."
             }
           ]
         },
@@ -311,6 +311,16 @@
             {
               "t": "p",
               "x": "Die Profilpunkte zählen nicht zum Tageslimit."
+            }
+          ]
+        },
+        {
+          "heading": "Abzeichen",
+          "slug": "abzeichen",
+          "body": [
+            {
+              "t": "p",
+              "x": "Abzeichen gibt's für besondere Meilensteine. Sie haben keinen Punktewert."
             }
           ]
         }
@@ -973,84 +983,6 @@
     },
     {
       "n": 8,
-      "title": "XP, Ligen & Avatare",
-      "slug": "xp-ligen",
-      "subtitle": "Dein Fortschritt in der App, nie gegen Boxen tauschbar.",
-      "icon": "",
-      "motiv": "liga-stufen",
-      "intro": [],
-      "sections": [
-        {
-          "heading": "XP",
-          "slug": "xp",
-          "body": [
-            {
-              "t": "p",
-              "x": "Neben Punkten sammelst du XP, deine Erfahrungspunkte. Es gibt sie für Fragen, Games, aktive Tage und Wochenaufgaben."
-            },
-            {
-              "t": "p",
-              "x": "XP zeigen, wie weit du bist. Gegen Boxen tauschen kannst du sie nie."
-            }
-          ]
-        },
-        {
-          "heading": "Ligen",
-          "slug": "ligen",
-          "body": [
-            {
-              "t": "p",
-              "x": "Es gibt fünf Ligen: Bronze, Silber, Gold, Platin und Diamant. Jeder startet in Bronze."
-            },
-            {
-              "t": "p",
-              "x": "Es gibt fünf Ligen: Bronze, Silber, Gold, Platin und Diamant. Wie du aufsteigst, erfährst du zum Start im Januar 2027."
-            }
-          ]
-        },
-        {
-          "heading": "Wochenaufgaben",
-          "slug": "challenges",
-          "body": [
-            {
-              "t": "p",
-              "x": "Jede Woche warten Aufgaben auf dich, etwa an sieben Tagen am Stück dabei sein. Geschafft bringen sie XP, ein Abzeichen oder ein Extra für deinen Avatar."
-            },
-            {
-              "t": "p",
-              "x": "Punkte aufs Konto gibt's dafür nicht. Mit der SNÄGS Wochenchallenge und ihrer Verlosung haben die Wochenaufgaben nichts zu tun."
-            }
-          ]
-        },
-        {
-          "heading": "Avatare",
-          "slug": "avatare",
-          "body": [
-            {
-              "t": "p",
-              "x": "Deinen Avatar gestaltest du selbst und schaltest neue Teile frei, wenn du aktiv bist. Kaufen musst du nichts."
-            }
-          ]
-        },
-        {
-          "heading": "Abzeichen",
-          "slug": "abzeichen",
-          "body": [
-            {
-              "t": "p",
-              "x": "Abzeichen gibt's für besondere Meilensteine."
-            },
-            {
-              "t": "p",
-              "x": "Avatare und Abzeichen haben keinen Punktewert."
-            }
-          ]
-        }
-      ],
-      "missing": []
-    },
-    {
-      "n": 9,
       "title": "Registrierung & Start",
       "slug": "start",
       "subtitle": "Jetzt voranmelden, Start im Januar 2027.",
@@ -1109,7 +1041,7 @@
       "missing": []
     },
     {
-      "n": 10,
+      "n": 9,
       "title": "Fair & sicher",
       "slug": "fair",
       "subtitle": "Jeder Punkt zählt genau einmal.",
