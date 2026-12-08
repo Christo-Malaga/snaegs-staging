@@ -1,0 +1,1 @@
+var e=`/snaegs-staging/vorschau/claude-gate-g39-v3/assets/muenz-streifen-BIkpCqlq.webp`;export{e as t};
