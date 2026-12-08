@@ -1,1 +1,0 @@
-import{a as e}from"./lohn-Cx_ZTOt-.js";export{e as lohnEinmal};
