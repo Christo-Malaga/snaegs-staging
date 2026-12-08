@@ -1,1 +1,0 @@
-import{a as e}from"./lohn-DHMtuhub.js";export{e as lohnEinmal};
