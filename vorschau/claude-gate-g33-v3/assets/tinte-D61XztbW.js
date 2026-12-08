@@ -1,1 +1,0 @@
-import{d as e}from"./tinte-Df5cAtMG.js";export{e as tinteSofort};

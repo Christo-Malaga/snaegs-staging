@@ -1,1 +1,0 @@
-import{t as e}from"./motive-CtkRm4C3.js";export{e as MOTIVE_SEITEN};
