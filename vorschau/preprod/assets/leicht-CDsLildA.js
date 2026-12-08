@@ -1,0 +1,1 @@
+import{t as e}from"./leicht-BKEnUBSk.js";export{e as heldBadge};

@@ -1,1 +1,0 @@
-import{r as e}from"./Teile-DLaMGIEd.js";export{e as STRICH};

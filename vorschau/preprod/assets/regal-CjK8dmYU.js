@@ -1,1 +1,0 @@
-import{n as e,t}from"./regal-D-ulDPxu.js";export{t as default,e as zeigeRegal};

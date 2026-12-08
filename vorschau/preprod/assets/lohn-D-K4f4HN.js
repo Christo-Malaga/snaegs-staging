@@ -1,0 +1,1 @@
+import{a as e}from"./lohn-CfJ6vR0a.js";export{e as lohnEinmal};
