@@ -1,0 +1,1 @@
+import{a as e}from"./lohn-eK2n-JfR.js";export{e as lohnEinmal};
