@@ -1,0 +1,1 @@
+import{n as e,t}from"./regal-8bEhg22u.js";export{t as default,e as zeigeRegal};

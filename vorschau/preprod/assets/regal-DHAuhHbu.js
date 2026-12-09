@@ -1,1 +1,0 @@
-import{n as e,t}from"./regal-BryVViGY.js";export{t as default,e as zeigeRegal};
