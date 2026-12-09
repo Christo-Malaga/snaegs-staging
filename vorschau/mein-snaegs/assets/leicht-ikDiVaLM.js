@@ -1,0 +1,1 @@
+import{t as e}from"./leicht-YwCu_SOt.js";export{e as heldBadge};

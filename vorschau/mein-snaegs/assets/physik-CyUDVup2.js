@@ -1,0 +1,1 @@
+import{r as e}from"./physik-DgqvWCka.js";export{e as federStoss};

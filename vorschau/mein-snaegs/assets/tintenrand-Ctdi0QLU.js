@@ -1,0 +1,1 @@
+var e=`/snaegs-staging/vorschau/mein-snaegs/assets/einzug-BxzvGlVQ.webp`,t=`/snaegs-staging/vorschau/mein-snaegs/assets/tintenrand-CjMCZa1b.webp`;export{e as n,t};
