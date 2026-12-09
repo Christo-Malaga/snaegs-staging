@@ -1,0 +1,13 @@
+import{a as e,t}from"./teile-C-cgEVwS.js";import{s as n}from"./tracking-KZFHwU9N.js";import{c as r}from"./tagesziel-BDxst_oB.js";import{c as i,i as a,n as o,t as s}from"./vorgang-CP5J3XDT.js";var c=null,l=null;function u(){if(!c||!l)return;let u=a();if(!u){c.innerHTML=`<div class="ms-blatt-vorgang"><p>Heute zeigt, was ansteht.</p><div class="ms-blatt-vorgang__zug"><button type="button" class="ms-knopf" data-bp-heute>Zu Heute${t}</button></div></div>`,c.querySelector(`[data-bp-heute]`).addEventListener(`click`,()=>(window.__mein?.blaetter?.zu?.({still:!0}),l.navigiere(`heute`,{})));return}let d=u.ordnung.heute,f=d.map((n,a)=>{let o=n.vorgang??{},s=o.naechster?.knopf?` data-bp-tun="${a}"`:``;return n.id===`tagesfragen`&&o.zaehler?r(o,{attr:s.trim()||`data-bp-aus="1"`,i:a}):`<li><button type="button" class="ms-vorgang-zeile r-plan-zeile"${s} data-thema="${e(o.thema??``)}">
+          <span class="ms-vorgang-zeile__motiv" data-motiv="${e(o.motiv??`kalender`)}" data-blut="aus" aria-hidden="true"></span>
+          <span class="r-plan-zeile__text"><b>${e(o.titel??``)}</b>${i(o.wann??{lage:`heute`,bis:n.machbar?.bis},{thema:o.thema,tag:`span`})}</span>
+          ${t}</button></li>`}).join(``);c.innerHTML=`<div class="ms-blatt-vorgang">
+      <section class="ms-blatt-vorgang__teil" aria-labelledby="bp-heute">
+        <h2 class="ms-gruppe" id="bp-heute">Heute machbar</h2>
+        ${d.length?`<ul class="ms-vorgaenge__leise r-plan-liste">${f}</ul>`:`<p>Für heute ist alles erledigt.</p>`}
+      </section>
+      ${u.baldAlle.length?`<section class="ms-blatt-vorgang__teil" aria-labelledby="bp-bald">
+        <h2 class="ms-gruppe" id="bp-bald">Bald machbar</h2>
+        <ul class="r-heute-bald-liste">${u.baldAlle.map(e=>s(e)).join(``)}</ul>
+      </section>`:``}
+    </div>`;let p=()=>window.__mein?.blaetter?.zu?.({still:!0});for(let e of c.querySelectorAll(`[data-bp-tun]`))l.tippbar?.(e,{art:`zeile`}),e.addEventListener(`click`,()=>{let t=d[Number(e.dataset.bpTun)];n(`vorgang_next_tapped`,{topic:t?.vorgang?.thema??``,step:`plan`,position:Math.min(9,Number(e.dataset.bpTun)+1)}),p(),t?.vorgang?.naechster?.tun?.({von:e})});o(c,l,u.baldAlle,{vorher:p}),c.querySelectorAll(`[data-motiv]`).forEach(e=>l.motiv?.(e))}document.addEventListener(`b2b:blatt`,e=>e.detail?.id===`vorgang-plan`&&e.detail.offen&&u());var d={titel:`Was ansteht`,rendere(e,t){c=e,l=t,u()},zu(){}};export{d as default};

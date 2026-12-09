@@ -1,0 +1,1 @@
+import{t as e}from"./blatt-m2NbehlZ.js";import{n as t}from"./umgebung-BvKVjsIS.js";e.add(`arena`);var n=!1;function r({ctx:e}={}){n||!e?.api||(n=!0,t(e))}export{r as starte};

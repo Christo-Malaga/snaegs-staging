@@ -1,0 +1,1 @@
+import{p as e}from"./tinte-CapIoxS7.js";export{e as tinteSofort};
