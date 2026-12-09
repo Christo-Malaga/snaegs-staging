@@ -1,0 +1,1 @@
+import{t as e}from"./abzeichen-DP661WSU.js";export{e as ABZEICHEN};
