@@ -1,0 +1,1 @@
+import{d as e}from"./tinte-CkEGov2I.js";export{e as tinteSofort};
