@@ -47,6 +47,38 @@
       .ampel i { width: 10px; height: 10px; border-radius: 50%; border: 1.5px solid var(--tinte); background: transparent; }
       .ampel--gruen i { background: var(--gruen); border-color: var(--gruen); }
       .ampel--rot i { background: var(--erdbeere); border-color: var(--erdbeere); }
+      .ampel--gelb i { background: var(--gold); border-color: var(--gold); }
+      /* Tickets */
+      .tzahlen { display: flex; flex-wrap: wrap; gap: 6px 18px; margin: 4px 0 12px; font-size: 15px; font-weight: 700; }
+      .ttabs { display: flex; flex-wrap: wrap; gap: 6px; margin-bottom: 10px; }
+      .ttabs button, .tknopf, .tbar button { font: inherit; font-size: 14px; font-weight: 650; min-height: 44px; padding: 0 14px; border: 1.5px solid var(--tinte); border-radius: 6px; background: #fff; color: var(--tinte); cursor: pointer; }
+      .ttabs button[aria-selected="true"] { background: var(--tinte); color: var(--papier); }
+      .tbar { display: flex; flex-wrap: wrap; align-items: center; gap: 8px 12px; margin-bottom: 10px; }
+      .tbar button.haupt { background: var(--tinte); color: var(--papier); }
+      .tbar .kopiert { font-size: 14px; font-weight: 700; color: var(--gruen); min-height: 1em; }
+      .tliste { list-style: none; margin: 0; padding: 0; border: 1px solid var(--linie); border-radius: 6px; background: #fff; overflow: hidden; }
+      .t { border-top: 1px solid var(--linie); }
+      .t:first-child { border-top: 0; }
+      .tkopf { display: grid; grid-template-columns: 44px 1fr; align-items: stretch; }
+      .twahl { display: flex; align-items: center; justify-content: center; }
+      .twahl input { width: 20px; height: 20px; accent-color: var(--tinte); margin: 0; }
+      .tzeile { all: unset; display: block; box-sizing: border-box; padding: 10px 12px 10px 0; cursor: pointer; min-width: 0; }
+      .tzeile:focus-visible { outline: 2px solid var(--tinte); outline-offset: -2px; }
+      .tmeta { display: flex; flex-wrap: wrap; align-items: center; gap: 2px 12px; font-size: 13px; color: var(--grau); }
+      .tmeta b { color: var(--tinte); }
+      .talter { margin-left: auto; padding: 0 7px; border-radius: 999px; font-variant-numeric: tabular-nums; }
+      .talter--alt { background: var(--erdbeere); color: #fff; font-weight: 700; }
+      .ttitel { display: block; margin-top: 3px; font-weight: 650; overflow-wrap: anywhere; }
+      .tmerk { color: var(--tinte); font-weight: 700; }
+      .tdetail { padding: 4px 14px 14px 44px; display: grid; gap: 8px; }
+      .tdetail[hidden] { display: none; }
+      .tdetail p { margin: 0; overflow-wrap: anywhere; }
+      .tdetail .etikett { display: block; font-size: 12.5px; color: var(--grau); font-weight: 600; }
+      .tdetail .quelle { font-size: 13px; color: var(--grau); }
+      .tdetail textarea { width: 100%; min-height: 96px; resize: vertical; font: inherit; font-size: 16px; padding: 10px; border: 1.5px solid var(--tinte); border-radius: 6px; background: var(--papier); color: var(--tinte); }
+      .tdetail .reihe { display: flex; flex-wrap: wrap; align-items: center; gap: 8px 12px; }
+      .tdetail .reihe .kopiert { font-size: 14px; font-weight: 700; color: var(--gruen); }
+      .tdetail .gespeichert { font-size: 13px; color: var(--grau); }
       .leer { padding: 14px; color: var(--grau); }
       .zwei { display: grid; gap: 28px; grid-template-columns: 1fr; }
       @media (min-width: 900px) { .zwei { grid-template-columns: 1fr 1fr; } }
@@ -54,13 +86,15 @@
         .kopf .stand { margin-left: 0; text-align: left; }
         table, tbody, tr, td { display: block; }
         thead { display: none; }
+        td .ampel { white-space: normal; }
+        .zwei > div { min-width: 0; }
         tr { border-top: 1px solid var(--linie); padding: 10px 12px; }
         tr:first-child { border-top: 0; }
         td { border: 0; padding: 2px 0; }
       }
       footer { margin-top: 48px; color: var(--grau); font-size: 13px; }
     </style>
-    <script type="module" crossorigin src="/snaegs-staging/vorschau/survey-os/main/assets/index-D-pnJRPk.js"></script>
+    <script type="module" crossorigin src="/snaegs-staging/vorschau/survey-os/main/assets/index-DfRNOBNT.js"></script>
     <link rel="modulepreload" crossorigin href="/snaegs-staging/vorschau/survey-os/main/assets/modulepreload-polyfill-Dezn_h7o.js">
   </head>
   <body>
@@ -71,14 +105,29 @@
         <p class="stand" data-stand>lädt …</p>
       </header>
       <nav class="sprung" aria-label="Abschnitte">
-        <a href="#surveys">Surveys</a><a href="#lernen">Lernen</a><a href="#bausteine">Bausteine</a><a href="#templates">Register</a><a href="#bedarf">Bedarf</a><a href="#gates">Gates</a><a href="#schleifen">Offene Schleifen</a><a href="#gehirn">Gehirn</a>
+        <a href="#tickets">Tickets</a><a href="#surveys">Surveys</a><a href="#mein">Mein-Bereich</a><a href="#lernen">Lernen</a><a href="#bausteine">Bausteine</a><a href="#templates">Register</a><a href="#bedarf">Bedarf</a><a href="#gates">Gates</a><a href="#schleifen">Offene Schleifen</a><a href="#gehirn">Gehirn</a>
       </nav>
+      <section id="tickets">
+        <h2>Tickets</h2>
+        <p class="unter">Alles, was im Gehirn offen ist, als eine Liste. Tipp auf eine Zeile: antworten und Prompt kopieren. Haken setzen und oben einen Plan-Prompt für alle gewählten bauen.</p>
+        <div class="tzahlen" data-tzahlen></div>
+        <div class="ttabs" role="tablist" aria-label="Tickets filtern" data-ttabs></div>
+        <div class="tbar"><button type="button" class="haupt" data-plan>Plan-Prompt kopieren</button><span class="kopiert" data-plan-ok role="status"></span></div>
+        <ul class="tliste" data-tickets></ul>
+      </section>
+
       <div class="zahlen" data-zahlen></div>
 
       <section id="surveys">
         <h2>Surveys</h2>
         <p class="unter">Antippen spielt den Survey. Die beiden Demo-Surveys stecken im Code; alles mit „Daten“ hat der Generator aus einem Fragebogen erzeugt.</p>
         <div class="karten" data-surveys></div>
+      </section>
+
+      <section id="mein">
+        <h2>Mein-Bereich</h2>
+        <p class="unter">Surveys für Mein SNÄGS, vom Generator erzeugt: Fragen, Templates aus dem Register, Motive und Lücken. Gezeichnet werden sie von der Ebene in Mein.</p>
+        <div class="tafel" data-mein></div>
       </section>
 
       <section id="lernen">
