@@ -1,1 +1,0 @@
-import{t as e}from"./abzeichen-BNjFgvnl.js";export{e as ABZEICHEN};

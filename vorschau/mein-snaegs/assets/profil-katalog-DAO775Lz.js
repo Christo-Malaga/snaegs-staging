@@ -1,0 +1,1 @@
+import{o as e}from"./os-katalog-DA8JO9za.js";var t=((t=`mein`)=>e(t))(),n=t.length,r=Math.round(n/2);export{r as n,n as r,t};
