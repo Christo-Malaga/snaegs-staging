@@ -92,9 +92,19 @@
         tr:first-child { border-top: 0; }
         td { border: 0; padding: 2px 0; }
       }
+      /* Neu in diesem Stand (G46): ganz oben, für Menschen: großes Bild, ein Satz, ein Direktlink */
+      #neu { margin-top: 20px; }
+      #neu h2 { font-size: 24px; }
+      .neu-reihe { display: grid; grid-template-columns: repeat(auto-fill, minmax(min(100%, 300px), 1fr)); gap: 16px; margin-top: 10px; }
+      .neu-punkt { display: flex; flex-direction: column; border: 2px solid var(--tinte); border-radius: 8px; background: #fff; overflow: hidden; text-decoration: none; }
+      .neu-punkt img { display: block; width: 100%; height: auto; background: var(--papier-tief); border-bottom: 1px solid var(--linie); }
+      .neu-punkt .neu-text { padding: 12px 14px 14px; }
+      .neu-punkt b { display: block; font-size: 18px; line-height: 1.2; }
+      .neu-punkt span { display: block; margin-top: 4px; color: var(--grau); }
+      .neu-punkt em { display: inline-block; margin-top: 10px; font-style: normal; font-weight: 700; text-decoration: underline; }
       footer { margin-top: 48px; color: var(--grau); font-size: 13px; }
     </style>
-    <script type="module" crossorigin src="/snaegs-staging/vorschau/survey-os/claude-surveys-backend/assets/index-DfRNOBNT.js"></script>
+    <script type="module" crossorigin src="/snaegs-staging/vorschau/survey-os/claude-surveys-backend/assets/index-ChipMBpn.js"></script>
     <link rel="modulepreload" crossorigin href="/snaegs-staging/vorschau/survey-os/claude-surveys-backend/assets/modulepreload-polyfill-Dezn_h7o.js">
   </head>
   <body>
@@ -105,8 +115,14 @@
         <p class="stand" data-stand>lädt …</p>
       </header>
       <nav class="sprung" aria-label="Abschnitte">
-        <a href="#tickets">Tickets</a><a href="#surveys">Surveys</a><a href="#mein">Mein-Bereich</a><a href="#lernen">Lernen</a><a href="#bausteine">Bausteine</a><a href="#templates">Register</a><a href="#bedarf">Bedarf</a><a href="#gates">Gates</a><a href="#schleifen">Offene Schleifen</a><a href="#gehirn">Gehirn</a>
+        <a href="#neu">Neu</a><a href="#tickets">Tickets</a><a href="#surveys">Surveys</a><a href="#mein">Mein-Bereich</a><a href="#lernen">Lernen</a><a href="#bausteine">Bausteine</a><a href="#templates">Register</a><a href="#bedarf">Bedarf</a><a href="#gates">Gates</a><a href="#schleifen">Offene Schleifen</a><a href="#gehirn">Gehirn</a>
       </nav>
+      <section id="neu" hidden>
+        <h2>Neu in diesem Stand</h2>
+        <p class="unter" data-neu-stand></p>
+        <div class="neu-reihe" data-neu></div>
+      </section>
+
       <section id="tickets">
         <h2>Tickets</h2>
         <p class="unter">Alles, was im Gehirn offen ist, als eine Liste. Tipp auf eine Zeile: antworten und Prompt kopieren. Haken setzen und oben einen Plan-Prompt für alle gewählten bauen.</p>

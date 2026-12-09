@@ -1,11 +1,11 @@
 {
-  "schema": "1.38.0",
+  "schema": "1.40.0",
   "id": "mein-fragerunde-neu-im-regal-probe",
   "titel": "Fragerunde „Prickelnd oder still?“ (Mein SNÄGS, Pack neu-im-regal-probe)",
   "traeger": "mein",
   "status": "entwurf",
   "erzeugt": {
-    "von": "generator 0.42.0",
+    "von": "generator 0.45.0",
     "aus": "eingang/mein-fragerunde-neu-im-regal-probe/fragebogen.json",
     "eingang": "2026-12-04",
     "feldjahr": 2026
@@ -349,5 +349,31 @@
         "grund": "Der Sortenvergleich zeigt die drei Sorten selbst, je mit dem Packshot über die Produkt-ID (G31)"
       }
     }
-  ]
+  ],
+  "abschluss": {
+    "version": "1.0.0",
+    "moment": "gross",
+    "lohn": [
+      {
+        "art": "punkte"
+      }
+    ],
+    "rueckblick": {
+      "art": "sammlung",
+      "satz": "Deine Antworten sind gespeichert."
+    },
+    "weiter": {
+      "art": "angebote",
+      "angebote": [
+        {
+          "familie": "fragen",
+          "grund": "Tagesfragen sind eine eigene Runde neben der Fragerunde; ob heute noch welche gehen, zeigt der Träger (Mein jetzt.js lageFragen)."
+        },
+        {
+          "familie": "tests",
+          "grund": "Die Fragerunde gehört zu einer Marke; der Test ist der Weg zum Produkt selbst."
+        }
+      ]
+    }
+  }
 }

@@ -1,18 +1,18 @@
 {
- "erzeugt": "2026-12-09T01:42:37.833Z",
+ "erzeugt": "2026-12-09T16:22:46.023Z",
  "stand": {
   "branch": "claude/surveys-backend",
-  "commit": "1d6106b",
-  "datum": "09.12.2026 01:42",
-  "betreff": "Prüfstand Klägs-Teile: Anläufe warten die Protokoll-Sperre ab; Übergabe"
+  "commit": "dbe56e8",
+  "datum": "09.12.2026 16:22",
+  "betreff": "G44: voller Lauf auf dem Integrationsstand grün (09.12.), Zufall-Bericht"
  },
- "uebergabe": "Übergabe (Stand 09.12.2026: Befund Pre-Prod B1–B6, voller Lauf k grün, G43, G44; Branch claude/surveys-backend, nicht in main)",
+ "uebergabe": "Übergabe (Stand 09.12.2026 16:00: Abschluss mit Zeitleiste je Stufe, Abzeichen, Direktlinks; Branch claude/surveys-backend, main = 6e31998)",
  "surveys": [
   {
    "titel": "Produkttest nüssje",
    "seite": "survey.html",
-   "text": "Sechs Level mit je fünf Fragen, Münzen, Level-Clear, Testkarten, Versiegeln. Die Referenz für Haptik und Psychologie.",
-   "art": "Demo, im Code"
+   "text": "Der Stand des OS: nüssje p03 aus dem Fragebogen erzeugt, zehn Level, echte Testerkarten, Versiegeln, „Getestet“ direkt danach. Die Referenz für Haptik und Psychologie.",
+   "art": "Demo, aus Daten"
   },
   {
    "titel": "Quick-Check",
@@ -24,133 +24,133 @@
    "titel": "Kurztest nüssje Strawberry Cheesecake (Beispiel)",
    "seite": "spiel.html?s=beispiel-nuessje-kurztest",
    "text": "Aus einem Fragebogen erzeugt: 14 Fragen, 1 Lücke(n). Datensatz surveys/beispiel-nuessje-kurztest.json.",
-   "art": "Daten · entwurf · Schema 1.38.0"
+   "art": "Daten · entwurf · Schema 1.40.0"
   },
   {
    "titel": "Beispiel: Regie-Bausteine",
    "seite": "spiel.html?s=beispiel-regie-bausteine",
    "text": "Aus einem Fragebogen erzeugt: 5 Fragen. Datensatz surveys/beispiel-regie-bausteine.json.",
-   "art": "Daten · entwurf · Schema 1.38.0"
+   "art": "Daten · entwurf · Schema 1.40.0"
   },
   {
    "titel": "Mondbeere Cold Brew Hafer: Wie kommt ein neuer Hafer-Drink bei Pendlern an?",
    "seite": "spiel.html?s=hafer-drink-pendlern-katalog-auswahl",
    "text": "Aus einem Fragebogen erzeugt: 5 Fragen, 4 Lücke(n). Datensatz surveys/hafer-drink-pendlern-katalog-auswahl.json.",
-   "art": "Daten · entwurf · Schema 1.38.0"
+   "art": "Daten · entwurf · Schema 1.40.0"
   },
   {
    "titel": "Kieselfein Handcreme: Handcreme testen",
    "seite": "spiel.html?s=kieselfein-handcreme-p03-heimtest-pflege",
    "text": "Aus einem Fragebogen erzeugt: 18 Fragen, 3 Lücke(n). Datensatz surveys/kieselfein-handcreme-p03-heimtest-pflege.json.",
-   "art": "Daten · entwurf · Schema 1.38.0"
+   "art": "Daten · entwurf · Schema 1.40.0"
   },
   {
    "titel": "Mondbeere Cold Brew Hafer: Wie wirkt das neue Produkt im Regal?",
    "seite": "spiel.html?s=mondbeere-cold-brew-hafer-p13-konzepttest-monadisch",
    "text": "Aus einem Fragebogen erzeugt: 9 Fragen, 1 Lücke(n). Datensatz surveys/mondbeere-cold-brew-hafer-p13-konzepttest-monadisch.json.",
-   "art": "Daten · entwurf · Schema 1.38.0"
+   "art": "Daten · entwurf · Schema 1.40.0"
   },
   {
    "titel": "Mondbeere Sprudel Zero: Fragebogen Heimtest Mondbeere Sprudel Zero",
    "seite": "spiel.html?s=mondbeere-sprudel-heimtest-fragebogen",
    "text": "Aus einem Fragebogen erzeugt: 16 Fragen, 14 Lücke(n). Datensatz surveys/mondbeere-sprudel-heimtest-fragebogen.json.",
-   "art": "Daten · entwurf · Schema 1.38.0"
+   "art": "Daten · entwurf · Schema 1.40.0"
   },
   {
    "titel": "nüssje Chili Lime: Kennen die Leute nüssje?",
    "seite": "spiel.html?s=nuessje-chili-lime-m01-markenbekanntheit",
    "text": "Aus einem Fragebogen erzeugt: 5 Fragen. Datensatz surveys/nuessje-chili-lime-m01-markenbekanntheit.json.",
-   "art": "Daten · entwurf · Schema 1.38.0"
+   "art": "Daten · entwurf · Schema 1.40.0"
   },
   {
    "titel": "nüssje Strawberry Cheesecake: Produkttest zu Hause",
    "seite": "spiel.html?s=nuessje-strawberry-cheesecake-p03-heimtest-lebensmittel-marke",
    "text": "Aus einem Fragebogen erzeugt: 34 Fragen, 2 Lücke(n). Datensatz surveys/nuessje-strawberry-cheesecake-p03-heimtest-lebensmittel-marke.json.",
-   "art": "Daten · entwurf · Schema 1.38.0"
+   "art": "Daten · entwurf · Schema 1.40.0"
   },
   {
    "titel": "nüssje Chili Lime: Prüfbogen Duell",
    "seite": "spiel.html?s=regie-duell-m01-markenbekanntheit",
    "text": "Aus einem Fragebogen erzeugt: 5 Fragen, 1 Lücke(n). Datensatz surveys/regie-duell-m01-markenbekanntheit.json.",
-   "art": "Daten · entwurf · Schema 1.38.0"
+   "art": "Daten · entwurf · Schema 1.40.0"
   },
   {
    "titel": "Mondbeere Sprudel Zero: Was schätzt du?",
    "seite": "spiel.html?s=regie-fuellstand-fragebogen",
    "text": "Aus einem Fragebogen erzeugt: 5 Fragen, 3 Lücke(n). Datensatz surveys/regie-fuellstand-fragebogen.json.",
-   "art": "Daten · entwurf · Schema 1.38.0"
+   "art": "Daten · entwurf · Schema 1.40.0"
   },
   {
    "titel": "Kieselfein Handcreme: Prüfbogen Kamera",
    "seite": "spiel.html?s=regie-kamera-katalog-auswahl",
    "text": "Aus einem Fragebogen erzeugt: 3 Fragen, 4 Lücke(n). Datensatz surveys/regie-kamera-katalog-auswahl.json.",
-   "art": "Daten · entwurf · Schema 1.38.0"
+   "art": "Daten · entwurf · Schema 1.40.0"
   },
   {
    "titel": "SNÄGS: Prüfbogen Kurve",
    "seite": "spiel.html?s=regie-kurve-c03-kopfsache-zukunft",
    "text": "Aus einem Fragebogen erzeugt: 5 Fragen, 1 Lücke(n). Datensatz surveys/regie-kurve-c03-kopfsache-zukunft.json.",
-   "art": "Daten · entwurf · Schema 1.38.0"
+   "art": "Daten · entwurf · Schema 1.40.0"
   },
   {
    "titel": "nüssje Strawberry Cheesecake: Was ist dir die Dose wert?",
    "seite": "spiel.html?s=regie-preisschild-fragebogen",
    "text": "Aus einem Fragebogen erzeugt: 5 Fragen, 1 Lücke(n). Datensatz surveys/regie-preisschild-fragebogen.json.",
-   "art": "Daten · entwurf · Schema 1.38.0"
+   "art": "Daten · entwurf · Schema 1.40.0"
   },
   {
    "titel": "nüssje Chili Lime: Prüfbogen Waage",
    "seite": "spiel.html?s=regie-waage-katalog-auswahl",
    "text": "Aus einem Fragebogen erzeugt: 4 Fragen, 3 Lücke(n). Datensatz surveys/regie-waage-katalog-auswahl.json.",
-   "art": "Daten · entwurf · Schema 1.38.0"
+   "art": "Daten · entwurf · Schema 1.40.0"
   },
   {
    "titel": "SNÄGS: Prüfbogen Wochenstreifen",
    "seite": "spiel.html?s=regie-wochenstreifen-c01-fuenf-fuer-heute-medien",
    "text": "Aus einem Fragebogen erzeugt: 5 Fragen. Datensatz surveys/regie-wochenstreifen-c01-fuenf-fuer-heute-medien.json.",
-   "art": "Daten · entwurf · Schema 1.38.0"
+   "art": "Daten · entwurf · Schema 1.40.0"
   },
   {
    "titel": "Mondbeere Sprudel Zero: Wie viel, wie oft?",
    "seite": "spiel.html?s=regie-zaehlwerk-fragebogen",
    "text": "Aus einem Fragebogen erzeugt: 5 Fragen, 2 Lücke(n). Datensatz surveys/regie-zaehlwerk-fragebogen.json.",
-   "art": "Daten · entwurf · Schema 1.38.0"
+   "art": "Daten · entwurf · Schema 1.40.0"
   },
   {
    "titel": "SNÄGS: Prüfbogen Stempel",
    "seite": "spiel.html?s=regie-zeichen-l07-herkunft-einladung",
    "text": "Aus einem Fragebogen erzeugt: 5 Fragen. Datensatz surveys/regie-zeichen-l07-herkunft-einladung.json.",
-   "art": "Daten · entwurf · Schema 1.38.0"
+   "art": "Daten · entwurf · Schema 1.40.0"
   },
   {
    "titel": "nüssje Strawberry Cheesecake: Prüfbogen Zeitstrahl",
    "seite": "spiel.html?s=regie-zeitstrahl-l07-herkunft-einladung",
    "text": "Aus einem Fragebogen erzeugt: 4 Fragen, 1 Lücke(n). Datensatz surveys/regie-zeitstrahl-l07-herkunft-einladung.json.",
-   "art": "Daten · entwurf · Schema 1.38.0"
+   "art": "Daten · entwurf · Schema 1.40.0"
   },
   {
    "titel": "Kieselfein Handcreme: Prüfbogen Zonen",
    "seite": "spiel.html?s=regie-zonen-katalog-auswahl",
    "text": "Aus einem Fragebogen erzeugt: 11 Fragen, 6 Lücke(n). Datensatz surveys/regie-zonen-katalog-auswahl.json.",
-   "art": "Daten · entwurf · Schema 1.38.0"
+   "art": "Daten · entwurf · Schema 1.40.0"
   },
   {
    "titel": "nüssje Chili Lime: Prüfbogen Zuordnen",
    "seite": "spiel.html?s=regie-zuordnen-m04-kaufanlaesse-cep",
    "text": "Aus einem Fragebogen erzeugt: 5 Fragen, 1 Lücke(n). Datensatz surveys/regie-zuordnen-m04-kaufanlaesse-cep.json.",
-   "art": "Daten · entwurf · Schema 1.38.0"
+   "art": "Daten · entwurf · Schema 1.40.0"
   },
   {
    "titel": "SNÄGS: Anmeldung zum Testerclub",
    "seite": "spiel.html?s=snaegs-club-anmeldung-x01-vorregistrierung",
    "text": "Aus einem Fragebogen erzeugt: 9 Fragen, 1 Lücke(n). Datensatz surveys/snaegs-club-anmeldung-x01-vorregistrierung.json.",
-   "art": "Daten · entwurf · Schema 1.38.0"
+   "art": "Daten · entwurf · Schema 1.40.0"
   },
   {
    "titel": "SNÄGS: Einwilligungen im Club",
    "seite": "spiel.html?s=snaegs-club-anmeldung-x04-einwilligung-club",
    "text": "Aus einem Fragebogen erzeugt: 2 Fragen, 2 Lücke(n). Datensatz surveys/snaegs-club-anmeldung-x04-einwilligung-club.json.",
-   "art": "Daten · entwurf · Schema 1.38.0"
+   "art": "Daten · entwurf · Schema 1.40.0"
   }
  ],
  "bausteine": [
@@ -247,8 +247,8 @@
    "luecken": [
     "g20-brandgame"
    ],
-   "erzeugt": "generator 0.42.0",
-   "schema": "1.38.0",
+   "erzeugt": "generator 0.45.0",
+   "schema": "1.40.0",
    "json": "dashboard/mein/mein-brandgame-allgemein.json",
    "bericht": "dashboard/mein/mein-brandgame-allgemein-bericht.html"
   },
@@ -265,8 +265,8 @@
    "luecken": [
     "g20-brandgame"
    ],
-   "erzeugt": "generator 0.42.0",
-   "schema": "1.38.0",
+   "erzeugt": "generator 0.45.0",
+   "schema": "1.40.0",
    "json": "dashboard/mein/mein-brandgame-beerle.json",
    "bericht": "dashboard/mein/mein-brandgame-beerle-bericht.html"
   },
@@ -283,8 +283,8 @@
    "luecken": [
     "g20-brandgame"
    ],
-   "erzeugt": "generator 0.42.0",
-   "schema": "1.38.0",
+   "erzeugt": "generator 0.45.0",
+   "schema": "1.40.0",
    "json": "dashboard/mein/mein-brandgame-nuessje.json",
    "bericht": "dashboard/mein/mein-brandgame-nuessje-bericht.html"
   },
@@ -301,8 +301,8 @@
    "luecken": [
     "g20-brandgame"
    ],
-   "erzeugt": "generator 0.42.0",
-   "schema": "1.38.0",
+   "erzeugt": "generator 0.45.0",
+   "schema": "1.40.0",
    "json": "dashboard/mein/mein-brandgame-spruedje.json",
    "bericht": "dashboard/mein/mein-brandgame-spruedje-bericht.html"
   },
@@ -319,8 +319,8 @@
    ],
    "motive": [],
    "luecken": [],
-   "erzeugt": "generator 0.42.0",
-   "schema": "1.38.0",
+   "erzeugt": "generator 0.45.0",
+   "schema": "1.40.0",
    "json": "dashboard/mein/mein-fragerunde-neu-im-regal-probe.json",
    "bericht": "dashboard/mein/mein-fragerunde-neu-im-regal-probe-bericht.html"
   },
@@ -378,8 +378,8 @@
     "kopfhoerer"
    ],
    "luecken": [],
-   "erzeugt": "generator 0.42.0",
-   "schema": "1.38.0",
+   "erzeugt": "generator 0.45.0",
+   "schema": "1.40.0",
    "json": "dashboard/mein/mein-profil.json",
    "bericht": "dashboard/mein/mein-profil-bericht.html"
   },
@@ -400,8 +400,8 @@
    "luecken": [
     "einzel-3"
    ],
-   "erzeugt": "generator 0.42.0",
-   "schema": "1.38.0",
+   "erzeugt": "generator 0.45.0",
+   "schema": "1.40.0",
    "json": "dashboard/mein/mein-tagesfragen-a.json",
    "bericht": "dashboard/mein/mein-tagesfragen-a-bericht.html"
   },
@@ -422,8 +422,8 @@
    "luecken": [
     "einzel-3"
    ],
-   "erzeugt": "generator 0.42.0",
-   "schema": "1.38.0",
+   "erzeugt": "generator 0.45.0",
+   "schema": "1.40.0",
    "json": "dashboard/mein/mein-tagesfragen-b.json",
    "bericht": "dashboard/mein/mein-tagesfragen-b-bericht.html"
   },
@@ -440,8 +440,8 @@
    ],
    "motive": [],
    "luecken": [],
-   "erzeugt": "generator 0.42.0",
-   "schema": "1.38.0",
+   "erzeugt": "generator 0.45.0",
+   "schema": "1.40.0",
    "json": "dashboard/mein/mein-test-006.json",
    "bericht": "dashboard/mein/mein-test-006-bericht.html"
   },
@@ -460,8 +460,8 @@
    ],
    "motive": [],
    "luecken": [],
-   "erzeugt": "generator 0.42.0",
-   "schema": "1.38.0",
+   "erzeugt": "generator 0.45.0",
+   "schema": "1.40.0",
    "json": "dashboard/mein/mein-test-007.json",
    "bericht": "dashboard/mein/mein-test-007-bericht.html"
   },
@@ -479,8 +479,8 @@
    ],
    "motive": [],
    "luecken": [],
-   "erzeugt": "generator 0.42.0",
-   "schema": "1.38.0",
+   "erzeugt": "generator 0.45.0",
+   "schema": "1.40.0",
    "json": "dashboard/mein/mein-test-008.json",
    "bericht": "dashboard/mein/mein-test-008-bericht.html"
   }
@@ -1257,10 +1257,10 @@
   "naechster": "Lücke schließen, auf die ein Fragebogen wartet: anker-gattung-zucker (regie-fuellstand-fragebogen:f5)",
   "haengt": [],
   "feedback": {
-   "gesamt": 70,
+   "gesamt": 77,
    "offen": 0,
-   "inArbeit": 16,
-   "verarbeitet": 54,
+   "inArbeit": 21,
+   "verarbeitet": 56,
    "liste": [
     {
      "datei": "2026-11-19-auftrag-survey-content-os.md",
@@ -1751,20 +1751,69 @@
      "status": "in Arbeit",
      "zustand": "in Arbeit",
      "tage": 1
+    },
+    {
+     "datei": "2026-12-09-abschluss-jedes-survey.md",
+     "titel": "Feedback Chris 09.12.2026 (Endschirme aller Surveys, Zusammenfassungen, Folgeschritt)",
+     "status": "in Arbeit",
+     "zustand": "in Arbeit",
+     "tage": 0
+    },
+    {
+     "datei": "2026-12-09-ende-testerkarte-badge.md",
+     "titel": "Feedback Chris 09.12.2026 (Vorschau claude/surveys-backend, survey.html, Endschirm „Danke fürs Testen.“)",
+     "status": "in Arbeit",
+     "zustand": "in Arbeit",
+     "tage": 0
+    },
+    {
+     "datei": "2026-12-09-naechste-schritte-zeitleiste.md",
+     "titel": "Feedback Chris 09.12.2026 (nüssje p03, Level 10 „Wiedersehen“, Zeitsprung-Schirm)",
+     "status": "in Arbeit",
+     "zustand": "in Arbeit",
+     "tage": 0
+    },
+    {
+     "datei": "2026-12-09-snaeg-tagebuch.md",
+     "titel": "Feedback Chris 09.12.2026 (nüssje p03, Zeitleiste, Stufe „Snack-Tagebuch“)",
+     "status": "in Arbeit",
+     "zustand": "in Arbeit",
+     "tage": 0
+    },
+    {
+     "datei": "2026-12-09-stufen-direkt-zeigen.md",
+     "titel": "Feedback Chris 09.12.2026 (wie Ergebnisse gezeigt werden)",
+     "status": "in Arbeit",
+     "zustand": "in Arbeit",
+     "tage": 0
+    },
+    {
+     "datei": "2026-12-09-weiter-am-endschirm.md",
+     "titel": "Feedback Chris 09.12.2026 (Mein SNÄGS, Handy, „Erster Eindruck von Mondbeere Sprudel Zero“, 5 von 35, Endschirm)",
+     "status": "verarbeitet (Abnahme durch Chris offen; Korrektur: siehe templates/AENDERUNGEN.md 09.12.2026)",
+     "zustand": "verarbeitet",
+     "tage": 0
+    },
+    {
+     "datei": "2026-12-09-wertung-und-wischrichtung.md",
+     "titel": "Feedback Chris 09.12.2026 (Vorschau claude/surveys-backend, Handy, kieselfein p03 Pflege, Level „Vier Wochen später“, 4 von 6)",
+     "status": "verarbeitet (Abnahme durch Chris offen; Korrektur: siehe templates/AENDERUNGEN.md 09.12.2026)",
+     "zustand": "verarbeitet",
+     "tage": 0
     }
    ]
   },
   "gates": {
-   "gruen": 14,
+   "gruen": 16,
    "rot": 0,
    "offen": 30,
-   "gesamt": 44
+   "gesamt": 46
   },
   "wissen": {
    "prinzipien": 23,
    "fassung": "0",
    "entscheidungen": 43,
-   "aenderungen": 441
+   "aenderungen": 447
   }
  },
  "tickets": [
@@ -2377,7 +2426,7 @@
    "status": "offen (03.12.)",
    "seit": "2026-12-03",
    "alterTage": 6,
-   "quelle": "gehirn/mittel/experimente.md:453",
+   "quelle": "gehirn/mittel/experimente.md:456",
    "naechster": ""
   },
   {
@@ -2389,7 +2438,7 @@
    "status": "in Arbeit (04.12., Agent Zahl-2, Branch claude/surveys-backend-zahl)",
    "seit": "2026-12-04",
    "alterTage": 5,
-   "quelle": "gehirn/mittel/experimente.md:478",
+   "quelle": "gehirn/mittel/experimente.md:481",
    "naechster": "Schlupfloch zu und über den ganzen Bestand messen (G37), zaehlwerk zeigt Gegenstand und Zeitraum, fuellstand"
   },
   {
@@ -2401,7 +2450,7 @@
    "status": "offen (04.12., Prüfung gebaut, Branch claude/surveys-backend-zufall, pruefstand/zufall.mjs 1.0.0, Basis 4a357fd; Integration 8 d669b7d: Ursachen zum großen Teil behoben, Gate weiter rot)",
    "seit": "2026-12-04",
    "alterTage": 5,
-   "quelle": "gehirn/mittel/experimente.md:494",
+   "quelle": "gehirn/mittel/experimente.md:497",
    "naechster": "Integration 8 (Rest, Zufall, Gattung-Folgen) behebt die Ursachen nach Zuständigkeit; Start-, Level- und End-Schirme"
   },
   {
@@ -2413,7 +2462,7 @@
    "status": "in Arbeit (05.12., Zeichen 8: Ding liegt bis zur Wahl auf der Achse, Vorplatz und Mindestmaß des Bilds verarbeitet; offen Waage bei 390 × 536 und 360 × 484, kieselfein 360 × 484)",
    "seit": "2026-12-05",
    "alterTage": 4,
-   "quelle": "gehirn/mittel/experimente.md:601",
+   "quelle": "gehirn/mittel/experimente.md:604",
    "naechster": "an bw-adresse 320 Bilder alle 100 ms von „Frage steht“ bis 3 s und window.__achse() je Bild festhalten; liegt"
   },
   {
@@ -2425,7 +2474,7 @@
    "status": "in Arbeit (05.12., Gesten 3): G6 „Körper 433 %“ an der Ursache behoben (Wache beim Auftauchen); „Arm über Text“ bei verlieben in den vollen Läufen von Zeichen 8 nicht aufgetreten",
    "seit": "2026-12-05",
    "alterTage": 4,
-   "quelle": "gehirn/mittel/experimente.md:689",
+   "quelle": "gehirn/mittel/experimente.md:692",
    "naechster": "Körper für G6 als min(R × min(1, skala), kR) messen und einen Negativfall mit echtem Sitz auf der Antwort halten;"
   },
   {
@@ -2437,7 +2486,7 @@
    "status": "verarbeitet für die eigenen Bausteine (05.12., Schirme 10, b1d6ef0, fb432c0, 2400e5b); offen bleiben die Befunde unten unter „Rest“",
    "seit": "2026-12-05",
    "alterTage": 4,
-   "quelle": "gehirn/mittel/experimente.md:741",
+   "quelle": "gehirn/mittel/experimente.md:744",
    "naechster": "abreissen rechnet die Höhe der Liste mit dem Ausweg und dem Hauptknopf (Liste scrollt oder rückt zusammen, nie"
   },
   {
@@ -2449,7 +2498,7 @@
    "status": "verarbeitet (05.12., Branch claude/surveys-backend-folgefrage, 19c74f7 und 1d8ff9e; Generator 0.40.0, Schema 1.36.0,",
    "seit": "2026-12-05",
    "alterTage": 4,
-   "quelle": "gehirn/mittel/experimente.md:885",
+   "quelle": "gehirn/mittel/experimente.md:888",
    "naechster": "Gesten 2 misst pt-vor-kategoriekauf (Saat 03) mit; Schirme 10 zeigt <id>.folge im Rückblick."
   },
   {
@@ -2461,7 +2510,7 @@
    "status": "verarbeitet für den Teil des OS (08.12., claude/surveys-backend); offen beim Gastgeber (Pre-Prod/Mein: B2–B4)",
    "seit": "2026-12-08",
    "alterTage": 1,
-   "quelle": "gehirn/mittel/experimente.md:925",
+   "quelle": "gehirn/mittel/experimente.md:928",
    "naechster": ""
   },
   {
@@ -2473,7 +2522,31 @@
    "status": "behoben (voller Lauf k am 09.12. grün auf dem Endstand, in drei Teilen nach Worker-Neustart; G44)",
    "seit": "2026-12-09",
    "alterTage": 0,
-   "quelle": "gehirn/mittel/experimente.md:937",
+   "quelle": "gehirn/mittel/experimente.md:940",
+   "naechster": ""
+  },
+  {
+   "id": "X39",
+   "typ": "Experiment",
+   "titel": "Voller Lauf 09.12. (Siegel-Stand): hafer bei 320, Klägs' Arm quer über den Titel",
+   "text": "Anlass: voller Lauf nach Siegel und Testerkarte, unter Last (drei Agents parallel). hafer pt-erst-gesamtgefallen (rad) bei 320 × 640 rot, in allen neun Läufen davor grün. teile.json: Teil arm, Quelle verlieben, Gefühl staunen-leise, Phase frage, Klägs bei 289, 139, Ziel sk-dose 174,-5,220,51 (der Stapel im Kopf). Ursache: verlieben und anschmiegen mit Ziel im Kopf warten in unterKopf bis 1,8 s, dass die Frage geht. Unter Last stand sie danach noch, Klägs suchte trotzdem den Platz unter dem Kopf; dort liegt der Titel, der Arm griff von unten quer darüber. Behebung: steht die Frage nach der …",
+   "zustand": "offen",
+   "status": "behoben im Code (seitenspiel unterKopf), Bestätigung im nächsten vollen Lauf auf dem integrierten Stand",
+   "seit": "2026-12-09",
+   "alterTage": 0,
+   "quelle": "gehirn/mittel/experimente.md:992",
+   "naechster": ""
+  },
+  {
+   "id": "X40",
+   "typ": "Experiment",
+   "titel": "Zweite Linie des OS in snaegs-preprod/surveys/: Nummern doppelt belegt, Mein bezieht von dort",
+   "text": "Messung: Lead, 09.12. nachmittags, beim --geben an Mein. Mein main bezieht seit 9c48834 die OS-Surveys aus der Kopie in snaegs-preprod/surveys/ (HERKUNFT dort nennt „snaegs-survey-os main 2f31a31“; den Commit gibt es nur in preprod). Diese Kopie hat seit 235bdf0 zwölf eigene Commits (Sessions „Business Model Integration …“ und „Testerclub Login-Bereich“): Eingänge mein-gewinnspiel-*, mein-kampagne-*, Arten anmeldung, einwilligung, austritt; G45 „Kontext vor Wort“ (titelkontext, 293 Titel erfasst, 44 Surveys neu), Schema 1.39.0 und Generator 0.43.0 mit anderem Inhalt als hier; Prüfstand …",
+   "zustand": "offen",
+   "status": "offen (09.12.)",
+   "seit": "2026-12-09",
+   "alterTage": 0,
+   "quelle": "gehirn/mittel/experimente.md:1002",
    "naechster": ""
   },
   {
@@ -3315,6 +3388,90 @@
    "alterTage": 1,
    "quelle": "gehirn/mittel/feedback/2026-12-08-preprod-befund-produktfragen.md",
    "naechster": "B1 behoben (tuschen folgt der Lage, Satz der Bedienhilfe zieht mit), B5/B6 behoben (Zeigehilfe 1.2.0: Finger und"
+  },
+  {
+   "id": "F-1209-abschluss-jedes",
+   "typ": "Feedback",
+   "titel": "Feedback Chris 09.12.2026 (Endschirme aller Surveys, Zusammenfassungen, Folgeschritt)",
+   "text": "Quelle: Sprachnachricht in der Session (nach dem Bild survey.html Endschirm), gilt für alle Träger (Kampagne, Etappe, Mein). Wörtlich: > Hier brauchen wir eine grundsätzliche Regel für jeden Endscreen. Die Endscreens aller Surveys sind noch nicht gut. Selbst die > Zusammenfassung des Surveys gefallen mir ehrlich gesagt noch nicht so richtig gut. Wenn du Survey oder Zwischenteile des Surveys > zusammenfasst, mach es, weiß ich nicht, etwas galanter. Irgendwie gibt dem Ganzen noch ein kleines bisschen UX-Liebe. Der wichtigste > Part allerdings ist, wenn es einen Folgeschritt gibt, dass wir …",
+   "zustand": "offen",
+   "status": "in Arbeit",
+   "seit": "2026-12-09",
+   "alterTage": 0,
+   "quelle": "gehirn/mittel/feedback/2026-12-09-abschluss-jedes-survey.md",
+   "naechster": ""
+  },
+  {
+   "id": "F-1209-ende-testerkarte",
+   "typ": "Feedback",
+   "titel": "Feedback Chris 09.12.2026 (Vorschau claude/surveys-backend, survey.html, Endschirm „Danke fürs Testen.“)",
+   "text": "Quelle: https://christo-malaga.github.io/snaegs-staging/vorschau/survey-os/claude-surveys-backend/survey.html (Bildschirmfoto Endschirm: „Testkarte 1 von 4 … 4 von 4“ als Papierkarten um die Dose, „Deine 30 Antworten …“, „Zurück zum Testerclub“). Wörtlich: > Alter stand? > > Hier sind keine echten Testerkarten involviert... > > AUCH ist nier noch eine \"AUFREISSEN\" Animation integiert; das ist auch überholt!!! > > Das Siegel ist gut; damit ist das erledt; danach muss eine Testerkarten-OPtik Animation folgen (unter UMSTÄNDEN SOGAR GEFOLGT von > einer BADGE Reward; z.B. wenn es das 3. Album …",
+   "zustand": "offen",
+   "status": "in Arbeit",
+   "seit": "2026-12-09",
+   "alterTage": 0,
+   "quelle": "gehirn/mittel/feedback/2026-12-09-ende-testerkarte-badge.md",
+   "naechster": ""
+  },
+  {
+   "id": "F-1209-naechste-schritt",
+   "typ": "Feedback",
+   "titel": "Feedback Chris 09.12.2026 (nüssje p03, Level 10 „Wiedersehen“, Zeitsprung-Schirm)",
+   "text": "Quelle: Bildschirmfoto (2026-12-09-wiedersehen-bild.png): Kopf „Wiedersehen“, „Gleich ist dein Test komplett“; „Dein Test ist ein paar Wochen her. Noch zwei kurze Fragen, diesmal ganz ohne Dose.“; „Letztes Level, 10 von 10 · Wiedersehen · Ein paar Wochen später, zwei kurze Fragen.“; darunter der Packshot der Dose fast schirmhoch; unten „Zwei Fragen“. Wörtlich: > VOLLIDIIOT!!!!!!!!!! DAS ist deine visualisierung der NÄCHSTEN SCHRITTE????? > > Ein product shot in überdimensioniert??? Du arbeitst SO SCHLAMPIG!!!!!! > > Visualisierung der nächsten SChritte -> wann weiter, wieviele Tage, was …",
+   "zustand": "offen",
+   "status": "in Arbeit",
+   "seit": "2026-12-09",
+   "alterTage": 0,
+   "quelle": "gehirn/mittel/feedback/2026-12-09-naechste-schritte-zeitleiste.md",
+   "naechster": ""
+  },
+  {
+   "id": "F-1209-snaeg-tagebuch",
+   "typ": "Feedback",
+   "titel": "Feedback Chris 09.12.2026 (nüssje p03, Zeitleiste, Stufe „Snack-Tagebuch“)",
+   "text": "Quelle: Ausschnitt aus dem Bogen der Stufen (2026-12-09-snaeg-tagebuch-bild.png): „Dein Test“, Zeitleiste mit Klägs auf der Station „jetzt“, „Du bist hier: Snack-Tagebuch · 3 Fragen · etwa 1 Minute“. Wörtlich: > sieht gut aus bisher. > > Kleine Sache: \"Snäg Tagebuch\" natürlich... Bedeutung: Die Zeitleiste trägt (erster Stand). Die Stufe heißt in unserer Sprache „Snäg-Tagebuch“, nicht „Snack-Tagebuch“: der Name einer Stufe ist unsere Rahmung, also SNÄGS-Wort. Kategoriewörter in den Fragen der Marke („Snacknüsse“, „Snacks“) bleiben (E16). Umsetzung: Quelle geändert (Drehbuch …",
+   "zustand": "offen",
+   "status": "in Arbeit",
+   "seit": "2026-12-09",
+   "alterTage": 0,
+   "quelle": "gehirn/mittel/feedback/2026-12-09-snaeg-tagebuch.md",
+   "naechster": ""
+  },
+  {
+   "id": "F-1209-stufen-direkt-ze",
+   "typ": "Feedback",
+   "titel": "Feedback Chris 09.12.2026 (wie Ergebnisse gezeigt werden)",
+   "text": "Wörtlich: > ich will genau die stages sehen. wenn du mir nur den link zu dieser gigantischen seite vollgestopft mit dingen schickst, habe ich KEIN > AHNUNG wo ich suchen muss. Gelesen als: 1. Ein Link auf die Startseite der Vorschau (Dashboard mit allem) zeigt Chris nicht, was neu ist. Er muss genau das Geänderte sehen. 2. Darum je Änderung: die Bilder im Chat (alle Stufen der Zeitleiste nebeneinander, ein Bogen), dazu ein Direktlink auf genau den Schirm (Survey und Stufe, z. B. spiel.html?s=<id>&stufe=<n>), nie nur die Startseite. 3. Gilt für jeden Abschluss (G38 STAGING LINK) und jede …",
+   "zustand": "offen",
+   "status": "in Arbeit",
+   "seit": "2026-12-09",
+   "alterTage": 0,
+   "quelle": "gehirn/mittel/feedback/2026-12-09-stufen-direkt-zeigen.md",
+   "naechster": ""
+  },
+  {
+   "id": "F-1209-weiter-am-endsch",
+   "typ": "Feedback",
+   "titel": "Feedback Chris 09.12.2026 (Mein SNÄGS, Handy, „Erster Eindruck von Mondbeere Sprudel Zero“, 5 von 35, …",
+   "text": "Wörtlich: kein Text, nur ein Bildschirmfoto (15059.png), geschickt während der Runde zu Wertung und Wischrichtung. Bild: Endschirm „Danke. In ein paar Tagen fragen wir nach deiner Meinung.“ Unten der schwarze Knopf „Zurück zu Tests“. Die Zeigehilfe zieht ihren Rahmen um den Knopf, beschriftet ihn mit „Weiter“ und setzt den Finger als Ring auf seinen linken Rand. Gelesen als: 1. Auf einem Endschirm gibt es nichts abzuschicken: Die Abschick-Hilfe der Zeigehilfe (Hauptknopf .sk-cta) gehört nur in eine Frage, nicht auf Start, Ende, Level-Ende oder Pause. 2. Das Wort der Hilfe widerspricht dem …",
+   "zustand": "offen",
+   "status": "verarbeitet (Abnahme durch Chris offen; Korrektur: siehe templates/AENDERUNGEN.md 09.12.2026)",
+   "seit": "2026-12-09",
+   "alterTage": 0,
+   "quelle": "gehirn/mittel/feedback/2026-12-09-weiter-am-endschirm.md",
+   "naechster": ""
+  },
+  {
+   "id": "F-1209-wertung-und-wisc",
+   "typ": "Feedback",
+   "titel": "Feedback Chris 09.12.2026 (Vorschau claude/surveys-backend, Handy, kieselfein p03 Pflege, Level „Vier Wochen …",
+   "text": "Wörtlich: > Dieser Test sieht schon ziemlich gut aus. Mir fallen 2 Dinge auf. Erstens, wenn Fragen klar nach was Positivem oder klar nach was > Negativem fragen, dann muss das entweder Positive oder Negative klar visualisiert und hochgehalten werden. Zum Beispiel auch unterstützt > von Klecks. Daumen hoch, Daumen runter. Also was hat dir gefallen oder was hat dir nicht gefallen? Zum Beispiel oder derartige > artverwandte Fragen, wo es klar um ein gefällt oder nicht gefällt, schön oder unschön oder sowas, eine klare Richtung und Tendenz zu > gefallen oder nicht gefallen, also positiv, negativ …",
+   "zustand": "offen",
+   "status": "verarbeitet (Abnahme durch Chris offen; Korrektur: siehe templates/AENDERUNGEN.md 09.12.2026)",
+   "seit": "2026-12-09",
+   "alterTage": 0,
+   "quelle": "gehirn/mittel/feedback/2026-12-09-wertung-und-wischrichtung.md",
+   "naechster": ""
   },
   {
    "id": "B-anker-gattung-zucker",
@@ -4189,7 +4346,7 @@
    "status": "offen bei Chris",
    "seit": null,
    "alterTage": null,
-   "quelle": "gehirn/kurz/uebergabe.md:64",
+   "quelle": "gehirn/kurz/uebergabe.md:105",
    "naechster": "Chris entscheidet"
   }
  ],
@@ -4383,6 +4540,16 @@
    "id": "X38",
    "titel": "Volle Prüfung nach dem 07.12.: vier Rot-Klassen aus Commits ohne vollen Lauf (08.12.)",
    "status": "behoben (voller Lauf k am 09.12. grün auf dem Endstand, in drei Teilen nach Worker-Neustart; G44)"
+  },
+  {
+   "id": "X39",
+   "titel": "Voller Lauf 09.12. (Siegel-Stand): hafer bei 320, Klägs' Arm quer über den Titel",
+   "status": "behoben im Code (seitenspiel unterKopf), Bestätigung im nächsten vollen Lauf auf dem integrierten Stand"
+  },
+  {
+   "id": "X40",
+   "titel": "Zweite Linie des OS in snaegs-preprod/surveys/: Nummern doppelt belegt, Mein bezieht von dort",
+   "status": "offen (09.12.)"
   }
  ],
  "gates": [
@@ -4729,6 +4896,22 @@
    "messung": "npm run pruefen (Log in der Übergabe)",
    "stand": "neu 08.12.",
    "ampel": "offen"
+  },
+  {
+   "id": "G45",
+   "name": "Abschluss spürbar, Folgeschritt sichtbar",
+   "regel": "Jeder Survey jedes Trägers (Kampagne, Etappe, Mein) endet mit dem Abschluss nach Regel ABSCHLUSS: ein Abschlussmoment in three.js im Zieldesign (mit Lohn wächst er in den großen Reward-Moment, ohne Lohn ein kleiner „alles erledigt“-Moment), danach groß der Folgeschritt als Zeitleiste wie eine Lieferverfolgung (wenige Stationen, erledigt, „du bist hier“, als Nächstes mit Zahl der Tage und Was; dieselbe Zeitleiste beim Zeitsprung und beim Wiedersehen als Anker, nie ein Level-Start mit Packshot) oder, ohne Kette, was jetzt noch geht (aus dem Kontext, nie erfunden). Rückblicke sind ein Moment, keine Liste. Anlass: 09.12. dritte Endschirm-Rückmeldung an einem Tag, Chris: „habe gar nicht so richtig mitbekommen, dass dieser Survey jetzt abgeschlossen ist“; Rückfall am selben Tag: Zeitsprung „Wiedersehen“ als Level-Start mit übergroßem Packshot („DAS ist deine visualisierung der NÄCHSTEN SCHRITTE?????“)",
+   "messung": "Schema abschluss je Survey; pruefstand/abschluss.mjs (A0 Vertrag, A1 bis A4 Endschirm ohne Rollen, mit Hauptknopf, Moment, ohne Zeigehilfe, A5 Klägs nie auf der Zeitleiste, A6 Zeitmarken im Bild) je Survey bei 390 und 320, Mein auch 390 × 536 und 360 × 484; spiel.mjs spielt das Ende jeder Stufe",
+   "stand": "grün (09.12., p03)",
+   "ampel": "gruen"
+  },
+  {
+   "id": "G46",
+   "name": "Direkt auf das Geänderte zeigen",
+   "regel": "Jeder Link an Chris führt genau auf den geänderten Schirm (Direktlink: Survey und Stufe bzw. Schritt, z. B. spiel.html?s=<id>&stufe=<n>), nie nur auf die Startseite der Vorschau; dazu die Bilder im Chat, bei mehreren Zuständen als ein Bogen nebeneinander. Die Startseite der Vorschau zeigt ganz oben nur, was in diesem Stand neu ist (je Punkt Bild, ein Satz, Direktlink), alles andere darunter. Anlass: 09.12., Chris: „ich will genau die stages sehen. wenn du mir nur den link zu dieser gigantischen seite vollgestopft mit dingen schickst, habe ich KEIN AHNUNG wo ich suchen muss.“ · „ich lese diese seite als MENSCH, nicht maschine mit tausenden von aktionstoken pro sekunde“ Dafür ist jede Stufe eines Kampagnen-Surveys ohne Durchspielen erreichbar: &stufe=n zeigt das Ende der Stufe n, &sprung=n den Zeitsprung vor Stufe n, ohne Parameter beginnt der Survey vorn; jede Änderung an Ablauf, Stufenende oder Zeitleiste legt Chris den Bogen aller Stufen vor (390 und 320).",
+   "messung": "pruefstand/abschluss.mjs A7 (Rauchfall der Direktlinks, Negativfälle im Selbsttest); gehirn/kurz/neu.json mit Bildern unter gehirn/kurz/neu/ (Dashboard ganz oben); Abschluss (Stop-Hook G38: STAGING LINK mit Pfad und Parameter), Bilder im Chat",
+   "stand": "grün (09.12., p03, Direktlinks); Neu-Block ab Stand 09.12.",
+   "ampel": "gruen"
   },
   {
    "id": "G19",
@@ -5085,6 +5268,48 @@
   }
  ],
  "feedback": [
+  {
+   "datei": "2026-12-09-wertung-und-wischrichtung.md",
+   "datum": "09.12.2026",
+   "titel": "Feedback Chris 09.12.2026 (Vorschau claude/surveys-backend, Handy, kieselfein p03 Pflege, Level „Vier Wochen später“, 4 von 6)",
+   "status": "verarbeitet (Abnahme durch Chris offen; Korrektur: siehe templates/AENDERUNGEN.md 09.12.2026)"
+  },
+  {
+   "datei": "2026-12-09-weiter-am-endschirm.md",
+   "datum": "09.12.2026",
+   "titel": "Feedback Chris 09.12.2026 (Mein SNÄGS, Handy, „Erster Eindruck von Mondbeere Sprudel Zero“, 5 von 35, Endschirm)",
+   "status": "verarbeitet (Abnahme durch Chris offen; Korrektur: siehe templates/AENDERUNGEN.md 09.12.2026)"
+  },
+  {
+   "datei": "2026-12-09-stufen-direkt-zeigen.md",
+   "datum": "09.12.2026",
+   "titel": "Feedback Chris 09.12.2026 (wie Ergebnisse gezeigt werden)",
+   "status": "in Arbeit"
+  },
+  {
+   "datei": "2026-12-09-snaeg-tagebuch.md",
+   "datum": "09.12.2026",
+   "titel": "Feedback Chris 09.12.2026 (nüssje p03, Zeitleiste, Stufe „Snack-Tagebuch“)",
+   "status": "in Arbeit"
+  },
+  {
+   "datei": "2026-12-09-naechste-schritte-zeitleiste.md",
+   "datum": "09.12.2026",
+   "titel": "Feedback Chris 09.12.2026 (nüssje p03, Level 10 „Wiedersehen“, Zeitsprung-Schirm)",
+   "status": "in Arbeit"
+  },
+  {
+   "datei": "2026-12-09-ende-testerkarte-badge.md",
+   "datum": "09.12.2026",
+   "titel": "Feedback Chris 09.12.2026 (Vorschau claude/surveys-backend, survey.html, Endschirm „Danke fürs Testen.“)",
+   "status": "in Arbeit"
+  },
+  {
+   "datei": "2026-12-09-abschluss-jedes-survey.md",
+   "datum": "09.12.2026",
+   "titel": "Feedback Chris 09.12.2026 (Endschirme aller Surveys, Zusammenfassungen, Folgeschritt)",
+   "status": "in Arbeit"
+  },
   {
    "datei": "2026-12-08-preprod-befund-produktfragen.md",
    "datum": "08.12.2026",
@@ -5518,5 +5743,80 @@
   "commit": "38f74d8de2",
   "datum": "2026-11-17",
   "hash": "4509625408f3"
+ },
+ "neu": {
+  "stand": "Stand 09.12.: Abschluss mit Zeitleiste je Stufe, Abzeichen, echte Testerkarten am Ende",
+  "punkte": [
+   {
+    "titel": "Stufe 1 · Vor dem Paket",
+    "satz": "Ende der Stufe: geschafft, Zeitleiste, als Nächstes die Dose in der Hand.",
+    "bild": "dashboard/neu/p03-stufe-1-390.webp",
+    "link": "spiel.html?s=nuessje-strawberry-cheesecake-p03-heimtest-lebensmittel-marke&stufe=1",
+    "linkText": "Stufe 1 ansehen"
+   },
+   {
+    "titel": "Zeitsprung · Paket angekommen",
+    "satz": "Dieselbe Leiste, eine Station weiter. Kein Packshot mehr.",
+    "bild": "dashboard/neu/p03-sprung-2-390.webp",
+    "link": "spiel.html?s=nuessje-strawberry-cheesecake-p03-heimtest-lebensmittel-marke&sprung=2",
+    "linkText": "Zeitsprung ansehen"
+   },
+   {
+    "titel": "Stufe 2 · Die Dose in der Hand",
+    "satz": "Neue Testerkarte, als Nächstes das Snäg-Tagebuch.",
+    "bild": "dashboard/neu/p03-stufe-2-390.webp",
+    "link": "spiel.html?s=nuessje-strawberry-cheesecake-p03-heimtest-lebensmittel-marke&stufe=2",
+    "linkText": "Stufe 2 ansehen"
+   },
+   {
+    "titel": "Zeitsprung · Snäg-Tagebuch",
+    "satz": "Ab jetzt läuft der Test im Alltag, bis Tag 14.",
+    "bild": "dashboard/neu/p03-sprung-3-390.webp",
+    "link": "spiel.html?s=nuessje-strawberry-cheesecake-p03-heimtest-lebensmittel-marke&sprung=3",
+    "linkText": "Zeitsprung ansehen"
+   },
+   {
+    "titel": "Stufe 3 · Snäg-Tagebuch",
+    "satz": "Als Nächstes der Rückblick nach Tag 14.",
+    "bild": "dashboard/neu/p03-stufe-3-390.webp",
+    "link": "spiel.html?s=nuessje-strawberry-cheesecake-p03-heimtest-lebensmittel-marke&stufe=3",
+    "linkText": "Stufe 3 ansehen"
+   },
+   {
+    "titel": "Zeitsprung · Rückblick",
+    "satz": "Die Testzeit ist rum.",
+    "bild": "dashboard/neu/p03-sprung-4-390.webp",
+    "link": "spiel.html?s=nuessje-strawberry-cheesecake-p03-heimtest-lebensmittel-marke&sprung=4",
+    "linkText": "Zeitsprung ansehen"
+   },
+   {
+    "titel": "Stufe 4 · Rückblick",
+    "satz": "Album komplett, als Nächstes das Wiedersehen in vier Wochen.",
+    "bild": "dashboard/neu/p03-stufe-4-390.webp",
+    "link": "spiel.html?s=nuessje-strawberry-cheesecake-p03-heimtest-lebensmittel-marke&stufe=4",
+    "linkText": "Stufe 4 ansehen"
+   },
+   {
+    "titel": "Zeitsprung · Wiedersehen",
+    "satz": "Vier Wochen später, zwei kurze Fragen.",
+    "bild": "dashboard/neu/p03-sprung-5-390.webp",
+    "link": "spiel.html?s=nuessje-strawberry-cheesecake-p03-heimtest-lebensmittel-marke&sprung=5",
+    "linkText": "Zeitsprung ansehen"
+   },
+   {
+    "titel": "Ende des Surveys",
+    "satz": "Danke fürs Testen, als Nächstes das Ergebnis.",
+    "bild": "dashboard/neu/p03-stufe-5-390.webp",
+    "link": "spiel.html?s=nuessje-strawberry-cheesecake-p03-heimtest-lebensmittel-marke&stufe=5",
+    "linkText": "Ende ansehen"
+   },
+   {
+    "titel": "Abzeichen nach der letzten Karte",
+    "satz": "Tester, Stufe 2. Beispielstand, bis Mein den echten Stand liefert.",
+    "bild": "dashboard/neu/abzeichen-ruhe-390.webp",
+    "link": "survey.html",
+    "linkText": "Ganzen Test spielen"
+   }
+  ]
  }
 }

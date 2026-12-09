@@ -1,0 +1,1 @@
+import{t as e}from"./buehne-DZGexNDK.js";export{e as starteBuehne};

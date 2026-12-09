@@ -1,11 +1,11 @@
 {
-  "schema": "1.38.0",
+  "schema": "1.40.0",
   "id": "mein-test-008",
   "titel": "Test-Etappe Meinung (Mein SNÄGS, bsp-sur-008)",
   "traeger": "mein",
   "status": "entwurf",
   "erzeugt": {
-    "von": "generator 0.42.0",
+    "von": "generator 0.45.0",
     "aus": "eingang/mein-test-008/fragebogen.json",
     "eingang": "2026-12-04",
     "feldjahr": 2026
@@ -2497,5 +2497,200 @@
         "grund": "Die Frage meint das Testprodukt („empfehlen“ ist eine Handlung mit dem Testprodukt, in einer Produktfrage ohne anderen Gegenstand (G36)): sein Packshot, das echte Produkt statt eines gezeichneten Motivs."
       }
     }
-  ]
+  ],
+  "ablauf": {
+    "titel": "Dein Test",
+    "stufen": [
+      {
+        "id": "beworben",
+        "titel": "Beworben",
+        "karte": "beworben",
+        "motiv": "fragebogen",
+        "warten": null,
+        "fragen": null,
+        "minuten": null,
+        "level": null,
+        "quelle": "regel",
+        "beleg": "site/mein/begriffe.js:64; Motiv site/mein/tests/stationen.js:30"
+      },
+      {
+        "id": "dabei",
+        "titel": "Dabei",
+        "karte": "dabei",
+        "motiv": "klingelschild",
+        "warten": {
+          "tage": null,
+          "text": "nach Zusage",
+          "traeger": true,
+          "beleg": "site/mein/begriffe.js:65; Datum je Kampagne: site/mein/tests/stationen.js:158 (zeitplan.auswahlAm)"
+        },
+        "fragen": null,
+        "minuten": null,
+        "level": null,
+        "was": "Wirst du ausgewählt, bekommst du die nächste Karte.",
+        "quelle": "regel",
+        "beleg": "site/mein/begriffe.js:65; was: site/mein/tests/stationen.js:157"
+      },
+      {
+        "id": "angekommen",
+        "titel": "Angekommen",
+        "karte": "angekommen",
+        "motiv": "paket-offen",
+        "warten": {
+          "tage": null,
+          "text": "sobald es da ist",
+          "traeger": true,
+          "beleg": "site/mein/tests/stationen.js:180 („Test starten, sobald es da ist“); Lieferfenster je Sendung (site/mein/daten/sendungen.js:23)"
+        },
+        "fragen": null,
+        "minuten": null,
+        "level": null,
+        "quelle": "regel",
+        "beleg": "site/mein/begriffe.js:66 (Tag 1)"
+      },
+      {
+        "id": "eindruck",
+        "titel": "Erster Eindruck",
+        "karte": "eindruck",
+        "motiv": "lupe",
+        "warten": {
+          "tage": 3,
+          "bezug": "ankunft",
+          "text": "ab Tag 3",
+          "beleg": "site/mein/daten/testkampagnen.js:64 (erster_test abTag 3 bisTag 6); site/mein/begriffe.js:67"
+        },
+        "fragen": null,
+        "minuten": null,
+        "level": null,
+        "was": "Ab Tag 3 ein paar kurze Fragen.",
+        "quelle": "regel",
+        "beleg": "site/mein/begriffe.js:67; was: site/mein/tests/texte.js:325"
+      },
+      {
+        "id": "meinung",
+        "titel": "Meinung",
+        "karte": "meinung",
+        "motiv": "sprechblase",
+        "warten": {
+          "tage": 7,
+          "bezug": "ankunft",
+          "text": "ab Tag 7",
+          "beleg": "site/mein/daten/testkampagnen.js:65 (langzeit_test abTag 7 bisTag 14); site/mein/begriffe.js:68"
+        },
+        "fragen": 5,
+        "minuten": 1,
+        "level": null,
+        "was": "Ab Tag 7 deine Meinung. Das Produkt gehört dir.",
+        "quelle": "survey",
+        "beleg": "site/mein/begriffe.js:68; was: site/mein/tests/texte.js:326"
+      },
+      {
+        "id": "getestet",
+        "titel": "Getestet",
+        "karte": "getestet",
+        "motiv": "siegel",
+        "warten": {
+          "tage": 14,
+          "bezug": "ankunft",
+          "text": "nach Tag 14",
+          "beleg": "site/mein/begriffe.js:69; Testfrist 14 Tage ab Erhalt (site/mein/daten/regeln.js:130, AGB 3.4)"
+        },
+        "fragen": null,
+        "minuten": null,
+        "level": null,
+        "was": "Die letzte Karte kommt mit dem Ergebnis.",
+        "quelle": "regel",
+        "beleg": "site/mein/begriffe.js:69; was: site/mein/tests/texte.js:327, site/mein/tests/stationen.js:217"
+      }
+    ]
+  },
+  "abschluss": {
+    "version": "1.0.0",
+    "moment": "gross",
+    "lohn": [
+      {
+        "art": "testerkarte",
+        "typ": "meinung",
+        "titel": "Meinung"
+      }
+    ],
+    "rueckblick": {
+      "art": "sammlung",
+      "satz": "Danke. Damit ist deine Meinung drin."
+    },
+    "weiter": {
+      "art": "kette",
+      "kette": {
+        "id": "testablauf",
+        "titel": "Dein Test",
+        "schritte": [
+          {
+            "id": "beworben",
+            "titel": "Beworben",
+            "zustand": "erledigt",
+            "karte": "beworben",
+            "motiv": "fragebogen"
+          },
+          {
+            "id": "dabei",
+            "titel": "Dabei",
+            "zustand": "erledigt",
+            "karte": "dabei",
+            "motiv": "klingelschild",
+            "wann": "nach Zusage"
+          },
+          {
+            "id": "angekommen",
+            "titel": "Angekommen",
+            "zustand": "erledigt",
+            "karte": "angekommen",
+            "motiv": "paket-offen",
+            "wann": "sobald es da ist"
+          },
+          {
+            "id": "eindruck",
+            "titel": "Erster Eindruck",
+            "zustand": "erledigt",
+            "karte": "eindruck",
+            "motiv": "lupe",
+            "wann": "ab Tag 3"
+          },
+          {
+            "id": "meinung",
+            "titel": "Meinung",
+            "zustand": "jetzt",
+            "karte": "meinung",
+            "motiv": "sprechblase",
+            "wann": "ab Tag 7",
+            "fragen": 5
+          },
+          {
+            "id": "getestet",
+            "titel": "Getestet",
+            "zustand": "naechster",
+            "karte": "getestet",
+            "motiv": "siegel",
+            "wann": "nach Tag 14"
+          }
+        ],
+        "naechster": {
+          "titel": "Getestet",
+          "wann": "nach Tag 14",
+          "tage": 14,
+          "bezug": "ankunft",
+          "was": "Die letzte Karte kommt mit dem Ergebnis."
+        }
+      },
+      "angebote": [
+        {
+          "familie": "album",
+          "grund": "Die neue Testerkarte liegt im Album."
+        },
+        {
+          "familie": "fragen",
+          "grund": "Bis zum nächsten Schritt vergeht Zeit; Punkte bringen Fragen, nicht der Test (Wiki jeden-tag/produkttests)."
+        }
+      ]
+    }
+  }
 }

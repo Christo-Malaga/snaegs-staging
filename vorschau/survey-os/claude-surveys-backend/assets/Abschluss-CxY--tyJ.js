@@ -1,0 +1,1 @@
+import{t as e}from"./Abschluss-C-LPTgnC.js";import{a as t}from"./daten-Db3c3fHG.js";export{e as Abschluss,t as VERSION};

@@ -1,11 +1,11 @@
 {
-  "schema": "1.38.0",
+  "schema": "1.40.0",
   "id": "mein-profil",
   "titel": "Dein Profil (Mein SNÄGS)",
   "traeger": "mein",
   "status": "entwurf",
   "erzeugt": {
-    "von": "generator 0.42.0",
+    "von": "generator 0.45.0",
     "aus": "eingang/mein-profil/fragebogen.json",
     "eingang": "2026-11-27",
     "feldjahr": 2026
@@ -579,5 +579,37 @@
         "grund": "Die Frage gilt einer Situation oder Handlung („läuft“), keinem Ding des Produkts: Motiv „kopfhoerer“."
       }
     }
-  ]
+  ],
+  "abschluss": {
+    "version": "1.0.0",
+    "moment": "gross",
+    "lohn": [
+      {
+        "art": "punkte"
+      },
+      {
+        "art": "abzeichen",
+        "name": "Profil komplett",
+        "stufe": 1,
+        "beispiel": true
+      }
+    ],
+    "rueckblick": {
+      "art": "sammlung",
+      "satz": "Deine Antworten sind gespeichert."
+    },
+    "weiter": {
+      "art": "angebote",
+      "angebote": [
+        {
+          "familie": "tests",
+          "grund": "Mit dem Profil steht, welche Tests passen (Wiki profil/profil „Damit finden wir die Tests, die zu dir passen.“)."
+        },
+        {
+          "familie": "fragen",
+          "grund": "Nach dem Profil gehen Tagesfragen sofort."
+        }
+      ]
+    }
+  }
 }

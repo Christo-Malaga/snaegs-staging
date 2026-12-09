@@ -1,11 +1,11 @@
 {
-  "schema": "1.38.0",
+  "schema": "1.40.0",
   "id": "mein-brandgame-nuessje",
   "titel": "Markenfragen vor dem nüssje Brand Game (Mein SNÄGS, games/fragen.js)",
   "traeger": "mein",
   "status": "entwurf",
   "erzeugt": {
-    "von": "generator 0.42.0",
+    "von": "generator 0.45.0",
     "aus": "eingang/mein-brandgame-nuessje/fragebogen.json",
     "eingang": "2026-12-04",
     "feldjahr": 2026
@@ -198,5 +198,50 @@
       "bedarf": "g20-brandgame",
       "vorschlag": "Die Ebene brandgame zeichnet jede Frage als Frage und Antworten als Zettel in der Markenfarbe, eine Wahl (site/mein/games/ablauf.js); die dritte wirkte zum dritten Mal hintereinander „antippen“ (G20). Entscheidung: die Ebene spielt eine zweite Geste, oder die Fragen der Ebene zählen als ein Vorspann"
     }
-  ]
+  ],
+  "abschluss": {
+    "version": "1.0.0",
+    "moment": "klein",
+    "lohn": [],
+    "rueckblick": {
+      "art": "satz",
+      "satz": "Deine Antworten sind gespeichert."
+    },
+    "weiter": {
+      "art": "kette",
+      "kette": {
+        "id": "brandgame",
+        "titel": "Brand Game",
+        "schritte": [
+          {
+            "id": "markenfragen",
+            "titel": "Markenfragen",
+            "zustand": "jetzt",
+            "motiv": "fragebogen"
+          },
+          {
+            "id": "game",
+            "titel": "Brand Game",
+            "zustand": "naechster",
+            "motiv": "controller",
+            "wann": "anschließend"
+          },
+          {
+            "id": "star",
+            "titel": "Brand Star",
+            "zustand": "spaeter",
+            "motiv": "stern",
+            "wann": "nach dem Game"
+          }
+        ],
+        "naechster": {
+          "titel": "Brand Game",
+          "wann": "anschließend",
+          "tage": 0,
+          "bezug": "vorher",
+          "was": "Das Game wartet."
+        }
+      }
+    }
+  }
 }

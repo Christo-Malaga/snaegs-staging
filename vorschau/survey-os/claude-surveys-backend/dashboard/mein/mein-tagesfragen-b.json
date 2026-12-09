@@ -1,11 +1,11 @@
 {
-  "schema": "1.38.0",
+  "schema": "1.40.0",
   "id": "mein-tagesfragen-b",
   "titel": "Tagesfragen zu nüssje, Satz B (Mein SNÄGS)",
   "traeger": "mein",
   "status": "entwurf",
   "erzeugt": {
-    "von": "generator 0.42.0",
+    "von": "generator 0.45.0",
     "aus": "eingang/mein-tagesfragen-b/fragebogen.json",
     "eingang": "2026-12-04",
     "feldjahr": 2026
@@ -444,5 +444,31 @@
         "abreissen: Mein spielt sie nicht: Papier-Eigenbau, in der Basis nur Rückfall (mechaniken/index.jsx Z. 7): eine Liste von Streifen ohne Motiv"
       ]
     }
-  ]
+  ],
+  "abschluss": {
+    "version": "1.0.0",
+    "moment": "gross",
+    "lohn": [
+      {
+        "art": "punkte"
+      }
+    ],
+    "rueckblick": {
+      "art": "sammlung",
+      "satz": "Deine Antworten sind gespeichert."
+    },
+    "weiter": {
+      "art": "angebote",
+      "angebote": [
+        {
+          "familie": "tests",
+          "grund": "Nach den Tagesfragen ist ein Test der größere Schritt im Club (Mein Jetzt-Familie tests)."
+        },
+        {
+          "familie": "profil",
+          "grund": "Das Profil entscheidet bei der Auswahl für Tests mit (Mein tests/texte.js:323 „Erst zählt dein Profil, dann das Los.“)."
+        }
+      ]
+    }
+  }
 }
