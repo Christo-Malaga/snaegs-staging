@@ -1,1 +1,0 @@
-var e=`/snaegs-staging/vorschau/claude-gate-g36-v3/assets/snaegs-kopf-DpLZSmLl.svg`;export{e as t};
