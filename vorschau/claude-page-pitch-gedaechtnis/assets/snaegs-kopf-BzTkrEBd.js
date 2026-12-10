@@ -1,0 +1,1 @@
+var e=`/snaegs-staging/vorschau/claude-page-pitch-gedaechtnis/assets/snaegs-kopf-DpLZSmLl.svg`;export{e as t};

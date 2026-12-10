@@ -1,0 +1,1 @@
+var e=`/snaegs-staging/vorschau/claude-page-pitch-gedaechtnis/assets/muenz-streifen-BIkpCqlq.webp`;export{e as t};
