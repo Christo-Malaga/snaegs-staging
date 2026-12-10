@@ -12,7 +12,7 @@
          nicht bei Sprungmarke (#…); ?auftakt erzwingt ihn (Prüfung). Ablauf in business/teile/auftakt.js. -->
     <script>try{var h=document.documentElement,q=/[?&]auftakt(=|&|$)/.test(location.search);if(q||(!matchMedia("(prefers-reduced-motion: reduce)").matches&&!sessionStorage.getItem("snaegs:b2b-auftakt")&&!location.hash))h.classList.add("b2b-auftakt","b2b-auftakt-klaegs"),setTimeout(function(){window.__auftaktLaeuft||h.classList.remove("b2b-auftakt","b2b-auftakt-klaegs")},3000)}catch(e){}</script>
     <script src="/snaegs-staging/vorschau/claude-page-pitch/site/v2/wege/vorab.js"></script>
-    <script type="module" crossorigin src="/snaegs-staging/vorschau/claude-page-pitch/assets/business-NHweSrVV.js"></script>
+    <script type="module" crossorigin src="/snaegs-staging/vorschau/claude-page-pitch/assets/business-D8YaRqXZ.js"></script>
     <link rel="modulepreload" crossorigin href="/snaegs-staging/vorschau/claude-page-pitch/assets/rolldown-runtime-CNC7AqOf.js">
     <link rel="modulepreload" crossorigin href="/snaegs-staging/vorschau/claude-page-pitch/assets/modulepreload-polyfill-Dezn_h7o.js">
     <link rel="modulepreload" crossorigin href="/snaegs-staging/vorschau/claude-page-pitch/assets/preload-helper-DYxum_q-.js">
@@ -49,7 +49,7 @@
     <link rel="stylesheet" crossorigin href="/snaegs-staging/vorschau/claude-page-pitch/assets/business-Fj6_A2tm.css">
     <link rel="stylesheet" crossorigin href="/snaegs-staging/vorschau/claude-page-pitch/assets/cta-boost-CoXwvk3J.css">
     <link rel="stylesheet" crossorigin href="/snaegs-staging/vorschau/claude-page-pitch/assets/kontakt-FICgLqZv.css">
-    <link rel="stylesheet" crossorigin href="/snaegs-staging/vorschau/claude-page-pitch/assets/business-C05-q9Uc.css">
+    <link rel="stylesheet" crossorigin href="/snaegs-staging/vorschau/claude-page-pitch/assets/business-DDR2FqLt.css">
     <link rel="stylesheet" crossorigin href="/snaegs-staging/vorschau/claude-page-pitch/assets/testerclub-U0Wy9lMI.css">
     <link rel="stylesheet" crossorigin href="/snaegs-staging/vorschau/claude-page-pitch/assets/wege-Biq-cBtr.css">
     <link rel="stylesheet" crossorigin href="/snaegs-staging/vorschau/claude-page-pitch/assets/seiten-C-UbtW6F.css">
@@ -139,7 +139,9 @@
              „EINFACH, DIREKT KLAR“): „Unter Marktniveau“ mit Pfeil nach unten, wo der Preis unter der marktüblichen Spanne liegt
              (Daten im Blatt „marktvergleich“), „Kostenlos in der Produktpartnerschaft“ (Gold), „Inklusive bei Produkttests“
              (Violett) oder „Auf Anfrage“. Gold = kostenlose Produktpartnerschaft, Violett = bezahlte Kampagnen, wie im Rest der
-             Seite. Die Fußzeile trägt in der Preisspalte den Einstieg „Preise im Marktvergleich“. Tabelle mit ARIA-Rollen. -->
+             Seite. Unter den offenen Zeilen schaut die erste Innovation-Zeile angeschnitten heraus, darunter hängt der Ausklapper als
+             Lasche in der Tabelle (PP35); die Fußzeile trägt in der Preisspalte den Einstieg „Preise im Marktvergleich“. Tabelle mit
+             ARIA-Rollen. -->
         <div class="pp-vergleich" data-pp-vergleich>
           <div class="pp-roll" data-pp-roll>
             <div class="pp-tabelle" role="table" aria-label="Leistungsvergleich mit preislicher Einordnung: klassische Marktforschung und SNÄGS">
@@ -163,12 +165,17 @@
                   <div class="pp-zeile" role="row"><span class="pp-leistung" role="rowheader">Eigenes Creator-Netzwerk</span><span class="pp-alt" role="cell">Anbieter&shy;abhängig</span><span class="pp-wir pp-wir--lang" role="cell"><span class="pp-haken" data-motiv="haken" data-faktor="1" aria-hidden="true"></span><span class="pp-wir__lang">Ja, sepa&shy;rat buch&shy;bar</span></span><span class="pp-preis" role="cell"><span class="pp-anfrage">Auf Anfrage</span></span></div>
                 </div>
               </div>
+              <!-- 10.12. (Chris, PP35: „wirkt wie eine geschlossene Box … nicht etwas, was man noch ausklappen kann“): Der Ausklapper
+                   hängt als Lasche in der Tabelle, direkt unter der angeschnittenen ersten Innovation-Zeile und über dem Einstieg
+                   „Preise im Marktvergleich“ -->
+              <div class="pp-gruppe pp-lasche" role="rowgroup">
+                <div class="pp-zeile pp-zeile--lasche" role="row"><span class="pp-lasche__zelle" role="cell" aria-colspan="4"><button type="button" class="pp-innovation" aria-expanded="false" aria-controls="pp-mehr" data-pp-innovation data-sitz="pp-innovation" data-sitz-art="oben" data-sitz-u="0.85"><span class="pp-innovation__zu">Innovation Services zeigen</span><span class="pp-innovation__auf">Weniger zeigen</span><span class="pp-innovation__zeichen" aria-hidden="true"><span class="pp-innovation__pfeil" data-motiv="pfeil-kurz" data-dreh="90" data-faktor="1"></span></span></button></span></div>
+              </div>
               <div class="pp-gruppe pp-fuss" role="rowgroup">
                 <div class="pp-zeile pp-zeile--fuss" role="row"><span class="pp-leistung" role="cell"></span><span class="pp-alt" role="cell"></span><span class="pp-wir" role="cell"></span><span class="pp-preis" role="cell"><button type="button" class="pp-mv" data-b2b-blatt="marktvergleich" data-naechstes="1" aria-haspopup="dialog"><span class="pp-mv__text">Preise im Marktvergleich</span><span class="pp-mv__zeichen" aria-hidden="true"><span class="pp-mv__icon" data-motiv="vollbild" data-faktor="1"></span></span></button></span></div>
               </div>
             </div>
           </div>
-          <button type="button" class="pp-innovation" aria-expanded="false" aria-controls="pp-mehr" data-pp-innovation data-sitz="pp-innovation" data-sitz-art="oben" data-sitz-u="0.85"><span class="pp-innovation__zu">Innovation Services zeigen</span><span class="pp-innovation__auf">Weniger zeigen</span><span class="pp-innovation__zeichen" aria-hidden="true"><span class="pp-innovation__pfeil" data-motiv="pfeil-kurz" data-dreh="90" data-faktor="1"></span></span></button>
         </div>
         <!-- Übergang zur Produktpartnerschaft im Prinzip „Ablauf und Leistungen“ (Brücke aus kennenlernen.css, Chris 09.12.2026:
              „exakt das gleiche Prinzip … mit dem Wording ‚Kostenloses Einstiegsangebot‘“) -->
