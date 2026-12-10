@@ -42,7 +42,6 @@ import{a as e}from"./rolldown-runtime-CNC7AqOf.js";import{t}from"./preload-helpe
     <section class="vb-teil" aria-labelledby="vb-kmp-pvgl-h">
       <h3 class="vb-h3" id="vb-kmp-pvgl-h">${s.paketvergleich.h3}</h3>
       ${y(s.paketvergleich,`vb-kmp-pvgl`)}
-      <p class="vb-fein">${r.liste[1].fuss}</p>
     </section>
 
     <div class="vb-teil vb-kmp-switch" data-vb-switch></div>
