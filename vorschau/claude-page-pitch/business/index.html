@@ -12,7 +12,7 @@
          nicht bei Sprungmarke (#…); ?auftakt erzwingt ihn (Prüfung). Ablauf in business/teile/auftakt.js. -->
     <script>try{var h=document.documentElement,q=/[?&]auftakt(=|&|$)/.test(location.search);if(q||(!matchMedia("(prefers-reduced-motion: reduce)").matches&&!sessionStorage.getItem("snaegs:b2b-auftakt")&&!location.hash))h.classList.add("b2b-auftakt","b2b-auftakt-klaegs"),setTimeout(function(){window.__auftaktLaeuft||h.classList.remove("b2b-auftakt","b2b-auftakt-klaegs")},3000)}catch(e){}</script>
     <script src="/snaegs-staging/vorschau/claude-page-pitch/site/v2/wege/vorab.js"></script>
-    <script type="module" crossorigin src="/snaegs-staging/vorschau/claude-page-pitch/assets/business-CdY1FuaS.js"></script>
+    <script type="module" crossorigin src="/snaegs-staging/vorschau/claude-page-pitch/assets/business-BP599BhI.js"></script>
     <link rel="modulepreload" crossorigin href="/snaegs-staging/vorschau/claude-page-pitch/assets/rolldown-runtime-CNC7AqOf.js">
     <link rel="modulepreload" crossorigin href="/snaegs-staging/vorschau/claude-page-pitch/assets/modulepreload-polyfill-Dezn_h7o.js">
     <link rel="modulepreload" crossorigin href="/snaegs-staging/vorschau/claude-page-pitch/assets/preload-helper-DYxum_q-.js">
@@ -49,7 +49,7 @@
     <link rel="stylesheet" crossorigin href="/snaegs-staging/vorschau/claude-page-pitch/assets/business-Fj6_A2tm.css">
     <link rel="stylesheet" crossorigin href="/snaegs-staging/vorschau/claude-page-pitch/assets/cta-boost-CoXwvk3J.css">
     <link rel="stylesheet" crossorigin href="/snaegs-staging/vorschau/claude-page-pitch/assets/kontakt-FICgLqZv.css">
-    <link rel="stylesheet" crossorigin href="/snaegs-staging/vorschau/claude-page-pitch/assets/business-Dk5YDToP.css">
+    <link rel="stylesheet" crossorigin href="/snaegs-staging/vorschau/claude-page-pitch/assets/business-D-wOgVjn.css">
     <link rel="stylesheet" crossorigin href="/snaegs-staging/vorschau/claude-page-pitch/assets/testerclub-U0Wy9lMI.css">
     <link rel="stylesheet" crossorigin href="/snaegs-staging/vorschau/claude-page-pitch/assets/wege-Biq-cBtr.css">
     <link rel="stylesheet" crossorigin href="/snaegs-staging/vorschau/claude-page-pitch/assets/seiten-C-UbtW6F.css">
@@ -392,11 +392,26 @@
                   <p class="mg2-paket__preis"><b>11.999&nbsp;€</b> <span>netto bei Einmalzahlung</span></p>
                   <ul class="b2b-liste mg2-paket__punkte"><li>250 Produkttester</li><li>Bis zu 72.500 Antworten</li><li>12 Monate Brand Tracking</li></ul>
                 </section>
+                <!-- 10.12.2026 (Christian Scholz, PP25): Komplettservice als dezente Zeile zwischen Paketen und Band, Icons aus der
+                     Asset-Datenbank; Wortlaut seines visuellen Briefings. Gilt für beide Pakete (Blatt „kampagnen“: Lagerhaltung,
+                     Verpackung und Versand der Testprodukte, Kampagnenmanagement, Premium-Reporting). -->
+                <div class="mg2-service" role="group" aria-labelledby="mg2-service-titel">
+                  <p class="mg2-service__titel" id="mg2-service-titel">Inklusive Komplettservice</p>
+                  <ul class="mg2-service__liste">
+                    <li><span class="b2b-motiv mg2-service__bild" data-motiv="paket" aria-hidden="true"></span>Lagerhaltung</li>
+                    <li><span class="b2b-motiv mg2-service__bild" data-motiv="paket-offen" aria-hidden="true"></span>Verpackung</li>
+                    <li><span class="b2b-motiv mg2-service__bild" data-motiv="ortsmarke" aria-hidden="true"></span>Versand</li>
+                    <li><span class="b2b-motiv mg2-service__bild" data-motiv="zielscheibe" aria-hidden="true"></span>Management</li>
+                    <li><span class="b2b-motiv mg2-service__bild" data-motiv="diagramm" aria-hidden="true"></span>Reporting</li>
+                  </ul>
+                </div>
                 <!-- gelbes Band über beide Pakete (FA Pl. 5 „Besonders prominenter gemeinsamer Zusatzbereich“), Brand Star wie am Etikett von 04 -->
                 <aside class="mg2-bonus mg2-bonus--band" aria-label="Launch-Special 2027 bei beiden Paketen">
                   <p class="mg2-bonus__ueber"><span class="b2b-motiv mg2-bonus__pfeil" data-motiv="pfeil-kurz" data-dreh="90" data-faktor="1" aria-hidden="true"></span><span>Bei beiden Paketen</span><span class="b2b-motiv mg2-bonus__pfeil" data-motiv="pfeil-kurz" data-dreh="90" data-faktor="1" aria-hidden="true"></span></p>
                   <p class="mg2-bonus__titel"><span class="mg2-bonus__stern" aria-hidden="true"></span>Launch-Special 2027</p>
                   <p class="mg2-bonus__satz"><b>Eigenes 30-Tage-Brand-Game inklusive.</b> 30 Tage Markenpräsenz. Zusätzliche Verbraucherfragen. Exklusive Markenverlosung.</p>
+                  <!-- PP25: Gewinnspielpreise und ihre Logistik sind vom Komplettservice ausgenommen (Wortlaut wie FAQ und Blatt „kampagnen“) -->
+                  <p class="mg2-bonus__fuss">Die Gewinnspielpreise stellen Sie, Service und Logistik dafür werden individuell kalkuliert.</p>
                 </aside>
               </div>
               <p class="mg2-zahlweise">Alternativ ist die Jahreskampagne auch mit einer einmaligen Servicepauschale von 2.000&nbsp;€ und zwölf monatlichen Zahlungen von jeweils 899&nbsp;€ buchbar.</p>
@@ -695,6 +710,8 @@
             <p class="bd-zweit">Ihre Marke. Ihre Geschichte. Ihre zukünftigen Kunden.</p>
             <p class="b2b-lead bd-lead">Machen Sie Ihre Marke für unsere Community erlebbar. Mit einem eigenen Markenprofil innerhalb von SNÄGS, individuellen Produktvorstellungen und exklusiven Angeboten für unsere Mitglieder.</p>
             <p class="b2b-lead bd-lead">Wir verbinden Verbraucherfeedback mit Markenentdeckung und schaffen einen direkten Zugang zu Ihrem Onlineshop.</p>
+            <!-- 10.12.2026 (Christian Scholz, PP27): der wirtschaftliche Gedanke als ein Satz, wörtlich -->
+            <p class="b2b-lead bd-lead bd-lead--wert">Nutzen Sie die Chance, neue Kunden für Ihre Marke zu gewinnen und einen Teil Ihrer Kampagneninvestition durch zusätzliche Produktverkäufe zu refinanzieren.</p>
           </div>
 
           <!-- Drei Handys (BD Pl. 1 „Visuelles Briefing“): Bildschirme als HTML im Markup, discovery.js setzt sie in den echten
@@ -834,6 +851,8 @@
           <ul class="b2b-warum__kette">
             <li>Physische Produkttests</li><li>Digitale Marktforschung</li><li>Professionelles Reporting</li><li>Gaming</li><li>Markeninteraktion</li><li>Brand Discovery</li><li>Potenzielle Neukundengewinnung</li>
           </ul>
+          <!-- 10.12.2026 (Christian Scholz, PP29): Positionierung als Satz unter der Kette, wörtlich -->
+          <p class="b2b-warum__satz">Wir helfen Marken nicht nur dabei, ihre Kunden besser zu verstehen, sondern auch dabei, neue Kunden zu gewinnen.</p>
         </div>
         <!-- 01.12. (Christian Scholz): Abschlusszeile nach der Quellenzeile der Creator-Zahlen (nicht mit ihnen verwechseln), keine fünfte Kachel; gilt für die SNÄGS-Plattform, nicht für die Creator-Reichweite -->
         <p class="b2b-warum__community">Gezielte Markeninteraktion statt anonymer Massenreichweite. Mit einer bewusst auf 50.000 Mitglieder begrenzten Community.</p>
