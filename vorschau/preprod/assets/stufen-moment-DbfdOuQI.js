@@ -1,0 +1,1 @@
+import{n as e}from"./stufen-moment-BdGFQrLG.js";export{e as spieleMoment};
