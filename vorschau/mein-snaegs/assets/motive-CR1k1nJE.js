@@ -1,0 +1,1 @@
+import{t as e}from"./motive-DxTI1U6_.js";export{e as KATALOG};

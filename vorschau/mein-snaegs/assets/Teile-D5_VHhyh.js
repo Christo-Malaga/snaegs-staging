@@ -1,0 +1,1 @@
+import{r as e}from"./Teile-BIF7d7aQ.js";export{e as STRICH};

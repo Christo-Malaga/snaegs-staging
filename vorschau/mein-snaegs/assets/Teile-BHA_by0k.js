@@ -1,1 +1,0 @@
-import{r as e}from"./Teile-qGhbm955.js";export{e as STRICH};
